@@ -1,0 +1,13 @@
+stage,count,source,notes
+database_records_identified,,,
+other_records_identified,,,
+duplicates_removed_before_screening,,,
+other_records_removed_before_screening,,,
+records_screened,,,
+records_excluded_title_abstract,,,
+reports_sought,,,
+reports_not_retrieved,,,
+reports_assessed_full_text,,,
+reports_excluded_full_text,,,
+reports_of_included_studies,,,
+unique_included_studies,,,

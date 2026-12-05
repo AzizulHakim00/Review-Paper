@@ -1,0 +1,77 @@
+record_id,query_or_note
+Search provenance,Searches used to find and classify candidate papers
+Expansion method,"The expansion uses targeted IEEE Xplore and PubMed searches plus eligible records from the underlying PubMed exports. It compares DOIs, PubMed IDs and normalized titles with the original catalog, and checks closely matching titles before assigning new IDs. Search phrases are in the Excel Search log."
+Search date,"1 December 2026, Asia/Dhaka"
+Eligibility,"Published journal and conference records from 2020 to 2026. Retrieved records flagged as preprints, corrections and retractions were excluded from the expansion."
+Search coverage,Targeted discovery and title or abstract triage. Use the review protocol for final inclusion. Labels and access routes reflect the sources used.
+Query IDs,Each added row lists its discovery source. The search phrases below use the same IDs.
+papersweb0,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning EHR electronic health records clinical tabular prediction cross hospital federated machine learning biomedical
+papersweb1,site:pubmed.ncbi.nlm.nih.gov IEEE large language models clinical diagnosis question answering healthcare benchmark hallucination biomedical health informatics
+papersweb2,site:pubmed.ncbi.nlm.nih.gov IEEE medical large language models hallucination calibration uncertainty diagnosis RAG clinical biomedical IEEE journal medical
+papersweb3,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning medical text clinical NLP named entity clinical notes health records
+papersweb4,site:pubmed.ncbi.nlm.nih.gov IEEE federated medical imaging differential privacy secure aggregation fairness personalized
+papersweb5,site:pubmed.ncbi.nlm.nih.gov IEEE medical image federated knowledge distillation domain generalization MRI pathology
+papersweb6,site:pubmed.ncbi.nlm.nih.gov IEEE uncertainty quantification conformal prediction calibration medical diagnosis clinical biomedical imaging
+papersweb7,site:pubmed.ncbi.nlm.nih.gov IEEE knowledge distillation small model medical report generation biomedical clinical NLP question answering
+papersweb8,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning medical image segmentation non IID heterogeneous multi center medical
+papersweb9,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning cardiac ECG wearable disease detection healthcare
+papersweb10,site:pubmed.ncbi.nlm.nih.gov IEEE biomedical and health informatics rare disease diagnosis multimodal language model phenotype
+papersweb11,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning medical multimodal foundation model parameter efficient low rank adaptation
+papersweb12,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning brain tumor segmentation multi institution MRI federated deep learning
+papersweb13,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning chest x-ray COVID pulmonary diagnosis medical imaging
+papersweb14,site:pubmed.ncbi.nlm.nih.gov IEEE privacy preserving differential privacy clinical text medical large language models
+papersweb15,site:pubmed.ncbi.nlm.nih.gov IEEE knowledge graph retrieval augmented generation medical question answering diagnosis clinical language models
+papersweb16,site:pubmed.ncbi.nlm.nih.gov IEEE federated learning clinical healthcare personalized clients model aggregation biomedical health informatics
+papersweb17,IEEE Xplore clinical large language model Federated LoRA medical privacy hospital healthcare clinical language model IEEE paper DOI
+papersweb18,IEEE Xplore federated fine tuning large language models low rank adaptation FedLoRA IEEE published DOI
+papersweb19,IEEE Xplore federated learning healthcare records clinical prediction data heterogeneity TMI JBHI federated IEEE 2024 2025
+ieeew0,site:ieeexplore.ieee.org federated learning clinical electronic health records prediction MIMIC patient healthcare hospital non IID
+ieeew1,site:ieeexplore.ieee.org federated learning clinical text electronic medical records natural language processing named entity recognition privacy
+ieeew2,site:ieeexplore.ieee.org federated large language model clinical healthcare medical diagnosis LLM LoRA
+ieeew3,site:ieeexplore.ieee.org federated learning knowledge distillation medical imaging heterogeneous federated healthcare
+ieeew4,site:ieeexplore.ieee.org differential privacy healthcare clinical records federated learning secure aggregation hospital federated
+ieeew5,site:ieeexplore.ieee.org federated learning healthcare fairness robust non-IID healthcare privacy preserving personalization
+ieeew6,site:ieeexplore.ieee.org federated domain generalization medical image segmentation domain shift federated medical IEEE
+ieeew7,site:ieeexplore.ieee.org clinical language model medicine hallucination evaluation healthcare large language models risk reliability
+ieeew8,site:ieeexplore.ieee.org retrieval augmented generation healthcare medical question answering clinical diagnosis LLM evidence medical knowledge graph
+ieeew9,site:ieeexplore.ieee.org knowledge distillation clinical language model healthcare small language model medical report named entity recognition
+ieeew10,site:ieeexplore.ieee.org medical diagnostic clinical calibration uncertainty quantification conformal prediction uncertainty estimation
+ieeew11,site:ieeexplore.ieee.org large language models rare disease diagnosis medical case clinical medical diagnosis
+ieeew12,site:ieeexplore.ieee.org multilingual Bengali Bangla clinical medical large language model benchmark question answering healthcare
+ieeew13,site:ieeexplore.ieee.org federated learning cardiac ECG arrhythmia electrocardiography multisite domain
+ieeew14,site:ieeexplore.ieee.org federated learning healthcare brain MRI segmentation heterogeneous hospital brain tumor multi institutional
+ieeew15,site:ieeexplore.ieee.org federated learning pathology histopathology cancer multi-site medical imaging privacy collaborative
+ieeew16,site:ieeexplore.ieee.org federated learning chest radiography lung medical imaging COVID pneumonia xray
+ieeew17,site:ieeexplore.ieee.org federated learning ultrasound breast mammography radiology privacy medical imaging
+ieeew18,site:ieeexplore.ieee.org federated learning low rank adaptation foundation model large language models heterogeneous aggregation LoRA communication
+ieeew19,site:ieeexplore.ieee.org federated differential privacy low rank adaptation language model privacy preserving empirical
+ieeew20,site:ieeexplore.ieee.org federated learning pharmacovigilance genomics ICU EHR sepsis mortality hospital datasets
+ieeew21,site:ieeexplore.ieee.org collaborative federated learning digital health privacy preserving hospital AI clinical prediction multicenter
+ieeew22,site:ieeexplore.ieee.org rare disease phenotype diagnostic support phenotype extraction clinical NLP medicine
+ieeew23,site:ieeexplore.ieee.org federated learning medical images personalized clustering mislabeling heterogeneous clients IEEE JBHI TMI
+ieeew24,IEEE Xplore medical AI multicenter federated patient outcome prediction ICU EHR chronic kidney disease diabetic readmission
+ieeew25,IEEE Xplore federated retinal medical imaging diabetic retinopathy ophthalmology OCT multi site ophthalmic federated learning
+ieeew26,IEEE Xplore federated learning prostate segmentation abdominal CT liver kidney medical image heterogeneous hospital
+ieeew27,IEEE Xplore federated learning medical imaging cardiac segmentation cardiac MRI central ultrasound multicenter federation medical
+ieeew28,IEEE Xplore healthcare healthcare federated learning differential privacy decentralized collaborative multi hospital health informatics
+ieeew29,IEEE Xplore clinical medical question answering medical NLP language models benchmark evaluation BIBM EMBC JBHI ICHI clinical
+ieeew30,IEEE Xplore clinical summarization faithful radiology report generation factuality large language models hallucination BIBM EMBC JBHI
+ieeew31,IEEE Xplore clinical notes EHR language models deidentification privacy classification clinical NLP BERT federated
+ieeew32,IEEE Xplore medical knowledge graph rare disease phenotyping clinical question answering retrieval clinical decision support
+ieeew33,IEEE Xplore large language models diagnostic safety hallucination omissions medicine empirical clinical vignettes multimodal IEEE conference
+ieeew34,IEEE Xplore knowledge distillation biomedical language model BioBERT ClinicalBERT small medical healthcare lightweight model parameter efficient
+ieeew35,IEEE Xplore federated learning language models federated distillation fine tune natural language generation privacy secure aggregation 2022 2023 2024 2025
+ieeew36,IEEE Xplore personalized federated learning biomedical health informatics dementia Parkinson Alzheimer MRI diagnostics federated learning
+ieeew37,IEEE Xplore robust federated learning medical image segmentation noise label distribution domain shift out-of-distribution medical IEEE TMI JBHI
+ieeew38,IEEE Xplore federated learning medical clinical ICU clients healthcare secure aggregation non-IID IEEE journal health informatics distributed
+ieeew39,IEEE Xplore calibration confidence uncertainty quantification medical image diagnosis risk coverage abstention selective classification conformal clinical
+ieeew40,IEEE Xplore small language models multilingual Bengali Bangla clinical healthcare QA diagnostic medical benchmark
+ieeew41,IEEE Xplore federated learning medical image reconstruction multi center MRI federated medical reconstruction IEEE
+Original search strategy,Relevant provenance retained from the original screening guide.
+PubMed HL  ·  1212 records,"((""large language model*""[tiab] OR chatbot*[tiab] OR ChatGPT[tiab] OR ""generative AI""[tiab]) AND (hallucinat*[tiab] OR factuality[tiab] OR ""factual consistency""[tiab] OR ""fabricated references""[tiab] OR ""critical omission*""[tiab]) AND (clinical[tiab] OR medic*[tiab] OR healthcare[tiab] OR patient*[tiab])) AND 2020/01/01:2026/12/01[dp] NOT (preprint[pt] OR editorial[pt] OR retracted publication[pt])"
+PubMed FL  ·  467 records,"(""federated learning""[tiab] OR ""federated fine-tuning""[tiab] OR ""federated adaptation""[tiab] OR ""federated distillation""[tiab]) AND (clinical[tiab] OR medic*[tiab] OR healthcare[tiab] OR patient*[tiab] OR biomedical[tiab]) AND ((""large language model*""[tiab] OR ""small language model*""[tiab] OR ""language model*""[tiab] OR LLM[tiab] OR ChatGPT[tiab] OR ""generative AI""[tiab]) OR ""differential privacy""[tiab] OR ""non-IID""[tiab] OR ""secure aggregation""[tiab] OR ""electronic health records""[tiab] OR ""knowledge distillation""[tiab]) AND (""2020/01/01""[dp] : ""2026/12/01""[dp]) NOT (preprint[pt] OR editorial[pt] OR retracted publication[pt] OR published erratum[pt] OR ""journal article retraction""[pt])"
+PubMed KD  ·  227 records,"(""knowledge distillation""[tiab] OR ""teacher-student""[tiab] OR ""distilled model*""[tiab] OR ""small language model*""[tiab] OR ""compact language model*""[tiab] OR ""parameter-efficient fine-tuning""[tiab] OR LoRA[tiab]) AND (clinical[tiab] OR medic*[tiab] OR healthcare[tiab] OR patient*[tiab] OR biomedical[tiab]) AND ((""large language model*""[tiab] OR ""small language model*""[tiab] OR ""language model*""[tiab] OR LLM[tiab] OR ChatGPT[tiab] OR ""generative AI""[tiab]) OR BERT[tiab] OR ""natural language processing""[tiab]) AND (""2020/01/01""[dp] : ""2026/12/01""[dp]) NOT (preprint[pt] OR editorial[pt] OR retracted publication[pt] OR published erratum[pt] OR ""journal article retraction""[pt])"
+PubMed RA  ·  184 records,"(""large language model*""[tiab] OR ""small language model*""[tiab] OR ""language model*""[tiab] OR LLM[tiab] OR ChatGPT[tiab] OR ""generative AI""[tiab]) AND (""rare disease*""[tiab] OR ""rare disorder*""[tiab] OR phenopacket*[tiab] OR ""diagnostic odyssey""[tiab] OR ((Bangladesh[tiab] OR Bangla[tiab] OR Banglish[tiab] OR Bengali[tiab]) AND (clinical[tiab] OR medic*[tiab] OR healthcare[tiab] OR patient*[tiab] OR biomedical[tiab]))) AND (""2020/01/01""[dp] : ""2026/12/01""[dp]) NOT (preprint[pt] OR editorial[pt] OR retracted publication[pt] OR published erratum[pt] OR ""journal article retraction""[pt])"
+PubMed PV  ·  296 records,"(""language model*""[tiab] OR ChatGPT[tiab]) AND (""differential privacy""[tiab] OR ""privacy-preserving""[tiab] OR ""de-identification""[tiab] OR deidentification[tiab] OR ""patient privacy""[tiab] OR ""secure aggregation""[tiab]) AND (clinical[tiab] OR medical[tiab] OR healthcare[tiab]) AND 2020:2026[dp] NOT (preprint[pt] OR editorial[pt])"
+PubMed EB  ·  528 records,"(""large language model*""[tiab] OR ""small language model*""[tiab] OR ""language model*""[tiab] OR LLM[tiab] OR ChatGPT[tiab] OR ""generative AI""[tiab]) AND (diagnos*[tiab] OR ""clinical reasoning""[tiab] OR ""medical question answering""[tiab]) AND (""retrieval-augmented generation""[tiab] OR ""evidence grounding""[tiab] OR ""evidence-based""[tiab] OR ""clinical validation""[tiab]) AND (clinical[tiab] OR medic*[tiab] OR healthcare[tiab] OR patient*[tiab] OR biomedical[tiab]) AND (""2020/01/01""[dp] : ""2026/12/01""[dp]) NOT (preprint[pt] OR editorial[pt] OR retracted publication[pt] OR published erratum[pt] OR ""journal article retraction""[pt])"
+Calibration and abstention,"This theme was ranked across all successful exports using calibration, confidence, uncertainty, selective prediction and abstention signals. Official conference records supplement that search."

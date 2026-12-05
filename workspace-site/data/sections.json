@@ -1,0 +1,47 @@
+[
+  {
+    "id": "abstract",
+    "title": "Abstract",
+    "html": "<h2>Abstract</h2><p><em>State the review objective, search and eligibility methods, final results, and implications. Write this after the evidence is locked.</em></p>"
+  },
+  {
+    "id": "introduction",
+    "title": "I. Introduction",
+    "html": "<h2>I. Introduction</h2><p><em>Introduce trustworthy clinical diagnosis, define the privacy, safety and utility outcomes, compare prior reviews, and state the four research questions.</em></p>"
+  },
+  {
+    "id": "methods",
+    "title": "II. Review methods",
+    "html": "<h2>II. Review methods</h2><p><em>Report the sources, search dates, queries, selection process, charting methods, and appraisal approach used by the review team.</em></p>"
+  },
+  {
+    "id": "evidence",
+    "title": "III. Characteristics of included evidence",
+    "html": "<h2>III. Characteristics of included evidence</h2><p><em>Describe the included studies by clinical task, validation setting, evidence role, modality, and venue. Add final screening counts after reconciliation.</em></p>"
+  },
+  {
+    "id": "synthesis",
+    "title": "IV. Thematic evidence synthesis",
+    "html": "<h2>IV. Thematic evidence synthesis</h2><p><em>Compare federated training and privacy, distillation, grounding, clinical harm, calibration, and selective prediction.</em></p>"
+  },
+  {
+    "id": "joint-tradeoffs",
+    "title": "V. Joint privacy, safety and utility",
+    "html": "<h2>V. Joint privacy, safety and utility</h2><p><em>Compare shared evaluation settings and identify where privacy, harm and utility were measured together.</em></p>"
+  },
+  {
+    "id": "translation",
+    "title": "VI. Translational context",
+    "html": "<h2>VI. Translational context</h2><p><em>Cover rare-disease transfer, external validation, multilingual and Bangla/Banglish evidence, and resource constraints.</em></p>"
+  },
+  {
+    "id": "discussion",
+    "title": "VII. Discussion and research agenda",
+    "html": "<h2>VII. Discussion and research agenda</h2><p><em>Answer each review question, describe limitations, and position the FedTRACE-Dx experiments in relation to the verified evidence.</em></p>"
+  },
+  {
+    "id": "conclusion",
+    "title": "VIII. Conclusion",
+    "html": "<h2>VIII. Conclusion</h2><p><em>Summarize the strongest verified evidence and the questions that remain open.</em></p>"
+  }
+]

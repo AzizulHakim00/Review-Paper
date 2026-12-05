@@ -4,6 +4,8 @@
 
 This workspace organizes the literature for an IEEE-style review of clinical language models. It brings together the source material, reproducible screening plan and manuscript structure around privacy, safety and diagnostic utility.
 
+[Open the private Research Desk](https://fedtrace-dx-research-desk.tawnycargo16.chatgpt.site) to screen papers, share notes, and draft the manuscript. [Web workspace source and local setup](workspace-site/README.md).
+
 | Start here | What you’ll find |
 | --- | --- |
 | [Manuscript outline](review/outline.md) | Eight IEEE-style sections, four review questions, figure and table placement |

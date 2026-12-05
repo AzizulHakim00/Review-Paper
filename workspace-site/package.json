@@ -1,0 +1,12 @@
+{
+  "name": "fedtrace-dx-research-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node --disable-warning=ExperimentalWarning local.mjs",
+    "start": "node --disable-warning=ExperimentalWarning local.mjs"
+  }
+}

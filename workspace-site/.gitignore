@@ -1,0 +1,5 @@
+.workspace-local/
+dist/server/
+.env
+.env.*
+!.env.example

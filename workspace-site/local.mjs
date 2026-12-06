@@ -1,18 +1,23 @@
 import {createServer} from 'node:http';
-import {mkdirSync,readFileSync,writeFileSync,existsSync,statSync,createReadStream} from 'node:fs';
+import {mkdirSync,readFileSync,writeFileSync,existsSync,statSync,createReadStream,readdirSync,renameSync,rmSync} from 'node:fs';
 import {Readable} from 'node:stream';
 import {DatabaseSync} from 'node:sqlite';
 import {randomBytes} from 'node:crypto';
 import {join} from 'node:path';
+import {fileURLToPath} from 'node:url';
 import worker from './dist/server/index.js';
 
 const directory=new URL('.workspace-local/',import.meta.url);
-const directoryPath=process.platform==='win32' ? decodeURIComponent(directory.pathname.slice(1)) : decodeURIComponent(directory.pathname);
+const directoryPath=fileURLToPath(directory);
 const figures=join(directoryPath,'figures');
-mkdirSync(figures,{recursive:true});
+const papers=join(directoryPath,'papers');
+for (const path of [figures,papers]) mkdirSync(path,{recursive:true});
 const database=new DatabaseSync(join(directoryPath,'desk.sqlite'));
 if (!database.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='workspace_members'").get()){
   database.exec(readFileSync(new URL('drizzle/0000_workspace.sql',import.meta.url),'utf8'));
+}
+if (!database.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='workspace_workshop'").get()){
+  database.exec(readFileSync(new URL('drizzle/0001_workshop.sql',import.meta.url),'utf8'));
 }
 function prepare(sql, params=[]) {
   return {
@@ -39,20 +44,47 @@ const DB={prepare, async batch(statements){
     database.exec('COMMIT');return output;
   }catch(error){database.exec('ROLLBACK');throw error;}
 }};
-function figurePaths(key){
-  if(!/^figures\/[0-9a-f-]+$/i.test(key))throw new Error('Invalid image key.');
-  const base=join(figures,key.slice(8));
-  return [base,base+'.type'];
+function filePath(key){
+  if(/^figures\/[0-9a-f-]+$/i.test(key))return join(figures,key.slice(8));
+  if(/^papers\/(FTD-\d{3}|REF-\d{2}|PROJECT-\d{2})\.pdf$/.test(key))return join(papers,key.slice(7));
+  throw new Error("Invalid object key.");
+}
+function headObject(key){
+  const file=filePath(key);
+  const metadata=file+".json";
+  if(existsSync(file)&&existsSync(metadata))return {size:statSync(file).size,...JSON.parse(readFileSync(metadata,"utf8"))};
+  // Accept legacy figures written before the paper storage adapter existed.
+  const type=file+".type";
+  if(key.startsWith("figures/")&&existsSync(file)&&existsSync(type))return {size:statSync(file).size,httpMetadata:{contentType:readFileSync(type,"utf8")}};
+  return null;
 }
 const BUCKET={
   async put(key,bytes,options){
-    const [file,type]=figurePaths(key);
-    writeFileSync(file,Buffer.from(bytes));writeFileSync(type,options.httpMetadata.contentType);
+    if(options.onlyIf?.etagDoesNotMatch==="*"&&headObject(key))return null;
+    const file=filePath(key);
+    const suffix="."+randomBytes(6).toString("hex")+".tmp";
+    try {
+      writeFileSync(file+suffix,Buffer.from(bytes));
+      writeFileSync(file+".json"+suffix,JSON.stringify({httpMetadata:options.httpMetadata,customMetadata:options.customMetadata}));
+      renameSync(file+suffix,file);
+      renameSync(file+".json"+suffix,file+".json");
+    } finally {
+      rmSync(file+suffix,{force:true});
+      rmSync(file+".json"+suffix,{force:true});
+    }
+    return headObject(key);
   },
-  async get(key){
-    const [file,type]=figurePaths(key);
-    if(!existsSync(file)||!existsSync(type))return null;
-    return {size:statSync(file).size,body:Readable.toWeb(createReadStream(file)),httpMetadata:{contentType:readFileSync(type,'utf8')}};
+  async head(key){return headObject(key);},
+  async get(key,options){
+    const meta=headObject(key);
+    if(!meta)return null;
+    const range=options?.range;
+    const stream=range?{start:range.offset,end:range.offset+range.length-1}:undefined;
+    return {...meta,body:Readable.toWeb(createReadStream(filePath(key),stream))};
+  },
+  async list({prefix}){
+    const objects=readdirSync(papers).filter(name=>name.endsWith(".pdf")).map(name=>({key:"papers/"+name})).filter(entry=>entry.key.startsWith(prefix)&&headObject(entry.key));
+    return {objects,truncated:false};
   }
 };
 const keyPath=join(directoryPath,'key');

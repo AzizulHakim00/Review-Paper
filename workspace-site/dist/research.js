@@ -137,6 +137,7 @@ function detail(app, paper) {
   const escape = app.escape;
   const source = safeLink(paper.publication_url || paper.index_url);
   const fullText = safeLink(paper.full_text_route);
+  const hasPdf = app.ui.pdfIds?.has(paper.id);
   const screen = app.state.screens[paper.id];
   const status = screen?.status || 'pending';
   const notes = app.state.notes.filter(note => note.paperId === paper.id);
@@ -152,6 +153,8 @@ function detail(app, paper) {
       ${paper.authors ? `<p class="muted">${escape(paper.authors)}</p>` : ''}
       ${paper.venue ? `<p class="muted">${escape(paper.venue)}</p>` : ''}
       <div class="research-source-actions">
+        ${hasPdf ? '<button class="btn btn-primary" type="button" data-read-pdf>Read in workspace</button>' :
+          app.state.user.role==='owner' ? '<button class="btn" type="button" data-pick-pdf>Upload PDF</button><input type="file" data-pdf-file accept="application/pdf,.pdf" hidden>' : ''}
         ${source ? `<a class="btn" href="${escape(source)}" target="_blank" rel="noopener noreferrer">Publication</a>` : ''}
         ${fullText && fullText !== source ? `<a class="btn" href="${escape(fullText)}" target="_blank" rel="noopener noreferrer">Full text</a>` : ''}
       </div>
@@ -271,6 +274,20 @@ function papersView(app) {
       const button = [...results.querySelectorAll('[data-paper-id]')].find(item => item.dataset.paperId === previous);
       (button || app.main.querySelector('[data-paper-search]'))?.focus({ preventScroll: true });
     });
+    panel.querySelector('[data-read-pdf]')?.addEventListener('click', ()=>app.openPdf(paper.id,paper.title));
+    const picker=panel.querySelector('[data-pdf-file]');
+    const pickerButton=panel.querySelector('[data-pick-pdf]');
+    if(picker && pickerButton){
+      pickerButton.onclick=()=>picker.click();
+      picker.onchange=async()=>{
+        const file=picker.files[0];
+        if(!file)return;
+        if(file.size>25*1024*1024){app.toast('Upload a PDF of 25 MB or less.');return;}
+        pickerButton.disabled=true;
+        try { await app.uploadPdf(paper.id,file); renderDetail();app.toast('PDF saved in the private workspace.'); }
+        catch(error){app.toast(error.message);pickerButton.disabled=false;picker.value='';}
+      };
+    }
     panel.querySelector('[data-paper-note]')?.addEventListener('click', () => app.openNote(paper.id));
     panel.querySelector('[data-screen-form]')?.addEventListener('submit', async event => {
       event.preventDefault();

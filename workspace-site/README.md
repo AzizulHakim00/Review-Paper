@@ -32,3 +32,12 @@ For local AI, set GROQ_API_KEY via .env, run npm run build, then run node --env-
 - server.mjs and assistant.mjs implement the hosted Worker API.
 - data/ contains the catalog snapshot, review outline, and starting sections.
 - drizzle/ contains the storage schema migration.
+
+## IEEE writing workshop
+
+- **PDF library** opens the privately stored ZIP papers, the eight reference samples, and the project proposal. From **Papers**, select the candidate and choose **Read in workspace**. The owner can add an available PDF to an unstored catalog record.
+- **Search log** records the database, date, exact query, filters, retrieval count, and notes. Export CSV when preparing the methods and selection flow. Its summary counts retrieved records before deduplication.
+- **Figure studio** saves editable study-selection and evidence-flow diagrams, exports SVG or PNG, and can insert a PNG into a manuscript section. Start with blank selection counts and enter audited values.
+- **Manuscript** saves section order, formatted text and uploaded figures. Insert paper citations by ID and export an editable Word draft with numbered references. Check the final draft against the official IEEE Access template linked in the editor.
+
+D1 stores shared workspace records. Private object storage holds uploaded PDFs and images. The local development viewer starts with its own empty PDF collection and accepts owner uploads. The catalog and the uploaded corpus are tracked separately.

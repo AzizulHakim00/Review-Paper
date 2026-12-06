@@ -1,0 +1,3390 @@
+{
+ "FTD-001": {
+  "title": "Towards Robust Parameter-Efficient Fine-Tuning for Federated Learning",
+  "role": "archive candidate",
+  "sha256": "4050f5ef457bb5a6f7227b5b9770986dac6304c35b65d356b1ede2cbbda2ff75",
+  "bytes": 967611,
+  "pages": 24
+ },
+ "FTD-002": {
+  "title": "FLoRA: Federated Fine-Tuning Large Language Models with Heterogeneous Low-Rank Adaptations",
+  "role": "archive candidate",
+  "sha256": "54ad1229ee51151b4195d7a757e0496253af8e3f20cea3a475bd704b5dd929dc",
+  "bytes": 2484328,
+  "pages": 21
+ },
+ "FTD-003": {
+  "title": "Federated Fine-tuning of Large Language Models under Heterogeneous Tasks and Client Resources",
+  "role": "archive candidate",
+  "sha256": "10163bb4e556fef4044a3256366b80180473b2e1acf62ef4f9cef621ef0bd986",
+  "bytes": 750338,
+  "pages": 27
+ },
+ "FTD-004": {
+  "title": "Differentially Private Federated Low Rank Adaptation Beyond Fixed-Matrix",
+  "role": "archive candidate",
+  "sha256": "cb3cae0e3505143a61e20517a6b3ce69eee622b9e2ebcf75dae59f0675230676",
+  "bytes": 1983156,
+  "pages": 32
+ },
+ "FTD-006": {
+  "title": "An in-depth evaluation of federated learning on biomedical natural language processing for information extraction",
+  "role": "archive candidate",
+  "sha256": "788ac8b9b153ed5722cc6d9132b5c161d3289bd59eea6bd1a0c209cc7a282cea",
+  "bytes": 1272169,
+  "pages": 9
+ },
+ "FTD-007": {
+  "title": "Addressing Generalizability in Clinical Named Entity Recognition: Federated Learning or Large Language Models?: A Case Study on Visual Acuity Extraction from US and UK Eye Institutes",
+  "role": "archive candidate",
+  "sha256": "c30f13acd2430f08cf2761c3f17d6c1f598c82d48e271364d6de46621e5afcfe",
+  "bytes": 2783214,
+  "pages": 10
+ },
+ "FTD-008": {
+  "title": "Training a Deep Contextualized Language Model for International Classification of Diseases, 10th Revision Classification via Federated Learning: Model Development and Validation Study",
+  "role": "archive candidate",
+  "sha256": "940c07d8dc37442170e222713af63692633de640e7d15aa5c1fdefcc50cdb694",
+  "bytes": 1258007,
+  "pages": 13
+ },
+ "FTD-011": {
+  "title": "Ontology- and LLM-based data harmonization for federated learning in healthcare",
+  "role": "archive candidate",
+  "sha256": "2bfe23ea72f9127af572d86e0e10bef73658d7e0b2ada90a2ea09964e1a3dbee",
+  "bytes": 1659584,
+  "pages": 12
+ },
+ "FTD-013": {
+  "title": "FedFSA: Hybrid and federated framework for functional status ascertainment across institutions",
+  "role": "archive candidate",
+  "sha256": "f085c7b2030fdd6d5843c1dc356326225c2a4eb6bca3ab486ac984b6fecd0087",
+  "bytes": 750977,
+  "pages": 25
+ },
+ "FTD-014": {
+  "title": "Data Poisoning Vulnerabilities Across Health Care Artificial Intelligence Architectures: Analytical Security Framework and Defense Strategies",
+  "role": "archive candidate",
+  "sha256": "406819b95c4f7329648f78efaad4bdec98e8df8399ea9bacd69e957f5916a5e4",
+  "bytes": 676684,
+  "pages": 20
+ },
+ "FTD-015": {
+  "title": "Large Language Models in Medical Image Analysis: A Systematic Survey and Future Directions",
+  "role": "archive candidate",
+  "sha256": "c2ae2c2a2b7d934da704d6c7dff4f01db268488bf0fc172f20b3050da8e6b506",
+  "bytes": 1281350,
+  "pages": 30
+ },
+ "FTD-016": {
+  "title": "Oculoplastics and Augmented Intelligence: A Literature Review",
+  "role": "archive candidate",
+  "sha256": "23112f7ca19b01b17455f7d04bde416b3eb64f0306de7399acea1150a6201be7",
+  "bytes": 227483,
+  "pages": 11
+ },
+ "FTD-019": {
+  "title": "Open challenges and opportunities in federated foundation models towards biomedical healthcare",
+  "role": "archive candidate",
+  "sha256": "339cbb33d3a8a9e70876907bca863795b01314e6e5d12e3ece10c4afa0850eb0",
+  "bytes": 2093876,
+  "pages": 54
+ },
+ "FTD-020": {
+  "title": "Current trends and future directions of artificial intelligence in lung cancer diagnosis",
+  "role": "archive candidate",
+  "sha256": "dd55c9f420619780adc008b445e1f661f13d7b1ad72130ab166dd10862f91ebc",
+  "bytes": 6419799,
+  "pages": 29
+ },
+ "FTD-022": {
+  "title": "A Pragmatic Framework for Federated Learning Risk and Governance in Academic Medical Centers",
+  "role": "archive candidate",
+  "sha256": "b0c6fd449e804dca7c6efd1fde48e9fed32ea1ab6e798cceba2576de880e4b0f",
+  "bytes": 339440,
+  "pages": 11
+ },
+ "FTD-024": {
+  "title": "The Continuity Trap in Data Science Health Research",
+  "role": "archive candidate",
+  "sha256": "73c3e2176ae2f8e0f10f8369a8ae70ae3ca4ebbb0b3fe4784e868ed07c3298f4",
+  "bytes": 417077,
+  "pages": 15
+ },
+ "FTD-025": {
+  "title": "Secure yet fragile: adversarial vulnerabilities of federated vision-language models in medical AI",
+  "role": "archive candidate",
+  "sha256": "b44b86cedfc0ab1c456dc860cc8c318c3d2009cb598924988966488887346562",
+  "bytes": 4369547,
+  "pages": 15
+ },
+ "FTD-028": {
+  "title": "Orbital learning: a novel, actively orchestrated decentralised learning for healthcare",
+  "role": "archive candidate",
+  "sha256": "3811a722a19533c95515f4e02c9c9309ffadb10e15002a3047fff653f4ea0324",
+  "bytes": 1656766,
+  "pages": 9
+ },
+ "FTD-029": {
+  "title": "Interpretable Semi-federated Learning for Multimodal Cardiac Imaging and Risk Stratification: A Privacy-Preserving Framework",
+  "role": "archive candidate",
+  "sha256": "029d27ec3ca6a18e63e21c5d2addacee2fee910d505614be54e5738033e7f536",
+  "bytes": 3137913,
+  "pages": 20
+ },
+ "FTD-030": {
+  "title": "Privacy-preserving federated learning with optimized ensemble weighting and knowledge distillation for COVID-19 detection from non-IID medical imaging data",
+  "role": "archive candidate",
+  "sha256": "0dd92bfbe0bedc402837ac5aa82e39a2d143ec5ecdf8ece95b568247464727f0",
+  "bytes": 5197658,
+  "pages": 23
+ },
+ "FTD-031": {
+  "title": "Health-FedNet: secure federated learning for chronic disease prediction on MIMIC-III with differential privacy and homomorphic encryption",
+  "role": "archive candidate",
+  "sha256": "4a776727bb4d5dfd4321965e87cf338dc9d61c5794e0f437663f97fbeaf9cbdd",
+  "bytes": 5294364,
+  "pages": 30
+ },
+ "FTD-032": {
+  "title": "FedLiverNet: a federated learning framework for privacy-preserving and efficient liver cancer detection",
+  "role": "archive candidate",
+  "sha256": "586e8d9b8531216ae4ee0567029459a50a160efe4753541bdba1618a508113d6",
+  "bytes": 4486284,
+  "pages": 18
+ },
+ "FTD-034": {
+  "title": "Federated Learning for Thoracic Disease Classification Using Convolutional Neural Networks and Differential Privacy",
+  "role": "archive candidate",
+  "sha256": "13c03c9d377aea8838e64dbd1edda716166fc4de8fd7584712bf64c2c919886f",
+  "bytes": 3560977,
+  "pages": 16
+ },
+ "FTD-035": {
+  "title": "Federated learning for privacy-preserving skin cancer classification using deep neural networks",
+  "role": "archive candidate",
+  "sha256": "db2196080d3b06f5c7fd02ed1b68b873d5102a4ccf4177fe25c3c444e108d8e2",
+  "bytes": 3763808,
+  "pages": 24
+ },
+ "FTD-037": {
+  "title": "Adaptive homomorphic federated learning framework for multi-institutional medical imaging with optimized diagnostic accuracy",
+  "role": "archive candidate",
+  "sha256": "938c06f6509f08ee9a856f7edc498be5cf56ff0f13f0261953a76f7d765cce9b",
+  "bytes": 4216212,
+  "pages": 25
+ },
+ "FTD-038": {
+  "title": "Standardization and Interoperability: Federated Learning's Impact on EHR Systems and Health Informatics",
+  "role": "archive candidate",
+  "sha256": "bf9cd078a5d4c0f54670a38d838026afb2aa17302f205f0d96b0b494f2fdc6b8",
+  "bytes": 580034,
+  "pages": 10
+ },
+ "FTD-039": {
+  "title": "Federated learning for privacy-preserving depression detection with multilingual language models in social media posts",
+  "role": "archive candidate",
+  "sha256": "5002ee411a4c8281c9628611eec7145efdb5ada23dbff0b3726f3ef11cba9363",
+  "bytes": 3269486,
+  "pages": 11
+ },
+ "FTD-040": {
+  "title": "Privacy-preserving multimodal federated learning pipeline for cyber-resilient healthcare systems",
+  "role": "archive candidate",
+  "sha256": "44fc530e56a8bb48cb8fc1174017b6c6acd09c57884c1c9546d8365b44fc34f5",
+  "bytes": 3120621,
+  "pages": 24
+ },
+ "FTD-042": {
+  "title": "Local Deployment of Open-Weight Language Models in Dermatology: Viewpoint on Privacy, Equity, and Practical Implementation",
+  "role": "archive candidate",
+  "sha256": "bfa8c8e15fa14876c5febfd510dd01ef360524ea5da221b688e3413982a8844b",
+  "bytes": 902520,
+  "pages": 12
+ },
+ "FTD-043": {
+  "title": "FedIHRAS: A Privacy-Preserving Federated Learning Framework for Multi-Institutional Collaborative Radiological Analysis with Integrated Explainability and Automated Clinical Reporting",
+  "role": "archive candidate",
+  "sha256": "2b7f7afb5eaaf2f260b55d6302824a62272a6f23b44fac970130e8b3b32ea8ac",
+  "bytes": 2591404,
+  "pages": 25
+ },
+ "FTD-044": {
+  "title": "Federated Learning with Differential Privacy for Ultrasound Breast Cancer Classification: An Empirical Study",
+  "role": "archive candidate",
+  "sha256": "42045ee2ccc3bbb697793c1dee3cc73b557d395c3cb388f2bb93ca1ee07c6646",
+  "bytes": 1701686,
+  "pages": 25
+ },
+ "FTD-046": {
+  "title": "Federated Learning for Multi-Disease Ophthalmic Diagnostics Using OCT Angiography",
+  "role": "archive candidate",
+  "sha256": "b2516ec0edc3da5ada595e1f961a5ffb81bf60e8ef052475945508d538479f3f",
+  "bytes": 3494636,
+  "pages": 20
+ },
+ "FTD-047": {
+  "title": "Federated learning for heterogeneous electronic health record systems with cost effective participant selection",
+  "role": "archive candidate",
+  "sha256": "be0ca3f65ae76d4f82a8a63fe9664854503944b7d9519fd8a13790f154952820",
+  "bytes": 2421491,
+  "pages": 13
+ },
+ "FTD-049": {
+  "title": "CITADEL: a post-quantum secure blockchain framework for privacy-preserving electronic health records with temporally-partitioned federated learning",
+  "role": "archive candidate",
+  "sha256": "7cf8dbf717cb393d9f1c629b47c6732ddde5d98f6eb2c344eaaf875d38017ca5",
+  "bytes": 2149872,
+  "pages": 20
+ },
+ "FTD-050": {
+  "title": "Attention U-Net with differential privacy in federated learning framework for brain stroke lesion segmentation",
+  "role": "archive candidate",
+  "sha256": "e8782bf73747677cb48b7dd16d033d0be41e87afad3120ff0541401f54c08e34",
+  "bytes": 4084001,
+  "pages": 16
+ },
+ "FTD-055": {
+  "title": "Proximal guided hybrid federated learning approach with parameter efficient adaptive intelligence for pneumonia diagnosis",
+  "role": "archive candidate",
+  "sha256": "2e337d577f0cbd86c7a5ff8b8b30c7e9f1197a76bc9c73dcd7b5c06d2c5d8c2e",
+  "bytes": 4613154,
+  "pages": 20
+ },
+ "FTD-057": {
+  "title": "Fusion of Personalized Federated Learning (PFL) with Differential Privacy (DP) Learning for Diagnosis of Arrhythmia Disease",
+  "role": "archive candidate",
+  "sha256": "d1737685fcedf25c308811b65503a49987108b5632cc76bb59b92097e38ee087",
+  "bytes": 2715018,
+  "pages": 20
+ },
+ "FTD-058": {
+  "title": "FedOcw: optimized federated learning for cross-lingual speech-based Parkinson's disease detection",
+  "role": "archive candidate",
+  "sha256": "2deee0483b822f37036f25f272c8708d02e3f4ea81e00b5a8da4fbb37e798ed0",
+  "bytes": 3543077,
+  "pages": 16
+ },
+ "FTD-059": {
+  "title": "Federated learning with differential privacy for breast cancer diagnosis enabling secure data sharing and model integrity",
+  "role": "archive candidate",
+  "sha256": "1645cb4a04d3e17126719f098481e1f4ff5d9b5a73b42476517a50fbc4f21c7c",
+  "bytes": 7711989,
+  "pages": 33
+ },
+ "FTD-060": {
+  "title": "Federated learning and differential privacy: Machine learning and deep learning for biomedical image data classification",
+  "role": "archive candidate",
+  "sha256": "4156862c56f1afb988d953a0289773fc15a7473b29738f9c67a867e86ca3146c",
+  "bytes": 1922975,
+  "pages": 20
+ },
+ "FTD-061": {
+  "title": "Quantum-entangled neuro-symbolic swarm federation for privacy-preserving IoMT-driven multimodal healthcare",
+  "role": "archive candidate",
+  "sha256": "ac0c79d513cfdc338e1d9c4a9bb309210103b4835c98e0b5752779d96f5e0520",
+  "bytes": 10709908,
+  "pages": 40
+ },
+ "FTD-063": {
+  "title": "Privacy Leakage in Federated Learning in Radiology Reports: Comparative Evaluation of Tokenizer and Batch-Size Privacy Risks",
+  "role": "archive candidate",
+  "sha256": "6b1c6affba8be1643f3502d9fcab6a4936d61dfd3631e2f601dabb0fc01095ed",
+  "bytes": 1039295,
+  "pages": 20
+ },
+ "FTD-064": {
+  "title": "Fed-XLM-R: a privacy-preserving federated framework with adapter-scoped differential privacy for mental health triage-level intent classification on resource-constrained edge devices",
+  "role": "archive candidate",
+  "sha256": "c1440ca8120323907186f1905b919eba3cb57ae3b03826c345754ab32dcdfb56",
+  "bytes": 5815096,
+  "pages": 24
+ },
+ "FTD-065": {
+  "title": "Toward Responsible and Privacy-Preserving Generation of Inpatient Clinical Discharge Notes Using Large Language Models",
+  "role": "archive candidate",
+  "sha256": "9e60957d636540ef3c3beb25c5443f6665059300b242e2c6343acb38b54e2ae8",
+  "bytes": 6247901,
+  "pages": 9
+ },
+ "FTD-068": {
+  "title": "Benchmarking transformer-based models for medical record de-identification in a single center multi-specialty evaluation",
+  "role": "archive candidate",
+  "sha256": "a8a6ce0312de70b0185d21efa9d5fcdae4ac7d975f9b053849739a20496ae73c",
+  "bytes": 2428102,
+  "pages": 13
+ },
+ "FTD-069": {
+  "title": "Privacy-Preserving Generation of Structured Lymphoma Progression Reports from Cross-sectional Imaging: A Comparative Analysis of Llama 3.3 and Llama 4",
+  "role": "archive candidate",
+  "sha256": "28c62b7d041a3d74538cbc68a7a39c0200d0d146f6d7da475e75725b3ee0ac38",
+  "bytes": 2491808,
+  "pages": 11
+ },
+ "FTD-070": {
+  "title": "Multi-modal personalized federated learning with adaptive differential privacy for medical image classification and a privacy-preserving approach",
+  "role": "archive candidate",
+  "sha256": "42ca4002ab84cf0e8789b05db6ae11cb8fb98b4ce5520b8ca54f617763be2d9d",
+  "bytes": 4723189,
+  "pages": 23
+ },
+ "FTD-072": {
+  "title": "Detection of Self-Harm in Electronic Mental Health Records Using Privacy-Preserving Local Language Models: Methodological Study",
+  "role": "archive candidate",
+  "sha256": "0faafcfa947434211d827b14757065bbcbf2ad3169f54f88934be500c12f62cd",
+  "bytes": 345857,
+  "pages": 14
+ },
+ "FTD-073": {
+  "title": "Automated Review of Patient Records: Privacy-Preserving Large Language Models for Identifying Incident Nonarteritic Anterior Ischemic Optic Neuropathy at Scale",
+  "role": "archive candidate",
+  "sha256": "ca68f51e67cffac6424085a9ffa3a1e9d05bed7e8b443e891e3b77b87f74d545",
+  "bytes": 5317000,
+  "pages": 9
+ },
+ "FTD-074": {
+  "title": "Local large language models for privacy-preserving accelerated review of historic echocardiogram reports",
+  "role": "archive candidate",
+  "sha256": "ebc01dd8616a466ec970389f423536ac5b2fa43c5407d4cfe01467068e553920",
+  "bytes": 906104,
+  "pages": 6
+ },
+ "FTD-075": {
+  "title": "Fine-tuning a local LLaMA-3 large language model for automated privacy-preserving physician letter generation in radiation oncology",
+  "role": "archive candidate",
+  "sha256": "83e8dec692e1d204959bc820a508690fbc5d53d181ea8055469b4c2e9ce4307f",
+  "bytes": 2294274,
+  "pages": 13
+ },
+ "FTD-076": {
+  "title": "Multi-modal federated learning with differential privacy for privacy-preserving healthcare AI",
+  "role": "archive candidate",
+  "sha256": "c74a901f3d3a9240387a4f8632ce62749f5b714ea943f099497a03a4ab41118c",
+  "bytes": 3662407,
+  "pages": 17
+ },
+ "FTD-078": {
+  "title": "Automating the Management of Extraspinal Findings in Magnetic Resonance Imaging Spine Studies Using a Privacy-Preserving Large Language Model: Retrospective Validation Study",
+  "role": "archive candidate",
+  "sha256": "7b105f089fa5d2aaa34c7461ac05414cf8b2690d01ccc2e11e23fbedca228ff9",
+  "bytes": 472347,
+  "pages": 15
+ },
+ "FTD-080": {
+  "title": "A privacy-preserving multi-user retrieval system for multimodal artificial intelligence",
+  "role": "archive candidate",
+  "sha256": "8e2a0fbea5e6c7637c04437d3e9a639d4f12dbd20aa858e209cd81347b000624",
+  "bytes": 3881152,
+  "pages": 18
+ },
+ "FTD-081": {
+  "title": "APB-FLDPA: Adaptive Personalized Blockchain-Federated Learning With Differential Privacy and Attention for Privacy-Preserving Healthcare Analytics",
+  "role": "archive candidate",
+  "sha256": "5f742b46d7781a0a97207a5f8bc9a81987798efca42fb9fe8070628b4eeaef08",
+  "bytes": 3950178,
+  "pages": 21
+ },
+ "FTD-082": {
+  "title": "Anonymization of Portuguese Clinical Notes Using Large Language Models and Quantum-Enhanced Hybrid Architectures: Comparative Evaluation Study",
+  "role": "archive candidate",
+  "sha256": "f3d109993aa36e812f918092e5df53f95ce3c4310729dea507978850ab248987",
+  "bytes": 626522,
+  "pages": 20
+ },
+ "FTD-083": {
+  "title": "A hybrid federated learning framework with generative AI for privacy-preserving and sustainable security in IOT-enabled smart environments",
+  "role": "archive candidate",
+  "sha256": "f01368e64f24f13f83750fceaab62d17d33e5c1fca03d6b4d7b82622784be396",
+  "bytes": 2922845,
+  "pages": 20
+ },
+ "FTD-084": {
+  "title": "Protecting medical privacy with pretrained language models: named entity recognition-based de-identification in Korean unstructured electronic medical records",
+  "role": "archive candidate",
+  "sha256": "ac2d8e02407fca77631706de27c5f38c1b1e9b22e1166be4caa8b2492c2d6bb3",
+  "bytes": 1539671,
+  "pages": 11
+ },
+ "FTD-085": {
+  "title": "Guardians of the data: NER and LLMs for effective medical record anonymization in Brazilian Portuguese",
+  "role": "archive candidate",
+  "sha256": "8390f09501a04ace56236d81543130b4597b4d59bbda41013f9d420b11633b80",
+  "bytes": 835683,
+  "pages": 16
+ },
+ "FTD-086": {
+  "title": "Evaluating the Accuracy of Privacy-Preserving Large Language Models in Calculating the Spinal Instability Neoplastic Score (SINS)",
+  "role": "archive candidate",
+  "sha256": "3fc660f7d55b7cff8b50c998c0cadf6d5d56f41cdd8e91ac6753dfaed9b8590c",
+  "bytes": 1466943,
+  "pages": 14
+ },
+ "FTD-087": {
+  "title": "AXpert: human expert facilitated privacy-preserving large language models for abdominal X-ray report labeling",
+  "role": "archive candidate",
+  "sha256": "65dd5380428ef6238e7ffa133aad90b2df6737ab03028a395e47259b6f2dfca3",
+  "bytes": 1248731,
+  "pages": 10
+ },
+ "FTD-088": {
+  "title": "De-identification is not enough: a comparison between de-identified and synthetic clinical notes",
+  "role": "archive candidate",
+  "sha256": "e71a59f1c7d99a03bb7da4200597d2983e1f995a8a916117130f2f03ce363b24",
+  "bytes": 3081741,
+  "pages": 12
+ },
+ "FTD-090": {
+  "title": "Towards reliable Spanish clinical text de-identification through comparative evaluation of language model approaches",
+  "role": "archive candidate",
+  "sha256": "50e25852e1989aba1af3919951832dfad5273c3ff079872c8d4b0b760c099aa3",
+  "bytes": 3168669,
+  "pages": 15
+ },
+ "FTD-091": {
+  "title": "Safety and efficacy of privacy-preserving models to create Lay summaries of brain MRI reports",
+  "role": "archive candidate",
+  "sha256": "1429e35d529ec8eb7e19a94ac78b8d77d348b84f61a8d182639eaf88f8cec0ad",
+  "bytes": 1791129,
+  "pages": 9
+ },
+ "FTD-092": {
+  "title": "Memorization in large language models in medicine prevalence characteristics and implications",
+  "role": "archive candidate",
+  "sha256": "b804e9e1c04197604beefce1b1976f79a1c416ed01f2777573af1a65a85eebcb",
+  "bytes": 1452513,
+  "pages": 18
+ },
+ "FTD-093": {
+  "title": "MedChat: a fully offline multimodal AI system for privacy-preserving clinical anamnesis",
+  "role": "archive candidate",
+  "sha256": "61293fa0f67349fb103dc1ace36370136ede4ba48945dfff9e4d99bb6beebf2c",
+  "bytes": 977198,
+  "pages": 12
+ },
+ "FTD-094": {
+  "title": "Measuring the gap: correlating synthetic-to-real drift with PHI de-identification performance",
+  "role": "archive candidate",
+  "sha256": "bebb6ea4d96ce949a749860470c1949b23c196a6ccfb984ada882ef18f7e4956",
+  "bytes": 13100841,
+  "pages": 16
+ },
+ "FTD-095": {
+  "title": "Feasibility of Privacy-preserving Locally Hosted Language Models for Assessing Medical Student Reflective Writing",
+  "role": "archive candidate",
+  "sha256": "ba6c04e3904ef840754e54313a71e22a25807ba766bdc18499c0df476a740759",
+  "bytes": 662781,
+  "pages": 5
+ },
+ "FTD-096": {
+  "title": "Exploring AI-Based System Design for Pixel-Level Protected Health Information Detection in Medical Images",
+  "role": "archive candidate",
+  "sha256": "5bd755438f65b38cb25e4794b8c0c3665a8655dab6d74d332767cfedf86c0581",
+  "bytes": 4220804,
+  "pages": 20
+ },
+ "FTD-097": {
+  "title": "Benchmarking large language models for de-identification of electronic health record notes",
+  "role": "archive candidate",
+  "sha256": "d39a8008fe75baf1cc694478e7fb5af74da19dd890df3a2665386700bfb30ba3",
+  "bytes": 1346635,
+  "pages": 9
+ },
+ "FTD-098": {
+  "title": "ASQ-PHI: An adversarial synthetic data benchmark for clinical de-identification and search utility",
+  "role": "archive candidate",
+  "sha256": "f7bf8bdee3f7515d375867cf3b1e1a6ca3cfca9b8923db6369943438199ecc4c",
+  "bytes": 1153131,
+  "pages": 12
+ },
+ "FTD-099": {
+  "title": "A novel deep learning approach for privacy-preserving encoded EEG-based brain-computer interfaces with clinical LLM applications",
+  "role": "archive candidate",
+  "sha256": "f540fa77bf99468e5b0e7ec5b4876ad8c7cd123acefdd866ac91df101bee8aad",
+  "bytes": 2650918,
+  "pages": 16
+ },
+ "FTD-101": {
+  "title": "Enhancing chest X-ray datasets with privacy-preserving large language models and multi-type annotations: A data-driven approach for improved classification",
+  "role": "archive candidate",
+  "sha256": "914856f8f5711897d5198bb0bac5b8cc85bf336aed6d1a56a36a505ff15faccb",
+  "bytes": 1753277,
+  "pages": 71
+ },
+ "FTD-102": {
+  "title": "DIRI: Adversarial Patient Reidentification with Large Language Models for Evaluating Clinical Text Anonymization",
+  "role": "archive candidate",
+  "sha256": "ef51f0f9063da25dbb5e34c48fe8e5cee8fe7badbf8fa1cd7d9da5a2f93f8e5a",
+  "bytes": 806284,
+  "pages": 10
+ },
+ "FTD-104": {
+  "title": "A Transformer-Based Pipeline for German Clinical Document De-Identification",
+  "role": "archive candidate",
+  "sha256": "dbf65c7535c4f33c2418785c06ab4e4890ac6410933a8cb6a9d703c3e1237db6",
+  "bytes": 9968418,
+  "pages": 13
+ },
+ "FTD-106": {
+  "title": "A comparative analysis of privacy-preserving large language models for automated echocardiography report analysis",
+  "role": "archive candidate",
+  "sha256": "05f3847b3946941c279662be8320d67ab7e052bc0568df7bf6273891d904f3e2",
+  "bytes": 1647990,
+  "pages": 10
+ },
+ "FTD-108": {
+  "title": "Digital Registrar: A Schema-First Framework for Multi-Cancer Privacy-Preserving Pathology Abstraction via Local LLMs",
+  "role": "archive candidate",
+  "sha256": "537eda461cecfb7cc4ece69ca0544976f5f177d19b74a6b9070bbaba97cb4bc5",
+  "bytes": 2947688,
+  "pages": 23
+ },
+ "FTD-111": {
+  "title": "Identifying Student Real Weaknesses: Learnable Error-Aware Distillation for Medical Question Answering",
+  "role": "archive candidate",
+  "sha256": "1d1f79af6b58154fc0a8a084a2e9de0948cfaa82d2412ca23fafe9b610ab4ef8",
+  "bytes": 1417809,
+  "pages": 23
+ },
+ "FTD-112": {
+  "title": "Diagnosing and Repairing Local Reasoning Preference Collapse in Medical Chain-of-Thought Distillation",
+  "role": "archive candidate",
+  "sha256": "32d55d9bb703e919af705d57491e489dc6c8a5e97c22eeccf7aeb9ef5be3f02a",
+  "bytes": 9519673,
+  "pages": 23
+ },
+ "FTD-113": {
+  "title": "Profile-aided distillation framework for personalized sleep analysis with compact models using LLM-guided synthetic data",
+  "role": "archive candidate",
+  "sha256": "08288b535b8a3e9c75c0cabeea7dab6bb85e5b834521a5975428f756d9055925",
+  "bytes": 2689779,
+  "pages": 21
+ },
+ "FTD-114": {
+  "title": "MedCoach: Enhancing Medical Reasoning in LLMs via Knowledge Graph-Augmented Chain-of-Thought Distillation",
+  "role": "archive candidate",
+  "sha256": "ed6efc954a51ad7d755c1ecdcb3fddb233ab305520fcc0a223a52f355da85608",
+  "bytes": 668135,
+  "pages": 20
+ },
+ "FTD-115": {
+  "title": "Knowledge-Augmented Multimodal Clinical Rationale Generation for Disease Diagnosis with Small Language Models",
+  "role": "archive candidate",
+  "sha256": "33abf06ff0a7659bb162a495542739a4c15610efef0a36fd05120ab5988f829e",
+  "bytes": 3382198,
+  "pages": 14
+ },
+ "FTD-116": {
+  "title": "Small LLMs for Medical NLP: A Systematic Analysis of Few-Shot, Constraint Decoding, Fine-Tuning and Continual Pre-Training in Italian",
+  "role": "archive candidate",
+  "sha256": "b97a663fae96b50155bbd9ff90e78d5cb8232f729ff1869c934c2def9095865f",
+  "bytes": 1316645,
+  "pages": 18
+ },
+ "FTD-118": {
+  "title": "Distillation of a Locally Deployable 8B Language Model for Lung Histology Abstraction: A 33-Report Proof-of-Concept Study",
+  "role": "archive candidate",
+  "sha256": "5b9d10a9276bec24967b7a69b861844f5ccab05d691d4c40e502e18661c697a0",
+  "bytes": 5892170,
+  "pages": 17
+ },
+ "FTD-119": {
+  "title": "Reinforcement learning for LLM-based explainable TCM prescription recommendation with implicit preferences from small language models",
+  "role": "archive candidate",
+  "sha256": "4e902ffd30c7d80a5ee12cdf6118dec4c0a569e228630d33350157ec761ef6f4",
+  "bytes": 4016584,
+  "pages": 28
+ },
+ "FTD-121": {
+  "title": "Democratizing cost-effective, agentic artificial intelligence to multilingual medical summarization through knowledge distillation",
+  "role": "archive candidate",
+  "sha256": "fb7134ca8f774d91da0b270fb626c51fa0ab9ab99d76bade1cbb684b7ed02ff6",
+  "bytes": 1862148,
+  "pages": 10
+ },
+ "FTD-122": {
+  "title": "ReasonMed: A 370K Multi-Agent Generated Dataset for Advancing Medical Reasoning",
+  "role": "archive candidate",
+  "sha256": "5d8a6cc7d9add6008d11ed875ac5d7b4b627e1ae87e9417558668696067bebbb",
+  "bytes": 1931180,
+  "pages": 22
+ },
+ "FTD-123": {
+  "title": "On the effectiveness of compact biomedical transformers",
+  "role": "archive candidate",
+  "sha256": "52cc57e88f4b90315489c41a8fe7918086dcc6867b001ab917cb77da630a2955",
+  "bytes": 1840478,
+  "pages": 9
+ },
+ "FTD-124": {
+  "title": "Echocardiography Report Translation and Inference Based on Parameter-Efficient Fine-Tuning of LLaMA Models",
+  "role": "archive candidate",
+  "sha256": "3397e29d8b83a7feaec8cc1c1c1622ea32abb05f5decb9db7ef920918fc643bc",
+  "bytes": 1530560,
+  "pages": 30
+ },
+ "FTD-126": {
+  "title": "Performance and safety of a fine-tuned small language model for pediatric emergency triage: A benchmark study",
+  "role": "archive candidate",
+  "sha256": "1d2d8c93211b7caaa28374e082cc018b804e71e97fddd463d1742222dc0b7d5f",
+  "bytes": 810120,
+  "pages": 16
+ },
+ "FTD-129": {
+  "title": "PharmAI: domain-specific QA generation by adaptive learning and fine-tuning of small language models",
+  "role": "archive candidate",
+  "sha256": "4b9683648af0206d980867de00e9607bff760a3722156a1878557ead4635ea7a",
+  "bytes": 900192,
+  "pages": 12
+ },
+ "FTD-133": {
+  "title": "Clinical Note Generation From Doctor-Patient Conversations Using Parameter-Efficient Fine-Tuning Large Language Models: Comparative Study",
+  "role": "archive candidate",
+  "sha256": "4cbae7a058a8a46a4a363612de6f7aa05f20c6e0559fba10da6c2f1dc98d7e47",
+  "bytes": 257340,
+  "pages": 11
+ },
+ "FTD-134": {
+  "title": "Lightweight transformers for clinical natural language processing",
+  "role": "archive candidate",
+  "sha256": "6cad43e746a2a374bfc5b146fc9c2d3069ed732cb52c48227b57f42d472001fd",
+  "bytes": 658069,
+  "pages": 28
+ },
+ "FTD-135": {
+  "title": "Multilingual Medical Reasoning for Question Answering with Large Language Models",
+  "role": "archive candidate",
+  "sha256": "3a92d419f249892ffcb8764363a8343240f65a73f7d75771ff1414dd439b18be",
+  "bytes": 7851838,
+  "pages": 23
+ },
+ "FTD-136": {
+  "title": "Performance of a Small Language Model Versus a Large Language Model in Answering Glaucoma Frequently Asked Patient Questions: Development and Usability Study",
+  "role": "archive candidate",
+  "sha256": "8390763525c473225b45f57b5165e7ce63c05d759bbf392deb98bea5a077cb55",
+  "bytes": 225117,
+  "pages": 10
+ },
+ "FTD-137": {
+  "title": "MedProb: Probing Internal Representations of Vision-Language Models for Medical Question Answering",
+  "role": "archive candidate",
+  "sha256": "278bef576fd1972f2f31e80763b983f358df992d03186aba50275c0047e20c9e",
+  "bytes": 4858035,
+  "pages": 39
+ },
+ "FTD-138": {
+  "title": "Low-energy small language models with retrieval-augmented generation can surpass large-model performance in rheumatology",
+  "role": "archive candidate",
+  "sha256": "7ae25e459de39748c181c238c63ef0bbb0796b5c1961fcef4fba40d222693927",
+  "bytes": 911653,
+  "pages": 6
+ },
+ "FTD-139": {
+  "title": "Reducing Annotation Costs Using Knowledge Distillation for Label‑Efficient Negation Detection in Radiology Reports: Multisite Internal Validation Study",
+  "role": "archive candidate",
+  "sha256": "1278b575052dfab0c1b7336e6a7afe3d4f114169ad01a1e2426e27e3235ae4f0",
+  "bytes": 743249,
+  "pages": 23
+ },
+ "FTD-140": {
+  "title": "Meerkat2: Bridging Global Reasoning and Local Knowledge for Efficient Medical AI",
+  "role": "archive candidate",
+  "sha256": "bbaf0f3cc98c4823ebadc837d64bebf6b5f308258d2472a3cbb39bc6c082d070",
+  "bytes": 1194833,
+  "pages": 19
+ },
+ "FTD-142": {
+  "title": "Distilling Knowledge in Gastroenterology: An Artificial Intelligence System for Assisting Colonoscopy and Pathology Report Review",
+  "role": "archive candidate",
+  "sha256": "a16b18b14f0d2cda197fa7e1ac369b7596ba18b32e10c31bd6e355172a6926f8",
+  "bytes": 334494,
+  "pages": 8
+ },
+ "FTD-144": {
+  "title": "A generalist biomedical vision-language model via multi-CLIP knowledge distillation",
+  "role": "archive candidate",
+  "sha256": "8140239415b23b32420b0d0069dd65dcdfb90b5a3a92cfa6baec55a6716433d5",
+  "bytes": 4386514,
+  "pages": 20
+ },
+ "FTD-145": {
+  "title": "ADMEDTAGGER: an annotation framework for distillation of expert knowledge for the Polish medical language",
+  "role": "archive candidate",
+  "sha256": "b36743e06dc62523f57f0da95c7b0ac1d789669b23393981519fc3d04e327241",
+  "bytes": 2251540,
+  "pages": 12
+ },
+ "FTD-146": {
+  "title": "MedCare: Advancing Medical LLMs through Decoupling Clinical Alignment and Knowledge Aggregation",
+  "role": "archive candidate",
+  "sha256": "f77c59d389dfab59ec83ac452ef59c7c0f0be19bd634e7dc45a0da59d9a15dc2",
+  "bytes": 1140080,
+  "pages": 20
+ },
+ "FTD-147": {
+  "title": "Distilling the knowledge from large-language model for health event prediction",
+  "role": "archive candidate",
+  "sha256": "d5f276a7eec741974378c59a8cbaec48b1058f96b4e72ba6b1dc2029da12c534",
+  "bytes": 1949060,
+  "pages": 11
+ },
+ "FTD-148": {
+  "title": "Teacher-student-machine interaction autonomous learning: a structured LLM-integrated framework for developing independent clinical reasoning in residency training",
+  "role": "archive candidate",
+  "sha256": "b89d815e64206cde8e89821f089ac825d7635b97807870293ea3297e57090cb1",
+  "bytes": 1800434,
+  "pages": 12
+ },
+ "FTD-150": {
+  "title": "Optimizing Patient Feedback With Generative Adversarial Network Leveraging Knowledge Distillation to Improve Healthcare",
+  "role": "archive candidate",
+  "sha256": "4bf6fd3e10c84b6ee1c79b552c4f75a43ee8c38b4712f08674c514dcb6189e16",
+  "bytes": 2881214,
+  "pages": 14
+ },
+ "FTD-152": {
+  "title": "Knowledge distillation for named entity recognition in traditional chinese medicine",
+  "role": "archive candidate",
+  "sha256": "481836efe2437532ce10b93c3c02df5b3b50ddd252428e7df35b53b6450b7dae",
+  "bytes": 3346221,
+  "pages": 20
+ },
+ "FTD-153": {
+  "title": "Ethical Implications of Small Language Models (SLMs) in Healthcare Applications",
+  "role": "archive candidate",
+  "sha256": "7e9f4cdfe88c94d0f69cc200333f5fff54e6a59d650532d2dc837b0a3719e5cd",
+  "bytes": 277282,
+  "pages": 5
+ },
+ "FTD-155": {
+  "title": "Clinician expertise and prompt engineering enhance cancer information extraction in electronic health records by small language models",
+  "role": "archive candidate",
+  "sha256": "1e6b70506f00c0c7bd333395fc5525ff11d6cc023880e1702c7ec8ae198c612d",
+  "bytes": 2056069,
+  "pages": 13
+ },
+ "FTD-156": {
+  "title": "Automated phenotyping of ophthalmologic diseases from routine medical records using small language models and the human phenotype ontology (HPO)",
+  "role": "archive candidate",
+  "sha256": "340a2bd01614c2598facbe983ebd1e2a299333392f9191e0e84a2e79c50b1da9",
+  "bytes": 1367114,
+  "pages": 6
+ },
+ "FTD-157": {
+  "title": "A dual-teacher cross-modal knowledge distillation framework integrating visual and textual modalities for neonatal jaundice diagnosis",
+  "role": "archive candidate",
+  "sha256": "6f90fee295279062c704a14f5d0b87da55ddaf976561b1c6a3033aae9beb9fca",
+  "bytes": 3469191,
+  "pages": 16
+ },
+ "FTD-159": {
+  "title": "Automated Skin Cancer Report Generation via a Knowledge-Distilled Vision-Language Model",
+  "role": "archive candidate",
+  "sha256": "9716879240cdfd60b741d6d537fd54737a0b6f9a88def508772200a4a1bd7aa7",
+  "bytes": 4043772,
+  "pages": 16
+ },
+ "FTD-160": {
+  "title": "RadStructAgent: agentic structuring of free-text chest X-ray reports with small language models",
+  "role": "archive candidate",
+  "sha256": "2bb231366e391274d7bda62aad5420539620e3cc647b67fd0e153ab73e94c8ba",
+  "bytes": 806839,
+  "pages": 11
+ },
+ "FTD-161": {
+  "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+  "role": "archive candidate",
+  "sha256": "4217f119931bd9f3bc32929dced56724a2b128e088a7db154800dbc581b29617",
+  "bytes": 5175755,
+  "pages": 62
+ },
+ "FTD-164": {
+  "title": "Learning to Diagnose Privately: DP-Powered LLMs for Radiology Report Classification",
+  "role": "archive candidate",
+  "sha256": "cd47a6f7ef441cd1bdb5fee4790e2388bd12b5149a6bc1039df96c65fdb63f56",
+  "bytes": 3379967,
+  "pages": 12
+ },
+ "FTD-166": {
+  "title": "Small language models learn enhanced reasoning skills from medical textbooks",
+  "role": "archive candidate",
+  "sha256": "b141fc06b1e6db9d9c8bf4f3ad743bbd6e622996fb4dd5f45065c8a928a198e3",
+  "bytes": 1411042,
+  "pages": 10
+ },
+ "FTD-167": {
+  "title": "Fine-tuning large language models for improved health communication in low-resource languages",
+  "role": "archive candidate",
+  "sha256": "725f7c857a347fe36eb0fe17e5593fb95745fa2eeb9860db02f8f744b86a191d",
+  "bytes": 1038350,
+  "pages": 11
+ },
+ "FTD-168": {
+  "title": "Proof-of-concept study of a small language model chatbot for breast cancer decision support - a transparent, source-controlled, explainable and data-secure approach",
+  "role": "archive candidate",
+  "sha256": "bf9818a3c41cd54fac3f11814e1d8fa93e6a68184eda12955d17323139ddd1df",
+  "bytes": 1154916,
+  "pages": 12
+ },
+ "FTD-169": {
+  "title": "Real-time structuring of the clinical information section for dopamine transporter SPECT reporting with a small language model pipeline: development and external validation",
+  "role": "archive candidate",
+  "sha256": "0b41465ea8718738e52033ff8af56b368057a60e516462c62babb161fc4f7f26",
+  "bytes": 1336360,
+  "pages": 9
+ },
+ "FTD-170": {
+  "title": "Reaping the Fruits of LLM Pruning: Towards Small Language Models for Efficient Non-Coding Variant Effect Prediction",
+  "role": "archive candidate",
+  "sha256": "4226234174903591ea882a9ee04bf4aeb97da7f8bb5604fa15211fca8eefdf7d",
+  "bytes": 715415,
+  "pages": 12
+ },
+ "FTD-171": {
+  "title": "Leveraging Artificial Intelligence to Uncover Symptom Burden in Palliative Care: Analysis of Nonscheduled Visits Using a Phi-3 Small Language Model",
+  "role": "archive candidate",
+  "sha256": "a14b5d28045dab57cf94c42b6f42137d74bb2937e8b6cb62de1f0dfa010643f5",
+  "bytes": 399655,
+  "pages": 9
+ },
+ "FTD-173": {
+  "title": "Optimizing Small Local Language Models for Culturally Competent Mental Health Counseling: Comparative Evaluation With GPT-4o by Psychiatrists",
+  "role": "archive candidate",
+  "sha256": "ac1444027007e833c7c1bfd70d739ea386a6d7f3a6854fd469d0f67de5dbe888",
+  "bytes": 1870681,
+  "pages": 14
+ },
+ "FTD-174": {
+  "title": "Chain of Thought Strategy for Smaller LLMs for Medical Reasoning",
+  "role": "archive candidate",
+  "sha256": "142d99ccc759d1f425f909479fc65eb9d738e72fd9c915c166db5fc9d5f306d5",
+  "bytes": 167706,
+  "pages": 5
+ },
+ "FTD-175": {
+  "title": "An Empirical Evaluation of Low-Rank Adapted Vision-Language Models for Radiology Image Captioning",
+  "role": "archive candidate",
+  "sha256": "b25b7d2d64f5213f579224c4b1bfabe32a214953afdb84e85c2ff593a28aa611",
+  "bytes": 1695973,
+  "pages": 29
+ },
+ "FTD-176": {
+  "title": "ClinHallu: A Benchmark for Diagnosing Stage-Wise Hallucinations in Medical MLLM Reasoning",
+  "role": "archive candidate",
+  "sha256": "fddc18101187863343df08d0ebd324da4f13a6425f585a416fc1ce39e56119ba",
+  "bytes": 1560277,
+  "pages": 21
+ },
+ "FTD-177": {
+  "title": "MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models",
+  "role": "archive candidate",
+  "sha256": "2920b927937c68c661b5f822c9f2f4899630c13184c8f69dd6a2e954debb6148",
+  "bytes": 2844938,
+  "pages": 16
+ },
+ "FTD-178": {
+  "title": "MedHal: A Synthetic Dataset for Medical Hallucination Detection",
+  "role": "archive candidate",
+  "sha256": "faa09407f40d8d12b2b2115d21a961ca939c7ed84f8c15617d107b0c2d470b68",
+  "bytes": 274589,
+  "pages": 21
+ },
+ "FTD-179": {
+  "title": "A framework to assess clinical safety and hallucination rates of LLMs for medical text summarisation",
+  "role": "archive candidate",
+  "sha256": "daf9cf416746e9bf7f9a24b5d1c74d67e5ecbd019cb1939e11b9ce67246c7fbf",
+  "bytes": 2740369,
+  "pages": 15
+ },
+ "FTD-180": {
+  "title": "AI-powered radiology report simplification in Arabic: A prospective evaluation of patient-perceived understandability and clinical safety",
+  "role": "archive candidate",
+  "sha256": "5b275ba8ad45ba99b4ef0a97c3183c64e3583b501ffe6f3a80583050cfeeea4f",
+  "bytes": 1615252,
+  "pages": 7
+ },
+ "FTD-181": {
+  "title": "A Multilingual AI-Driven Conversational System for Cervical Cancer Awareness and Risk Assessment: Development and Evaluation Study",
+  "role": "archive candidate",
+  "sha256": "33559b34f5333041acb3ec66c741eb0fc416e92a24d57e4ec161cd559e8c4f1b",
+  "bytes": 645716,
+  "pages": 14
+ },
+ "FTD-182": {
+  "title": "Almanac - Retrieval-Augmented Language Models for Clinical Medicine",
+  "role": "archive candidate",
+  "sha256": "6194d6b7f0cb040c5148eb15e5ed77a74913d158d5267f5f697f61e4d0395a95",
+  "bytes": 2055458,
+  "pages": 11
+ },
+ "FTD-183": {
+  "title": "Authentic Sources, Potentially Unsafe Conclusions: Evidence Traceability Does Not Ensure Clinical Reliability in Retrieval-Augmented Generation for Perioperative IBD",
+  "role": "archive candidate",
+  "sha256": "62215692205ce0c88abc3d321eb6428d2848cc8c9ecaa15c7df139cf20d61796",
+  "bytes": 3833343,
+  "pages": 13
+ },
+ "FTD-184": {
+  "title": "When the therapist hallucinates: AI, psychedelics, and the risks of unsupervised digital mental health care",
+  "role": "archive candidate",
+  "sha256": "edd85902eaa666b1aad8dd1ebba93c8e95910166908198c8fce7b02282472608",
+  "bytes": 260175,
+  "pages": 5
+ },
+ "FTD-188": {
+  "title": "Compliance and factuality of large language models for clinical research document generation",
+  "role": "archive candidate",
+  "sha256": "116d2f6901072c0d34723b413b16aadeb241dd801e5099bea1550e9618a99d1c",
+  "bytes": 2552851,
+  "pages": 10
+ },
+ "FTD-190": {
+  "title": "A medically grounded LLM agent-based tool to detect patient safety events in medical records",
+  "role": "archive candidate",
+  "sha256": "c02ecb1bfae8e473a2000bc08f9972c8c8382cf573fd7b64ef85e58a353fd71f",
+  "bytes": 831209,
+  "pages": 13
+ },
+ "FTD-191": {
+  "title": "When the Algorithm Becomes the Dietitian: Large Language Model Hallucinations, Algorithmic Food Environments, and the Erosion of Nutritional Autonomy",
+  "role": "archive candidate",
+  "sha256": "66f2b746ae39c15e634c2df0a8cc68c2289cd5ce40226e58e6ea0afc3768818b",
+  "bytes": 1513344,
+  "pages": 17
+ },
+ "FTD-192": {
+  "title": "Large Language Model Hallucinations in Spine Surgery: A Comparative Analysis of Clinician vs Patient-Level Prompts",
+  "role": "archive candidate",
+  "sha256": "5f92e4cf72e335d59f7535c2db48bba297920029265c9509639d1c494039de0d",
+  "bytes": 694433,
+  "pages": 8
+ },
+ "FTD-194": {
+  "title": "Augmenting patient safety surveillance in radiation oncology with large language model-based root cause analysis: A proof-of-concept study",
+  "role": "archive candidate",
+  "sha256": "579cc8185edb1b946109821b9153e366f12f80601827409eee7e9eb881f46bd9",
+  "bytes": 944467,
+  "pages": 18
+ },
+ "FTD-195": {
+  "title": "ATEdrug: A reliable human-in-the-loop annotation scheme for aspect term extraction and polarity detection in drug reviews",
+  "role": "archive candidate",
+  "sha256": "dc61f3934feb4c6359fbb9030988bc4539b4858ea1159b9b59dcbcdf5a533130",
+  "bytes": 1187134,
+  "pages": 16
+ },
+ "FTD-196": {
+  "title": "Reducing Hallucinations and Trade-Offs in Responses in Generative AI Chatbots for Cancer Information: Development and Evaluation Study",
+  "role": "archive candidate",
+  "sha256": "97337054f103fc4025a143a4fea28900d91b18c560bbac3d323b44e9f158cffa",
+  "bytes": 332336,
+  "pages": 11
+ },
+ "FTD-198": {
+  "title": "HalluciGuard-eye: knowledge graph-enhanced retrieval-augmented generation for hallucination detection and mitigation in ophthalmic multimodal large language models",
+  "role": "archive candidate",
+  "sha256": "0a3092d428e1d0610c1bd76d24013727ded2cd1efa9b33154590e646a5984a1a",
+  "bytes": 5439959,
+  "pages": 18
+ },
+ "FTD-200": {
+  "title": "A scalable framework for evaluating multiple language models through cross-domain generation and hallucination detection",
+  "role": "archive candidate",
+  "sha256": "10502bd9678059992c3d3dd88540cecf8ae3e315b90f4efc7ffd9628f9a8ec79",
+  "bytes": 2344308,
+  "pages": 16
+ },
+ "FTD-201": {
+  "title": "Large language models encode clinical knowledge",
+  "role": "archive candidate",
+  "sha256": "969d7f5ae18a244a4fc156914e6200c4962fac11132ac6a9a2518ae58e4741d4",
+  "bytes": 4867390,
+  "pages": 28
+ },
+ "FTD-202": {
+  "title": "Visual Large Language Models in Radiology: A Systematic Multimodel Evaluation of Diagnostic Accuracy and Hallucinations",
+  "role": "archive candidate",
+  "sha256": "53251b60262c0126801eeb9e8332550bb3e3c287f0b6c5d4ef510e738abc50f3",
+  "bytes": 2517602,
+  "pages": 13
+ },
+ "FTD-205": {
+  "title": "Hyper-RAG: combating LLM hallucinations using hypergraph-driven retrieval-augmented generation",
+  "role": "archive candidate",
+  "sha256": "d0866d0f779d5c394eef020da3b30bdf9b541c815a53889e79f948cce685f254",
+  "bytes": 2709170,
+  "pages": 16
+ },
+ "FTD-206": {
+  "title": "Four large language models in parent-oriented education for pediatric flexible flatfoot: Quality, readability, hallucination, and reproducibility",
+  "role": "archive candidate",
+  "sha256": "233b0b2bf27ce000640aefa3cf10c9e129d5303ec8f2b9a6e2b42fa990231e48",
+  "bytes": 2252967,
+  "pages": 15
+ },
+ "FTD-207": {
+  "title": "Comparative Evaluation of ChatGPT-5.2, Claude Sonnet 4.5, and DeepSeek-V3.2 for Rosacea-Related Information: Accuracy, Reliability, Readability, and Reference Hallucinations",
+  "role": "archive candidate",
+  "sha256": "57251b6e0a6d68991fc573c697a0332d5cacc40914f695378413952735d56d6f",
+  "bytes": 1401155,
+  "pages": 18
+ },
+ "FTD-208": {
+  "title": "Building and Beta-Testing Be Well Buddy Chatbot, a Secure, Credible and Trustworthy AI Chatbot That Will Not Misinform, Hallucinate or Stigmatize Substance Use Disorder: Development and Usability Study",
+  "role": "archive candidate",
+  "sha256": "175f0d6210aaa08a649e401750a9a9715559b98238ee18bb94cd37d0566bdd9b",
+  "bytes": 439270,
+  "pages": 8
+ },
+ "FTD-209": {
+  "title": "Enhancing Large Language Model Reliability: Minimizing Hallucinations with Dual Retrieval-Augmented Generation Based on the Latest Diabetes Guidelines",
+  "role": "archive candidate",
+  "sha256": "1d8d4346b7b178dba801c964ddb5a11cb5c76d75d3fa98deea7f3e8d5c097671",
+  "bytes": 1113960,
+  "pages": 14
+ },
+ "FTD-210": {
+  "title": "Retrieve-Then-Verify for Evaluating Evidence Support and Hallucination in Large Language Model-Generated Medical Information: Empirical Study",
+  "role": "archive candidate",
+  "sha256": "ec18a4ea8b793b408bf0842f6b084d9ec47f5985e55653ba9d163b54019290d4",
+  "bytes": 1288759,
+  "pages": 19
+ },
+ "FTD-212": {
+  "title": "Omission and hallucination prevalence of clinical guidelines in diagnostic large language model outputs",
+  "role": "archive candidate",
+  "sha256": "2ff3b8e9f00e6ebf6273bf990c2089125cb1f631de5e64275b16b6bff1e8a471",
+  "bytes": 1484259,
+  "pages": 8
+ },
+ "FTD-213": {
+  "title": "Mitigating hallucinations in synthesized clinical texts to improve multimodal deep learning for dermatology",
+  "role": "archive candidate",
+  "sha256": "74d2fe52ec5d21f66e8c48ab89b674380cae03a2152fdf1eb78b702104bfbb32",
+  "bytes": 2786442,
+  "pages": 12
+ },
+ "FTD-214": {
+  "title": "Hallucination risk and trustworthiness of generative AI systems based on IVMPF-MABAC decision-making strategies",
+  "role": "archive candidate",
+  "sha256": "5b9da5cd05ed51010c7b5fdcbae95931d6fc86c36f2cb04553956b10ab55a5b9",
+  "bytes": 2948946,
+  "pages": 15
+ },
+ "FTD-216": {
+  "title": "Hallucinated Evidence and Real-World Risk-Physicians' Intent to Act on AI-Generated Abstracts in Emergency Medicine and Trauma Surgery: Cross-Sectional, Vignette-Based Diagnostic Accuracy Study",
+  "role": "archive candidate",
+  "sha256": "7051ac594a6fc40e1d7a7fb451e3082cc4fbc39680225511a1914df24dbba2fe",
+  "bytes": 345163,
+  "pages": 14
+ },
+ "FTD-219": {
+  "title": "A reproducible statistical evaluation framework for large-sample assessment of AI-generated medical references: cross-platform application of the reference hallucination score",
+  "role": "archive candidate",
+  "sha256": "da11867fb9bbf25327bcbecbbbf8928540a4b78a24b8ef5c9578714eb209840c",
+  "bytes": 1265450,
+  "pages": 9
+ },
+ "FTD-220": {
+  "title": "Multi-model assurance analysis showing large language models are highly vulnerable to adversarial hallucination attacks during clinical decision support",
+  "role": "archive candidate",
+  "sha256": "8cb37d8592bd0beeaaefcb6129bda2a251af1552249289e964d829eba322674e",
+  "bytes": 1355310,
+  "pages": 7
+ },
+ "FTD-221": {
+  "title": "MEGA-RAG: a retrieval-augmented generation framework with multi-evidence guided answer refinement for mitigating hallucinations of LLMs in public health",
+  "role": "archive candidate",
+  "sha256": "06062b5fbb4a21b513020e64e0f9d501e3abfbe3861e3a7e20649ee3acd52741",
+  "bytes": 3307974,
+  "pages": 12
+ },
+ "FTD-222": {
+  "title": "Large Language Models in Medicine: Clinical Applications, Technical Challenges, and Ethical Considerations",
+  "role": "archive candidate",
+  "sha256": "f0aab82a01d1758a2fde4a4c500e9570e81eee0153a59ffdc7b0d221590283b3",
+  "bytes": 223244,
+  "pages": 11
+ },
+ "FTD-224": {
+  "title": "Automated Audit and Self-Correction Algorithm for Seg-Hallucination Using MeshCNN-Based On-Demand Generative AI",
+  "role": "archive candidate",
+  "sha256": "1c04cdc926c548988c66fa7e24d5f4572e7779894ef543e236a7eac61ebca4bc",
+  "bytes": 4848610,
+  "pages": 17
+ },
+ "FTD-225": {
+  "title": "AI in conjunctivitis research: assessing ChatGPT and DeepSeek for etiology, intervention, and citation integrity via hallucination rate analysis",
+  "role": "archive candidate",
+  "sha256": "3b680cbd144926c7084522181089e397f1a0b814f93aa579eecabb5e04120939",
+  "bytes": 2393643,
+  "pages": 13
+ },
+ "FTD-226": {
+  "title": "Reference Hallucination Score for Medical Artificial Intelligence Chatbots: Development and Usability Study",
+  "role": "archive candidate",
+  "sha256": "2ffaaa89fba60944f98e5f073eddfd01df51f0959b76f09247ab4eedad7a0c95",
+  "bytes": 146603,
+  "pages": 11
+ },
+ "FTD-227": {
+  "title": "Improving Factuality by Contrastive Decoding with Factual and Hallucination Prompts",
+  "role": "archive candidate",
+  "sha256": "5296e51c42b8208c1095bfb54f0d956c130a60a0c0c2258c4c4ed2025bfc4d67",
+  "bytes": 554238,
+  "pages": 15
+ },
+ "FTD-229": {
+  "title": "Severity Stratification Changes What Hallucination Rates Mean: An Item-Matched Audit of Five Large Language Models in Orthodontic Decision Support",
+  "role": "archive candidate",
+  "sha256": "6fc54dcfccfea3991653b298e5ac63d30c6ea2b21ae4b618a1a0f7dfafdb36a8",
+  "bytes": 1280536,
+  "pages": 20
+ },
+ "FTD-231": {
+  "title": "Performance Evaluation of GPT-5, Grok 4, and DeepSeek R1 in Interpreting Complete Blood Count Reports for Hematologic Diseases: Retrospective Comparative Study",
+  "role": "archive candidate",
+  "sha256": "0ec6e73b8b397b1dc61afa795d9576700a97c65e55e68a4029f1c2c4535a85d2",
+  "bytes": 4719562,
+  "pages": 13
+ },
+ "FTD-232": {
+  "title": "Performance and Hallucination Analysis of Large Language Models on European Anesthesiology Examinations: Cross-Sectional Comparative Study",
+  "role": "archive candidate",
+  "sha256": "3dc566a4c1fd1d1bb39e27c8f923e4fabdfa83207bddd7bf2ea11a068f949bec",
+  "bytes": 265891,
+  "pages": 10
+ },
+ "FTD-233": {
+  "title": "Mechanism-aware benchmarking of large language models as learning aids in pediatric difficult airway training: true hallucinations vs. false contraindications",
+  "role": "archive candidate",
+  "sha256": "3fe53679136622e687e241ab27489be79ebe797ea12bf02d90db4f2974faa07c",
+  "bytes": 2690386,
+  "pages": 11
+ },
+ "FTD-235": {
+  "title": "Hallucination Rate of Peer-Reviewed Citations Generated by Large Language Models in Neurocritical Care",
+  "role": "archive candidate",
+  "sha256": "01c9028e447d813f89ddc96c7202edad99a206496fffd344ca26795354408a33",
+  "bytes": 1271680,
+  "pages": 14
+ },
+ "FTD-238": {
+  "title": "Evaluating Large Language Model Platforms for Medical Nutrition Therapy in Autism Spectrum Disorder: Quality, Guideline Concordance, Readability, and Hallucinations",
+  "role": "archive candidate",
+  "sha256": "91e9b6e92f2b5cacaa36c396ceb0166bd87ad999fad001fcfcacd5edab968412",
+  "bytes": 1335533,
+  "pages": 21
+ },
+ "FTD-239": {
+  "title": "Benchmarking publicly accessible large language models for English-language patient-facing acute pancreatitis information: a cross-sectional study of quality, transparency, and readability",
+  "role": "archive candidate",
+  "sha256": "75e4bd2c2881718ca5fadc9ff28813399bcf038fb61fbcf7cb4c98af49f9c34f",
+  "bytes": 1407881,
+  "pages": 16
+ },
+ "FTD-241": {
+  "title": "An Information-Theoretic Model of Abduction for Detecting Hallucinations in Explanations",
+  "role": "archive candidate",
+  "sha256": "66eb3afcd63a7bcb2035cfcaed70b2f0383b98f54eb95b80043850f9bdb627fd",
+  "bytes": 1873828,
+  "pages": 48
+ },
+ "FTD-242": {
+  "title": "Analysis Model for Infant Incubator Adverse Events Using Retrieval-Augmented Generation Combined With Dual-Adapter Fine-Tuning: Development and Evaluation Study",
+  "role": "archive candidate",
+  "sha256": "12c9e7f0cacb6539e5ef83fc9e0f989338440c8f8613a83d15dc0ddd0c8530c3",
+  "bytes": 1772065,
+  "pages": 25
+ },
+ "FTD-243": {
+  "title": "AI hallucinations in health professions education: A mixed-methods evaluation of citation, factual, and data accuracy",
+  "role": "archive candidate",
+  "sha256": "269723f78a01735438c1a3ecf40e6f61f570426eae750595acdc5904ffba4a46",
+  "bytes": 1293696,
+  "pages": 12
+ },
+ "FTD-247": {
+  "title": "Integrating AI into clinical education: evaluating general practice trainees' proficiency in distinguishing AI-generated hallucinations and impacting factors",
+  "role": "archive candidate",
+  "sha256": "4729e42581a52ae35aa9d316e266b8777d306013d6d947251e6aaaf8cb99e5b2",
+  "bytes": 1433473,
+  "pages": 9
+ },
+ "FTD-248": {
+  "title": "Large Language Models, scientific knowledge and factuality: A framework to streamline human expert evaluation",
+  "role": "archive candidate",
+  "sha256": "f86e82028b13de0d01a7db37a0e2e41d42a6f0f6ee596dc9d41b8c1e8417ad5f",
+  "bytes": 1883986,
+  "pages": 19
+ },
+ "FTD-249": {
+  "title": "Learning to Fake It: Limited Responses and Fabricated References Provided by ChatGPT for Medical Questions",
+  "role": "archive candidate",
+  "sha256": "cab0e6ea7f19107ff59dcad3adf08fb1a3d4de3417d7d9977c953ad7af55beba",
+  "bytes": 612913,
+  "pages": 9
+ },
+ "FTD-251": {
+  "title": "Uncertainty Quantification for Clinical Outcome Predictions with (Large) Language Models",
+  "role": "archive candidate",
+  "sha256": "7fd5178bbc09e400ea5bf8146bdc8e73098ca5a973a0b46ec21c6bc0f6e6d9a0",
+  "bytes": 1451822,
+  "pages": 12
+ },
+ "FTD-254": {
+  "title": "Multidimensional evaluation of large language models on the AAP in-service examination: Assessing accuracy, calibration, and citation reliability",
+  "role": "archive candidate",
+  "sha256": "de5676fdcffae0adc7c88dc2bf75fe55cdc783380c93064d23a4feabf051c367",
+  "bytes": 1224586,
+  "pages": 19
+ },
+ "FTD-256": {
+  "title": "An adaptive differential privacy framework for clinical llms with context-aware noise calibration, hierarchical budgeting, and real-time auditing",
+  "role": "archive candidate",
+  "sha256": "e5e71f92f524e7ea40ffadaaace7f91d058ec10dc5d48c6d823ec7dc4488eb00",
+  "bytes": 4400317,
+  "pages": 25
+ },
+ "FTD-257": {
+  "title": "Detecting hallucinations in large language models using semantic entropy",
+  "role": "archive candidate",
+  "sha256": "52e7ad2740b25cc7697b69e12d69ca0dde844eca9f79dfa304a79be5b0e99c1a",
+  "bytes": 2294477,
+  "pages": 12
+ },
+ "FTD-258": {
+  "title": "Uncertainty-Aware Selective Prediction in Brain-Tumour MRI Classification: Selective Risk Reduction and Component-Wise Reliability Findings",
+  "role": "archive candidate",
+  "sha256": "d51086e5b9a569c18fdbdd3bcb74c8711f6bd60cf7fc0a12f35870ac26939c05",
+  "bytes": 2678690,
+  "pages": 34
+ },
+ "FTD-259": {
+  "title": "Semantic Consistency-Based Uncertainty Quantification for Factuality in Radiology Report Generation",
+  "role": "archive candidate",
+  "sha256": "9e419ad1fbcefa866b42e9ab15fcaab98385c92e466964e5b3a2e8e3188e59a4",
+  "bytes": 2308497,
+  "pages": 29
+ },
+ "FTD-261": {
+  "title": "Diagnostic Performance and Confidence Calibration of Large Language Models for Bone Tumor Radiographs",
+  "role": "archive candidate",
+  "sha256": "5224381ccec6cd360b0d7f829028d935ac5a99c76961cd6ffbe9642f5f564125",
+  "bytes": 819796,
+  "pages": 13
+ },
+ "FTD-262": {
+  "title": "Structured Schemas for Provenance-Rich, LLM-Assisted QSP Model Calibration",
+  "role": "archive candidate",
+  "sha256": "eb48452e06408df723a3298abca439ec3da1fb54090d9c64fcfd27b89a384191",
+  "bytes": 751792,
+  "pages": 11
+ },
+ "FTD-263": {
+  "title": "MIRA: A Bilingual Benchmark for Medical Information Response Audit",
+  "role": "archive candidate",
+  "sha256": "e31eb32cfcdb666347481f25e7e425254dbadeb56d6525902d36c39abea6181e",
+  "bytes": 2465940,
+  "pages": 23
+ },
+ "FTD-264": {
+  "title": "RheumBench: A Specialist-Validated Rubric-Based Benchmark for Evaluating Large Language Models in Rheumatology",
+  "role": "archive candidate",
+  "sha256": "d9dde758faf9937f2ccf055233e8ae0468a3b0b642edefd11a788a1b860e7e86",
+  "bytes": 3144995,
+  "pages": 16
+ },
+ "FTD-266": {
+  "title": "End-to-End Pipeline Integrating Local Small Language Models and Machine Learning for Data Extraction and Stroke Outcome Prediction in Emergency Department",
+  "role": "archive candidate",
+  "sha256": "8bf6c378a25e0e2c68eacfc66e4bd864f5f01d2e5bdd9d2b16db90dd45571d75",
+  "bytes": 4476236,
+  "pages": 13
+ },
+ "FTD-267": {
+  "title": "Navigating uncertainty matters: Evaluating large language models for drug-drug interaction identification",
+  "role": "archive candidate",
+  "sha256": "5d009c87b183f36831553e0ce5e8439f442e00aec2ff0095e2e7ab07f3f4bdb7",
+  "bytes": 302265,
+  "pages": 14
+ },
+ "FTD-269": {
+  "title": "A Self-Controlled Benchmark of Retrieval-Augmented Generation for Large Language Models on Clinical Guideline Questions",
+  "role": "archive candidate",
+  "sha256": "a9d026925b9325c5c9daae1ef5d336ba83d6dcc647d315db73b809ec0e24bc18",
+  "bytes": 1660031,
+  "pages": 22
+ },
+ "FTD-270": {
+  "title": "Generative AI in medical education: feasibility and educational value of LLM-generated clinical cases with MCQs",
+  "role": "archive candidate",
+  "sha256": "20db58a69787445fdbe034e0f4407dd26fb8ba862c916a5347f49ae69bd5e4ff",
+  "bytes": 1081988,
+  "pages": 8
+ },
+ "FTD-271": {
+  "title": "Benchmarking large language models on the United States medical licensing examination for clinical reasoning and medical licensing scenarios",
+  "role": "archive candidate",
+  "sha256": "82534b525cc63204dd389892c182329114143eb7148ac3066b6e11bc03f8bc88",
+  "bytes": 3107328,
+  "pages": 16
+ },
+ "FTD-273": {
+  "title": "URGen: Uncertainty-guided Retrieval-augmented Generation for Guideline-Grounded Medical Question Answering",
+  "role": "archive candidate",
+  "sha256": "bb792a1bcd50800e7259ff602d5d947082b2699b7a9723529228e69239bdba22",
+  "bytes": 1276291,
+  "pages": 19
+ },
+ "FTD-275": {
+  "title": "From \"assistant\" to \"autonomous\": legal liability and ethical traceability frameworks for generative AI in clinical misdiagnosis scenarios, with a special focus on paediatrics",
+  "role": "archive candidate",
+  "sha256": "850d5d907825fb1bf19b40ebf813bafc3041458117a736ad161569422c06bbf8",
+  "bytes": 770461,
+  "pages": 14
+ },
+ "FTD-278": {
+  "title": "DermaGPT a federated multimodal framework with a meta learned trust function for interpretable dermatology diagnostics",
+  "role": "archive candidate",
+  "sha256": "9b983efc35653e041f7456c494ab3817616f95a238a7cd199019efb18ee09063",
+  "bytes": 4278764,
+  "pages": 27
+ },
+ "FTD-279": {
+  "title": "Comparative assessment of quality, consistency, and reference accuracy of MIH-related clinical information generated by ChatGPT-4o and DeepSeek R1",
+  "role": "archive candidate",
+  "sha256": "5f03802bf420a34c3f70fe727376b51a9cabfb4820d4c2fa481e8108e1316ce0",
+  "bytes": 1277069,
+  "pages": 10
+ },
+ "FTD-281": {
+  "title": "Large Language Model-Powered AI-Assisted Simulated Patient for Nursing Education: Quasi-Experimental Study",
+  "role": "archive candidate",
+  "sha256": "433e30429f74e44ac73b7ed7bfae16f50b17de94409791fd6b4da36d1b814661",
+  "bytes": 333503,
+  "pages": 13
+ },
+ "FTD-282": {
+  "title": "Performance of Large Language Models in Numerical Versus Semantic Medical Knowledge: Cross-Sectional Benchmarking Study on Evidence-Based Questions and Answers",
+  "role": "archive candidate",
+  "sha256": "bf377a712eae42a7522f94abe801132babdd3ddb6cb869f3cfb05ebced771ba8",
+  "bytes": 277423,
+  "pages": 11
+ },
+ "FTD-283": {
+  "title": "Limitations of large language models in clinical problem-solving arising from inflexible reasoning",
+  "role": "archive candidate",
+  "sha256": "3091b7dbc2145251df2aa545c770395fb710a9e9a43b3363d35718b92db21f74",
+  "bytes": 3850538,
+  "pages": 12
+ },
+ "FTD-285": {
+  "title": "An Automatic and End-to-End System for Rare Disease Knowledge Graph Construction Based on Ontology-Enhanced Large Language Models: Development Study",
+  "role": "archive candidate",
+  "sha256": "847850d42ec1d1a65e253f496c7796a29639cd272f07b9cd3a1f4394bdfa66f8",
+  "bytes": 1424980,
+  "pages": 14
+ },
+ "FTD-287": {
+  "title": "When is AI \"just another innovation\"? A comparative conceptual analysis of artificial intelligence and evidence-based practice implementation",
+  "role": "archive candidate",
+  "sha256": "4376ca0dafa74daae17cdd5b2c3dfde04999fe36ab092195709d5e29eba639bf",
+  "bytes": 1442995,
+  "pages": 13
+ },
+ "FTD-289": {
+  "title": "Predicting Momentary Suicidal Ideation From Smartphone Screenshots Using Vision-Language Models: Prospective Machine Learning Study",
+  "role": "archive candidate",
+  "sha256": "b5cc442fe7a8e74654fa391296f2f3061db2822021bd9c3ca6f1d44f6408694d",
+  "bytes": 1381634,
+  "pages": 19
+ },
+ "FTD-291": {
+  "title": "M3: Conversational LLMs simplify secure clinical data access, understanding, and analysis",
+  "role": "archive candidate",
+  "sha256": "9d4e96205c8fdc71d1a07fb2c55cc4264ff1b161b365e9193253d4e2867ae876",
+  "bytes": 1144697,
+  "pages": 20
+ },
+ "FTD-292": {
+  "title": "LLM-Assisted Reanalysis of Unsolved Rare Disease Genomes Increases Diagnostic Yield",
+  "role": "archive candidate",
+  "sha256": "dfaf0b3c05324a507c50f5735186383d03aca1eee45df068bae19a8934dca85c",
+  "bytes": 1165295,
+  "pages": 16
+ },
+ "FTD-293": {
+  "title": "Evaluating large language models for diagnostic reasoning from unstructured clinical narratives in epilepsy",
+  "role": "archive candidate",
+  "sha256": "160dcf0dfc91ada7122411d3947120c1175095780ea97334b3714efca830b71f",
+  "bytes": 1448735,
+  "pages": 11
+ },
+ "FTD-294": {
+  "title": "Enabling Episode-Level Transparency in Value-Based Care Through Large Language Model-Driven Provider Directories",
+  "role": "archive candidate",
+  "sha256": "b167838d53c7ae288b28193f97a70492cadb41574286b8831f2d14f293754f18",
+  "bytes": 162944,
+  "pages": 6
+ },
+ "FTD-295": {
+  "title": "Comparison of GPT-5 and GPT-4o in Solving the Polish Centre for Medical Examinations (CEM) Gastroenterology Examination",
+  "role": "archive candidate",
+  "sha256": "63d53240c5031b16ab8dc4b2862d92197b38d69bb0b4878902ffd5e4158078af",
+  "bytes": 614545,
+  "pages": 11
+ },
+ "FTD-296": {
+  "title": "Comparing the Accuracy of ChatGPT-4o, DeepSeek-V3, and Gemini 2.5 Flash in Answering Frequently Asked Questions About Systemic Lupus Erythematosus: Quantitative Study",
+  "role": "archive candidate",
+  "sha256": "3337a1c69bfd46667bb9e151f1a0f159b6248e3ed274c5e5c441f9107e6a8284",
+  "bytes": 938859,
+  "pages": 11
+ },
+ "FTD-297": {
+  "title": "Cervi-LLM for real time colposcopy lesion detection and interpretable diagnosis",
+  "role": "archive candidate",
+  "sha256": "31c2eaec48f7e7ffdf4c04ca163d8459b9a9b9e6910c2b7478e8d4dce7688643",
+  "bytes": 3361345,
+  "pages": 12
+ },
+ "FTD-298": {
+  "title": "Backcasting the Trust Gap: A Strategic Road Map for Clinician Adoption of AI Diagnostics by 2040",
+  "role": "archive candidate",
+  "sha256": "aaff185e3e3b5557b788218b9642ad7d9dffd93f76922b0025e0dd1c6881d21d",
+  "bytes": 723496,
+  "pages": 10
+ },
+ "FTD-301": {
+  "title": "SAGE: Semantic Anchor-Guided Evolution for Grounded Medical QA Data Synthesis",
+  "role": "archive candidate",
+  "sha256": "6a3a5c950e6da5a200f6d1953258424b87d4fe8b5eb81dd54dc36285beb8c2cc",
+  "bytes": 841552,
+  "pages": 20
+ },
+ "FTD-302": {
+  "title": "OntoDiagnose: Ontology-Grounded Reasoning for Medical Question Answering with Language Models",
+  "role": "archive candidate",
+  "sha256": "75c5bf343efaa19a1aaaf9c5331effeb21f00ab13f7ac2c96ac9931420aff3ca",
+  "bytes": 2210164,
+  "pages": 25
+ },
+ "FTD-303": {
+  "title": "Investigating LLM Capabilities on Long Context Comprehension for Clinical Question Answering",
+  "role": "archive candidate",
+  "sha256": "00fa195b9005ed2241b9a7f614035ff00a9ed3b18af5b8d587dd5ec0ec552ded",
+  "bytes": 2849306,
+  "pages": 26
+ },
+ "FTD-304": {
+  "title": "Unlocking Latent Medical Reasoning in LLMs via Inference-Time Representation and Prefix Interventions",
+  "role": "archive candidate",
+  "sha256": "e3c6f726441d3f042997ce7844263f4a6a2690ea75f7ca0b75ede253bca46e41",
+  "bytes": 2842098,
+  "pages": 22
+ },
+ "FTD-305": {
+  "title": "MMCRAG-Resp: a multi-modal corrective retrieval-augmented generation framework for explainable respiratory disease reasoning",
+  "role": "archive candidate",
+  "sha256": "acffd41b14ce7bd754f0302f08d3032142c1efc3bbe82d9aaa6686935df4e5c9",
+  "bytes": 1089219,
+  "pages": 11
+ },
+ "FTD-306": {
+  "title": "Design and Evaluation of a Source-Grounded Medical LLM for Clinical Decision Support and Patient Care in Trustworthy Diagnostic Systems",
+  "role": "archive candidate",
+  "sha256": "7a8b9bd1583ae525c737c2c8538b6cedc7aaa69afe4f73e5eb4a3013224954a0",
+  "bytes": 12243651,
+  "pages": 41
+ },
+ "FTD-307": {
+  "title": "Predicting 30-Day Postoperative Mortality and American Society of Anesthesiologists Physical Status Using Retrieval-Augmented Large Language Models: Development and Validation Study",
+  "role": "archive candidate",
+  "sha256": "59d4c36d6afc43d6e2258f8aa18b264484c76bb2f231e5ed960d016a064bfb17",
+  "bytes": 908130,
+  "pages": 18
+ },
+ "FTD-309": {
+  "title": "TCM-CoT-RAG: a chain-of-thought enhanced retrieval-augmented generation system for clinical decision support in Traditional Chinese Medicine rheumatology",
+  "role": "archive candidate",
+  "sha256": "540873c15c219767d66315fc8dfc12ca14415a56dd3b31696f2bb300f47a384d",
+  "bytes": 4644030,
+  "pages": 14
+ },
+ "FTD-311": {
+  "title": "Prospective multi-centre evaluation of guideline-based artificial intelligence to streamline multidisciplinary tumour board",
+  "role": "archive candidate",
+  "sha256": "e660dc2f83a5208babf94eae40239ae74a126d2e68f18650d86820732e337b53",
+  "bytes": 5008135,
+  "pages": 15
+ },
+ "FTD-312": {
+  "title": "Performance of latest AI models, RAG, and MCP on lung cancer-related questions",
+  "role": "archive candidate",
+  "sha256": "f1c74021f9753cfea208cd522322a3f7638d08e049234a592ea387ecd31333f2",
+  "bytes": 683476,
+  "pages": 11
+ },
+ "FTD-314": {
+  "title": "Improving Reliability and Explainability of Medical Question Answering Through Atomic Fact-Checking in Retrieval-Augmented Large Language Models: Creation and Validation Study",
+  "role": "archive candidate",
+  "sha256": "0040d19552b89de398751f6c831d10f4a080ba615967eda5c3a2d566051b8f2c",
+  "bytes": 686753,
+  "pages": 13
+ },
+ "FTD-315": {
+  "title": "Evaluating Retrieval-Augmented Large Language Models on Anesthesiology Board-Style Questions: Benchmark Study",
+  "role": "archive candidate",
+  "sha256": "cdcb327cefe97a60eb8f9d79cf2879d69a1e23b786f60cb64785576c4d3b502c",
+  "bytes": 6694315,
+  "pages": 19
+ },
+ "FTD-317": {
+  "title": "Development and Nationwide Multicentre Evaluation of Guideline-Grounded Large Language Model Chatbots to Support Patient Self-Management and Education in Rheumatology",
+  "role": "archive candidate",
+  "sha256": "bdf5c3b2498ecaf7a0385fd0b178354db4775942c32ada254920a9fe5f8de2c7",
+  "bytes": 1995477,
+  "pages": 12
+ },
+ "FTD-319": {
+  "title": "An automatic consult reply system for therapeutic plasma exchange using retrieval-augmented generation",
+  "role": "archive candidate",
+  "sha256": "6e1e8490f5b8bc39abdee50abb978a92146c05958dc5f00d10c4cbc7b19ad437",
+  "bytes": 938950,
+  "pages": 9
+ },
+ "FTD-320": {
+  "title": "AI in Patient Care: Evaluating Large Language Model Performance Against Evidence-Based Guidelines for Pulmonary Embolism",
+  "role": "archive candidate",
+  "sha256": "55b1e9e2e1ef7ba76fc2a9ea8299727c00731805cc1fd791bb688f114906ea30",
+  "bytes": 575938,
+  "pages": 9
+ },
+ "FTD-321": {
+  "title": "Two-Layer Retrieval-Augmented Generation Framework for Low-Resource Medical Question Answering Using Reddit Data: Proof-of-Concept Study",
+  "role": "archive candidate",
+  "sha256": "4e0d5568654a843ba7ea85d5c0dd6f225726992e1952a105bec7c23ed6bd3445",
+  "bytes": 361446,
+  "pages": 9
+ },
+ "FTD-322": {
+  "title": "Improving automated deep phenotyping through large language models using retrieval-augmented generation",
+  "role": "archive candidate",
+  "sha256": "5244f74c4b108d8c78369ae93a5670fdce8e63f3e6815bfe8073f2596c464629",
+  "bytes": 1884633,
+  "pages": 17
+ },
+ "FTD-323": {
+  "title": "Development and Evaluation of a Retrieval-Augmented Generation Chatbot for Orthopedic and Trauma Surgery Patient Education: Mixed-Methods Study",
+  "role": "archive candidate",
+  "sha256": "bdd0b13426ea40ff342620fe098d6b7a0ce016a686433200bc65570ed54dc938",
+  "bytes": 613219,
+  "pages": 13
+ },
+ "FTD-324": {
+  "title": "Challenges and Solutions in Applying Large Language Models to Guideline-Based Management Planning and Automated Medical Coding in Health Care: Algorithm Development and Validation",
+  "role": "archive candidate",
+  "sha256": "1c62c008e0d995d844e80771e060c56da91cf729a1acfb7e92f9eedca30d1892",
+  "bytes": 831196,
+  "pages": 16
+ },
+ "FTD-327": {
+  "title": "AI for evidence-based treatment recommendation in oncology: a blinded evaluation of large language models and agentic workflows",
+  "role": "archive candidate",
+  "sha256": "3124e8fb787399b3617852c2cc18c740ab011aee5db21c47f0e14abdc91ebc34",
+  "bytes": 970217,
+  "pages": 12
+ },
+ "FTD-329": {
+  "title": "Toward on-premises RAG pipelines for AI-assisted neuroradiology: practical considerations on privacy, accuracy, and timeliness",
+  "role": "archive candidate",
+  "sha256": "278c5b3cb278e6ef572d7eb0dcdc77bf0d7deb3273778fdce9baa742f20c2d43",
+  "bytes": 1678510,
+  "pages": 11
+ },
+ "FTD-330": {
+  "title": "TCM-DiffRAG: personalized syndrome differentiation reasoning method for traditional Chinese medicine based on knowledge graph and chain of thought",
+  "role": "archive candidate",
+  "sha256": "040a173db78e41967e121f10d41a2ff4175951bcd1dcdcdbd4f15efc7f9af4f3",
+  "bytes": 8438641,
+  "pages": 15
+ },
+ "FTD-331": {
+  "title": "Retrieval‑augmented large language models for depression screening and suicide risk stratification",
+  "role": "archive candidate",
+  "sha256": "dc0e922216dc2467b11ce87b8200d8444a223258630f0d8260cdaa8e9f1a10b3",
+  "bytes": 1712974,
+  "pages": 12
+ },
+ "FTD-332": {
+  "title": "Retrieval-Augmented Generation-Enabled Multimodal Large Language Model for Histopathologic Grading of Cutaneous Squamous Cell Carcinoma and Melanocytic Nevi",
+  "role": "archive candidate",
+  "sha256": "21d3a89fda21dfcd7a560d9870bfe3478a71a225b3b98c33f28b95dbece9832f",
+  "bytes": 2180805,
+  "pages": 11
+ },
+ "FTD-334": {
+  "title": "OsteoRAG: Retrieval-augmented generation for evidence-based osteoporosis knowledge management",
+  "role": "archive candidate",
+  "sha256": "32e26a3151dd8a3de12b8a5b79377153c25641ccd4bce4bc3d3b9f7ebfd47a4e",
+  "bytes": 2422311,
+  "pages": 16
+ },
+ "FTD-336": {
+  "title": "OncoAgentic-RAG: An evidence-grounded multi-agent hybrid retrieval-augmented system for patient-centric clinical oncology question answering",
+  "role": "archive candidate",
+  "sha256": "640a2758aa7f2c4ffbb2f4617d7fc49f5c1ffaa6546d6202b79a47069541e598",
+  "bytes": 7720920,
+  "pages": 34
+ },
+ "FTD-337": {
+  "title": "Multi-Evidence Clinical Reasoning With Retrieval-Augmented Generation for Emergency Triage: Retrospective Evaluation Study",
+  "role": "archive candidate",
+  "sha256": "2ccf66646c3f2163b8c087768934bdc749e2117f744314e68a22c0fbf57f4494",
+  "bytes": 4658946,
+  "pages": 19
+ },
+ "FTD-338": {
+  "title": "MAGR-TCM: a knowledge graph-powered multi-agent model for intelligent home health consultation and triage in TCM gynecology",
+  "role": "archive candidate",
+  "sha256": "273aa2837d84a8cae97b9b9e03642cb90b046b0547bb41750d8a9ebc551d71d9",
+  "bytes": 2838531,
+  "pages": 20
+ },
+ "FTD-340": {
+  "title": "Integrating Clinical and Systemic Knowledge in Periodontal and Peri-Implant Disease Education Through a Knowledge Graph",
+  "role": "archive candidate",
+  "sha256": "70e044df3e17298455f713ed7666664276c575d4b6d92460e90528c507b77f32",
+  "bytes": 2018365,
+  "pages": 14
+ },
+ "FTD-344": {
+  "title": "Evaluation of retrieval-augmented generation (RAG) with GPT-4o for maxillofacial prosthodontics clinical questions",
+  "role": "archive candidate",
+  "sha256": "66ebe407f4f3adb5bb886b5819021e7ada204e74e3cb90315e0c8f16729bb61f",
+  "bytes": 5432304,
+  "pages": 12
+ },
+ "FTD-345": {
+  "title": "Evaluating Retrieval Augmented Generation-enhanced Large Language Models for Question Answering On German Neurovascular Guidelines",
+  "role": "archive candidate",
+  "sha256": "2253f8329a4353b2a030099fb742c6edcc91c192159af727f092a4b61d5f6048",
+  "bytes": 830626,
+  "pages": 9
+ },
+ "FTD-346": {
+  "title": "Enhancing antimicrobial stewardship using a retrieval-augmented generation large language model for infectious disease management",
+  "role": "archive candidate",
+  "sha256": "816ed18f95a24807453a78b64b1a55dadd9b54f0c992d6a8c93cb6639aad2789",
+  "bytes": 1877994,
+  "pages": 10
+ },
+ "FTD-347": {
+  "title": "Effects of a Personalized Retrieval-Augmented Generation Chatbot on Information Needs in Patients With Chronic Kidney Disease: Mixed Methods Randomized Controlled Trial",
+  "role": "archive candidate",
+  "sha256": "c96f177e08b0073331272a5335f825087f9e27bec557bef48695954a83c53614",
+  "bytes": 1418296,
+  "pages": 25
+ },
+ "FTD-350": {
+  "title": "Bridging Perception and Reasoning: An Evidence-Based Agentic System for Diagnosis and Treatment Recommendations of Vascular Anomalies",
+  "role": "archive candidate",
+  "sha256": "21e8d40e019365e5d62e4145c699a221e0f79434a6f2a8251352f379e685c4c9",
+  "bytes": 578562,
+  "pages": 17
+ },
+ "FTD-351": {
+  "title": "Thyro-GenAI: A Chatbot Using Retrieval-Augmented Generative Models for Personalized Thyroid Disease Management",
+  "role": "archive candidate",
+  "sha256": "a942ed5f48448328a1a7535c82e482eed9476f991de62ef62abe36381405463c",
+  "bytes": 2542109,
+  "pages": 15
+ },
+ "FTD-353": {
+  "title": "Retrieval-Augmented Generation for ICD-10 Coding in German Clinical Texts - A Technical Case Report",
+  "role": "archive candidate",
+  "sha256": "b42a706fc3b87a4ee58eab50b1603208f3618dcc9eb59e62c4a5a436e506592a",
+  "bytes": 492987,
+  "pages": 9
+ },
+ "FTD-354": {
+  "title": "Leveraging long context in retrieval augmented language models for medical question answering",
+  "role": "archive candidate",
+  "sha256": "b55f975f55c087db615bc247e512c335f3af283745479d5025c69633b4bf51bf",
+  "bytes": 1052187,
+  "pages": 11
+ },
+ "FTD-355": {
+  "title": "Improving Retrieval-Augmented Generation in Medicine with Iterative Follow-up Questions",
+  "role": "archive candidate",
+  "sha256": "7567fdaece70ab8eef4aa6863189ee7a0f501bbfe0a76d6e50e27f7425003cd8",
+  "bytes": 2238366,
+  "pages": 16
+ },
+ "FTD-357": {
+  "title": "Enhancing Pulmonary Disease Prediction Using Large Language Models With Feature Summarization and Hybrid Retrieval-Augmented Generation: Multicenter Methodological Study Based on Radiology Report",
+  "role": "archive candidate",
+  "sha256": "31698e1771f0b2adcf2cf1574cc73cd645a2ba5096e0353570dbbba81739af31",
+  "bytes": 981818,
+  "pages": 12
+ },
+ "FTD-358": {
+  "title": "Empowering PET imaging reporting with retrieval-augmented large language models and reading reports database: a pilot single center study",
+  "role": "archive candidate",
+  "sha256": "77547b310ef6303f4299a597bbf0037dbd15a4fadeea663b568ae8d80167860f",
+  "bytes": 2438837,
+  "pages": 11
+ },
+ "FTD-359": {
+  "title": "Development and evaluation of a retrieval-augmented large language model framework for enhancing endodontic education",
+  "role": "archive candidate",
+  "sha256": "5d5f9eed24c509ab1a51dac0acd9cd1c650bc34ffaadc8f58fa26fc9842a178b",
+  "bytes": 3218493,
+  "pages": 8
+ },
+ "FTD-361": {
+  "title": "Assessing ChatGPT on Male HPV Disorders: Repeated Assessments of Urological and Dermatological Accuracy Using Evidence-Based Guidelines",
+  "role": "archive candidate",
+  "sha256": "8a3815035a85de532e3951cc7f21095428231304c9f69e1006d9289c8717c05b",
+  "bytes": 1083376,
+  "pages": 7
+ },
+ "FTD-362": {
+  "title": "An innovative X-RAG technique combined with GPT-4o for summarizing medical information from EHR and EMR to assist doctors in clinical decision-making effectively and efficiently",
+  "role": "archive candidate",
+  "sha256": "c6ce9172750197c9cbb0cad8e70bb0aa29af47646cdf2bc84e1395d9184e0231",
+  "bytes": 1304812,
+  "pages": 16
+ },
+ "FTD-363": {
+  "title": "A Knowledge-Enhanced Platform (MetaSepsisKnowHub) for Retrieval Augmented Generation-Based Sepsis Heterogeneity and Personalized Management: Development Study",
+  "role": "archive candidate",
+  "sha256": "470fed174a55a1ccd9fe87867c458c0e0ee75fdb91f4ab80f4c655f8b376adb3",
+  "bytes": 2403529,
+  "pages": 24
+ },
+ "FTD-365": {
+  "title": "Retrieval-augmented Large Language Models for automated discharge summary generation in post-surgical ICU cancer patients",
+  "role": "archive candidate",
+  "sha256": "78c1c776f1409fef370eef584aabdab8846e5b28798b418a8975c409c611a29c",
+  "bytes": 7519770,
+  "pages": 28
+ },
+ "FTD-366": {
+  "title": "Retrieval-Augmented Language Models for Clinical Decision Support in the Classification of Inborn Errors of Immunity",
+  "role": "archive candidate",
+  "sha256": "0397ad50afc302b2f9c49fb00b508b0ffc85a0b77547a5b93d9638f6a78f806a",
+  "bytes": 1790267,
+  "pages": 14
+ },
+ "FTD-367": {
+  "title": "Performance of ChatGPT-4o and Four Open-Source Large Language Models in Generating Diagnoses Based on China's Rare Disease Catalog: Comparative Study",
+  "role": "archive candidate",
+  "sha256": "807f04a2c74f736fa2e8913373cd1f83202d7dfada916bd068b8d4fde9ef9489",
+  "bytes": 708829,
+  "pages": 15
+ },
+ "FTD-368": {
+  "title": "Consistent performance of large language models in rare disease diagnosis across ten languages and 4917 cases",
+  "role": "archive candidate",
+  "sha256": "a07ecb825032c1ec725736c2778ead517c064b722ac1ad3751033e8230e5c713",
+  "bytes": 1536397,
+  "pages": 9
+ },
+ "FTD-369": {
+  "title": "RDguru: A Conversational Intelligent Agent for Rare Diseases",
+  "role": "archive candidate",
+  "sha256": "98eaa433214653888c335efad6883fc00025751b6258d4765d5a663790c165cf",
+  "bytes": 3468701,
+  "pages": 13
+ },
+ "FTD-370": {
+  "title": "Evaluating the Use of Generative Artificial Intelligence to Support Genetic Counseling for Rare Diseases",
+  "role": "archive candidate",
+  "sha256": "0df8a54e87f270d2883e7b47e251ea3a85ccf8b77c31d0fe362f2dfbb12ef52d",
+  "bytes": 778108,
+  "pages": 11
+ },
+ "FTD-371": {
+  "title": "An integrated approach for rare disease detection and classification in Spanish pediatric medical reports",
+  "role": "archive candidate",
+  "sha256": "07394f3e59bfd930552da6b1a0acaea60a4f6c1d8caf55f437ee9ff967fce72f",
+  "bytes": 1969042,
+  "pages": 19
+ },
+ "FTD-372": {
+  "title": "Assessing the utility of large language models for phenotype-driven gene prioritization in the diagnosis of rare genetic disease",
+  "role": "archive candidate",
+  "sha256": "3a26870863dd41d4ca1096130525081e5e19c165df900bf2fef04ce1646dd960",
+  "bytes": 1987225,
+  "pages": 14
+ },
+ "FTD-373": {
+  "title": "Leveraging large language models for rare disease named entity recognition",
+  "role": "archive candidate",
+  "sha256": "47b47158046e393e82b70ec8d9c608105e90e202e471a5da0891bd167e1bce9b",
+  "bytes": 2169905,
+  "pages": 25
+ },
+ "FTD-374": {
+  "title": "A text mining and ontology-based approach using phenotypes to obtain relevant literature for rare diseases",
+  "role": "archive candidate",
+  "sha256": "608718d743d93821d5dbe86a90655bd16139e39c7fa23346a179ba4fe3bf0a93",
+  "bytes": 11014581,
+  "pages": 30
+ },
+ "FTD-375": {
+  "title": "aiDIVA - hybrid AI for rare disease diagnostics using evidence-based, machine learning and language models",
+  "role": "archive candidate",
+  "sha256": "fdf3a0e9de22b44d70dbcf2b81fa95cb2e2be3cfef5d4edc7d4f3efa3dc77ddd",
+  "bytes": 1217258,
+  "pages": 12
+ },
+ "FTD-376": {
+  "title": "ZebraMap: A Multimodal Rare Disease Knowledge Map with Automated Data Aggregation & LLM-Enriched Information Extraction Pipeline",
+  "role": "archive candidate",
+  "sha256": "3126acefe71a30a37302ba73c8cdc5a166330e7fb14ee407877bc9f2a0bdc8b6",
+  "bytes": 1671409,
+  "pages": 26
+ },
+ "FTD-377": {
+  "title": "Increased discoverability of rare disease datasets through knowledge graph integration",
+  "role": "archive candidate",
+  "sha256": "00c3e9bcea8f19d044eeec41bae4965281f34a1b9fd8f1128d44d099a76d5357",
+  "bytes": 943285,
+  "pages": 6
+ },
+ "FTD-378": {
+  "title": "Enhancing ophthalmology students' awareness of retinitis pigmentosa: assessing the efficacy of ChatGPT in AI-assisted teaching of rare diseases-a quasi-experimental study",
+  "role": "archive candidate",
+  "sha256": "97acf49b86e562a5e0d1696cf7feab42890dbd645c98f80543c9cf6b0f98faa4",
+  "bytes": 235725,
+  "pages": 7
+ },
+ "FTD-379": {
+  "title": "An intelligent healthcare system for rare disease diagnosis utilizing electronic health records based on a knowledge-guided multimodal transformer framework",
+  "role": "archive candidate",
+  "sha256": "e232a050b02999f381e57f1eee1aa414f2519e9239f2c561d6270f0758cf96f7",
+  "bytes": 2802304,
+  "pages": 25
+ },
+ "FTD-380": {
+  "title": "RDmaster: A novel phenotype-oriented dialogue system supporting differential diagnosis of rare disease",
+  "role": "archive candidate",
+  "sha256": "c0906718e690eae284fe79fd9e0f96ffa3a4dd0fe2412ec34c03432c16808f3d",
+  "bytes": 5969947,
+  "pages": 9
+ },
+ "FTD-381": {
+  "title": "A hybrid framework with large language models for rare disease phenotyping",
+  "role": "archive candidate",
+  "sha256": "3ebaf309c4b231febe86649079dc68719c5577b6479c70e615ce6ef3e2592fd3",
+  "bytes": 2617948,
+  "pages": 19
+ },
+ "FTD-382": {
+  "title": "Stepwise Diagnostic Evaluation of Chinese Large Language Models: Comparative Study of Common and Rare Diseases",
+  "role": "archive candidate",
+  "sha256": "46dde67015bf6c57aa9ff92a971dee929e508b7ce0148578d79505ccedab4918",
+  "bytes": 1212730,
+  "pages": 16
+ },
+ "FTD-383": {
+  "title": "Opportunities and challenges in automated coding of electronic health records: a pilot study for rare disease registries",
+  "role": "archive candidate",
+  "sha256": "07cde57cdfa6e67a78f28525fe13e0c9d30f67427ac247b50c376935abd4cda9",
+  "bytes": 727414,
+  "pages": 12
+ },
+ "FTD-384": {
+  "title": "KGRD: a knowledge-graph-augmented automated reasoning framework for diagnosis and counselling of paediatric rare genetic disorders",
+  "role": "archive candidate",
+  "sha256": "db911e537bf84d2b3234ccc90f6ccaec65f05a812989c1db58bd9541f8b0306c",
+  "bytes": 4457709,
+  "pages": 14
+ },
+ "FTD-385": {
+  "title": "Initial-Visit Specialty Triage in Rare Diseases Using Large Language Models: Retrospective Benchmarking Study",
+  "role": "archive candidate",
+  "sha256": "8681907b9e6ae838a9cb5f9ea24584045b0f29599b0dec2312564f82440c4e5c",
+  "bytes": 756570,
+  "pages": 12
+ },
+ "FTD-387": {
+  "title": "Diagnostic Performance of Large Language Models for Orthopedic-Related Rare Diseases and Their Impact on Physicians' Diagnostic Accuracy: 2-Stage Comparative Evaluation Study Based on the Chinese Rare Disease Catalog",
+  "role": "archive candidate",
+  "sha256": "e8d8258d643bff08e1c002fb50ea032bdc027ae8b8665483bacc46fde6d21c2f",
+  "bytes": 1822700,
+  "pages": 20
+ },
+ "FTD-389": {
+  "title": "Automating evaluation of LLM-generated responses to patient questions about rare diseases",
+  "role": "archive candidate",
+  "sha256": "6ed8c695bb2d8ea8ecc9a9337db874495df541e0c19c416722219829c2855bc6",
+  "bytes": 1949377,
+  "pages": 14
+ },
+ "FTD-390": {
+  "title": "A systematic assessment of large language models' knowledge of rare diseases: How much do large language models know about rare disease?",
+  "role": "archive candidate",
+  "sha256": "41c35927957a3fc28ccd3906929b56616e51bb1ed09ffdbc37a5f1c0a607cc1a",
+  "bytes": 6924469,
+  "pages": 14
+ },
+ "FTD-391": {
+  "title": "Artificial intelligence for pediatric rare disease diagnosis: a multimethod study integrating published evidence and clinician interviews",
+  "role": "archive candidate",
+  "sha256": "38c315e49ec2935d26a1be1e32a4039dfe71bbeb1fbc15228721888b496e9ca2",
+  "bytes": 2324331,
+  "pages": 15
+ },
+ "FTD-392": {
+  "title": "An agentic system for rare disease diagnosis with traceable reasoning",
+  "role": "archive candidate",
+  "sha256": "6bfc8640b11f24f84c784d2fd14ab44f62dd452f4084dae9bcd2d3dec104c5e9",
+  "bytes": 9891107,
+  "pages": 23
+ },
+ "FTD-393": {
+  "title": "The application of Large Language Models to the phenotype-based prioritization of causative genes in rare disease patients",
+  "role": "archive candidate",
+  "sha256": "108dacc243607330707183208ddd06ac622c98b423d47eb9899f00cffbc6c9fd",
+  "bytes": 1279837,
+  "pages": 11
+ },
+ "FTD-394": {
+  "title": "Paediatric rare diseases: Can large language models assist off-label prescribing?",
+  "role": "archive candidate",
+  "sha256": "4e4feaf093ffd9d8966566b094ecc0d048a38849ab25d3b7db9e4ac443f2e3d6",
+  "bytes": 1091740,
+  "pages": 12
+ },
+ "FTD-395": {
+  "title": "MedBot vs RealDoc: efficacy of large language modeling in physician-patient communication for rare diseases",
+  "role": "archive candidate",
+  "sha256": "d4f26156c2f9e2cf37d5cb9ecd22b70b5612290822ced08b27a27f52efabbba4",
+  "bytes": 1739865,
+  "pages": 9
+ },
+ "FTD-396": {
+  "title": "Leveraging generative AI to assist biocuration of medical actions for rare disease",
+  "role": "archive candidate",
+  "sha256": "7f62864e928ae04fd6c4b5f8fbec4b5fde743b967be6e0f67e0067f34bb29fa3",
+  "bytes": 1685418,
+  "pages": 10
+ },
+ "FTD-397": {
+  "title": "A phenotype-based AI pipeline outperforms human experts in differentially diagnosing rare diseases using EHRs",
+  "role": "archive candidate",
+  "sha256": "6a458b15dfbaab94b9e6290e337f0c2f8b84bc0d08788fb51c41897b2bf71fe1",
+  "bytes": 1495882,
+  "pages": 15
+ },
+ "FTD-398": {
+  "title": "A labeled medical records corpus for the timely detection of rare diseases using machine learning approaches",
+  "role": "archive candidate",
+  "sha256": "c95295446dd0e6b04943cac4948569592411842f3dd14721039aef4badf882cc",
+  "bytes": 1531699,
+  "pages": 10
+ },
+ "FTD-399": {
+  "title": "From annotation to adaptation: extracting temporal relations in French clinical narratives",
+  "role": "archive candidate",
+  "sha256": "d01d2ecc45852619a4b4dd5227155f36549ae11af804f341ab9e4cfd1bf43143",
+  "bytes": 3418734,
+  "pages": 19
+ },
+ "FTD-400": {
+  "title": "Graph retrieval augmented large language models for facial phenotype associated rare genetic disease",
+  "role": "archive candidate",
+  "sha256": "3cd72bda1c2114eaafacdb15f0b83c8663f8bdb0613b44fcf40d09b17d23c32a",
+  "bytes": 5701234,
+  "pages": 12
+ },
+ "FTD-401": {
+  "title": "DF-RAG: A Dual Federated Retrieval-Augmented Generation Framework for Collaborative Medical AI",
+  "role": "archive candidate",
+  "sha256": "4aa12ba712077396f009a05895c5d37c1d6a9d8a82fb5c76dc6b77a1f535fe0f",
+  "bytes": 1433778,
+  "pages": 6
+ },
+ "FTD-402": {
+  "title": "A Privacy-Aware Federated Framework With Self-Regulating Differential Privacy and Ontology-Based Lexical Substitution for Safe Clinical LLM Querying",
+  "role": "archive candidate",
+  "sha256": "a2650b683dc9ae5408b5ba394520b6a0c8e1ba02539ec6d16fefdbd0d97e6728",
+  "bytes": 2001171,
+  "pages": 18
+ },
+ "FTD-403": {
+  "title": "Fine-Tuning Large-Language-Models using Federated Learning & Blockchain",
+  "role": "archive candidate",
+  "sha256": "bd96fe02cb8bba4817277140d9c7e1f5d56dcee9125036ef5bfe37c1490824fc",
+  "bytes": 4199152,
+  "pages": 10
+ },
+ "FTD-404": {
+  "title": "Resource-Aware Federated Generative AI With Adaptive Model Training and Intelligent Data Selection for Efficient Disease Diagnosis",
+  "role": "archive candidate",
+  "sha256": "39503d0a876ac5e0a5fdebf4bafa39b8422e261ce4cd500b6817390840a0dc10",
+  "bytes": 4565197,
+  "pages": 18
+ },
+ "FTD-405": {
+  "title": "Federated AI Framework for Privacy-Preserving Differential Diagnosis Across Distributed Medical Networks",
+  "role": "archive candidate",
+  "sha256": "6aad105df3bb2c972f7bc8349ede3c7f6395565c71ccd65c1dd363881658d962",
+  "bytes": 656728,
+  "pages": 9
+ },
+ "FTD-406": {
+  "title": "Healthcare Solutions for Noisy Clinical Text: A Federated Privacy-Preserving Approach",
+  "role": "archive candidate",
+  "sha256": "a3cfca2162f2bb3554ef020bd06e5af52cc3c87b1a690a8bf8cbbbc478968b4f",
+  "bytes": 1345651,
+  "pages": 10
+ },
+ "FTD-407": {
+  "title": "Federated Multi-Modal Learning System for Privacy-Preserving Medical Diagnostics in Next-Generation Healthcare",
+  "role": "archive candidate",
+  "sha256": "cf1081910962c5ce89dfd4e67e54c78cf64bf5d5ab62497347ac52add295c14f",
+  "bytes": 1063511,
+  "pages": 6
+ },
+ "FTD-408": {
+  "title": "MA-FedLoRA: Gated Modality-Aware Federated Adaptation for Heterogeneous Medical Data",
+  "role": "archive candidate",
+  "sha256": "27604348c8328870fe1a2c6ee80003e07dd881721708f3258776cf1fe696d836",
+  "bytes": 2139967,
+  "pages": 5
+ },
+ "FTD-409": {
+  "title": "Adaptive Multimodal Fusion in Vertical Federated Learning for Decentralized Glaucoma Screening",
+  "role": "archive candidate",
+  "sha256": "c20e1c5814fab5f394589296d41594d6609fedbf6508c981c0389e2a392a4b61",
+  "bytes": 1246277,
+  "pages": 24
+ },
+ "FTD-410": {
+  "title": "Selective Attention Federated Learning: Improving Privacy and Efficiency for Clinical Text Classification",
+  "role": "archive candidate",
+  "sha256": "dcbd8e34c3df2381afdc51381279855b1915bdaefe242db410c7c77a81600429",
+  "bytes": 596121,
+  "pages": 6
+ },
+ "FTD-411": {
+  "title": "FAA-CLIP: Federated Adversarial Adaptation of CLIP",
+  "role": "archive candidate",
+  "sha256": "18dcf088e51b6c9f2074b558dc489f773d78db47f7ebc774ac9d9c73956461a1",
+  "bytes": 2734318,
+  "pages": 12
+ },
+ "FTD-412": {
+  "title": "Federated multimodal AI for precision-equitable diabetes care",
+  "role": "archive candidate",
+  "sha256": "08238a7228916ca3bf9c181a2b47218ec3dbafcd68c6d5c9aa0e0af9a23361b9",
+  "bytes": 3448778,
+  "pages": 33
+ },
+ "FTD-414": {
+  "title": "Metadata and Image Features Co-Aware Personalized Federated Learning for Smart Healthcare",
+  "role": "archive candidate",
+  "sha256": "89938d0b51ad553209dbaecc2c6ef9ee2094601e3b77a5a0aff24f7517ce9427",
+  "bytes": 3050327,
+  "pages": 10
+ },
+ "FTD-416": {
+  "title": "Blockchain Enabled Federated Learning Framework for Privacy-Preserved Electronic Health Record",
+  "role": "archive candidate",
+  "sha256": "b5e176f1ce88318ee002b1231c45396a0939709d645ad9b4e9920fe97e24da0e",
+  "bytes": 2353504,
+  "pages": 7
+ },
+ "FTD-417": {
+  "title": "FedPIM: A Multi-Strategy Improved Federated Learning Algorithm for Medical Data Privacy Protection",
+  "role": "archive candidate",
+  "sha256": "32655ce14be868c4fe7c0c46ca7d76d6501406cbe0dd68f55222c9508f89c85c",
+  "bytes": 1190239,
+  "pages": 4
+ },
+ "FTD-418": {
+  "title": "FedPriv: Personalized Differential Privacy in Federated Learning for Heterogeneous Data",
+  "role": "archive candidate",
+  "sha256": "713643483a7ab3a2a59eb8c7abc64e312d20a40db3ad86cb8b94d0d348c45606",
+  "bytes": 2873149,
+  "pages": 16
+ },
+ "FTD-419": {
+  "title": "Secure Federated Deep Learning for Breast Cancer Detection: Enhancing Privacy with Obfuscation and Multi-Modal Intelligence",
+  "role": "archive candidate",
+  "sha256": "1f40fa4e7e8904f415664fff2bdfacdb8865c0e3a5f015fa26d270e8e3581cec",
+  "bytes": 603054,
+  "pages": 6
+ },
+ "FTD-420": {
+  "title": "Explainable Federated Learning for Secure and Transparent Medical Diagnosis in IoT-based Smart Hospitals",
+  "role": "archive candidate",
+  "sha256": "f0f4f1abdaff2036d7d96a22a8d6986c2e5e04025a52990589a35c04dfafdc65",
+  "bytes": 1285476,
+  "pages": 7
+ },
+ "FTD-421": {
+  "title": "Aggregation Algorithm Selection for Non-IID Federated Learning in Healthcare: Analysis of Convergence, Privacy, and Communication Tradeoffs",
+  "role": "archive candidate",
+  "sha256": "5a1688fc592f977ea5e3d31a8b585b4611fac33fe8e351b22049ab09d17497f6",
+  "bytes": 1022825,
+  "pages": 8
+ },
+ "FTD-422": {
+  "title": "Federated and Explainable AI Models for Privacy-Preserving Predictive Analytics in Healthcare System",
+  "role": "archive candidate",
+  "sha256": "f29b5aa3769ab13ee81650e69a42b477a2a77661a93880b8d70b62055571d63f",
+  "bytes": 1084888,
+  "pages": 7
+ },
+ "FTD-423": {
+  "title": "Health Data Space Nodes for Privacy-Preserving Federated Learning and Analysis",
+  "role": "archive candidate",
+  "sha256": "d3bbe561878af4b6ef8d80bb96408e67a9917b170414a4d15899fedf23fa233b",
+  "bytes": 338233,
+  "pages": 5
+ },
+ "FTD-424": {
+  "title": "Multimodal Federated Learning for Undiagnosed Diabetes Detection with Explainable AI",
+  "role": "archive candidate",
+  "sha256": "0d86efbcf9ae27aca8b6c7acc1f53ad74ba06ce24acde1d557ab89a2a6c4b5e5",
+  "bytes": 214689,
+  "pages": 6
+ },
+ "FTD-425": {
+  "title": "Chest X-Ray Pneumonia Detection Using Federated Learning : *Privacy-Preserving Deep Learning for Medical Image Classification",
+  "role": "archive candidate",
+  "sha256": "5c63332fe430be3e1df94ecb2a74c39a17522a6725ae263732b089b65dadd1b3",
+  "bytes": 349176,
+  "pages": 6
+ },
+ "FTD-426": {
+  "title": "Early prediction of the risk of ICU mortality with Deep Federated Learning",
+  "role": "archive candidate",
+  "sha256": "31a3e8d5281b9ef53a16db847ea5f39ed7529e3b2e4bfe6ad48b6c705b96a00d",
+  "bytes": 261459,
+  "pages": 6
+ },
+ "FTD-427": {
+  "title": "Personalized Federated Learning for In-Hospital Mortality Prediction of Multi-Center ICU",
+  "role": "archive candidate",
+  "sha256": "62a96930d3ee4456d25d892e91163131aaa05fd57e4b6d6bef9a6775da00105c",
+  "bytes": 1357670,
+  "pages": 12
+ },
+ "FTD-428": {
+  "title": "FedSp: Self-Paced Personalized Federated Learning for Clinical Prediction of Multi-Center ICU Patients",
+  "role": "archive candidate",
+  "sha256": "8c9e784c7a3a89a5e73e4d991234b166c80863d5db760fab709946b9df7b85f4",
+  "bytes": 553020,
+  "pages": 6
+ },
+ "FTD-429": {
+  "title": "Deep/Federated Learning Algorithms for Ultrasound Breast Cancer Image Enhancement",
+  "role": "archive candidate",
+  "sha256": "c97c92ee6e6b1a054a12ff470025e47b6c2f733c83b068d2a5f52cf9d1769f0e",
+  "bytes": 1197785,
+  "pages": 6
+ },
+ "FTD-431": {
+  "title": "Personalized Federated Learning for Institutional Prediction Model using Electronic Health Records: A Covariate Adjustment Approach",
+  "role": "archive candidate",
+  "sha256": "1af6074c4f8f52919c7513c8e1207ef42d49193ee4f7b009d5a313cdf5a25a62",
+  "bytes": 1078194,
+  "pages": 4
+ },
+ "FTD-433": {
+  "title": "FedGuard-XAI: An Explainable Federated Learning Framework with Adversarial Defense for IoMT-Enabled Multi-Continental Breast Cancer Detection",
+  "role": "archive candidate",
+  "sha256": "54d6ec2e3222da74e5a7ffb751a3cb3fe27578722437079e1065ce7eae9e87cb",
+  "bytes": 13965984,
+  "pages": 12
+ },
+ "FTD-437": {
+  "title": "A Bio-Inspired, Privacy-Preserving XAI Framework via Entropy-Driven Federated Learning for Consumer Healthcare Devices",
+  "role": "archive candidate",
+  "sha256": "600e7b20b6443af7770301b1fb8d6cfe7d07ca820ff3b595b0168b50e599a289",
+  "bytes": 631938,
+  "pages": 8
+ },
+ "FTD-439": {
+  "title": "PRFL: Personalized and Robust Federated Learning for Non-IID Data With Malicious Participants",
+  "role": "archive candidate",
+  "sha256": "e87691e5c1e69c14a910a35c891f250f258a0d33173722e8022dc47512eb5a3a",
+  "bytes": 4926265,
+  "pages": 15
+ },
+ "FTD-440": {
+  "title": "Privacy-Preserving Federated Learning for Retinal Disease Diagnosis Using Paillier Homomorphic Encryption With Multiple Encryption Keys",
+  "role": "archive candidate",
+  "sha256": "b7705d398150b53dbf469466b2274d6ea356b36f50bac7e589cd6c57d7f5ec41",
+  "bytes": 4129897,
+  "pages": 25
+ },
+ "FTD-441": {
+  "title": "SAM-FED: SAM-Guided Federated Semi-Supervised Learning for Medical Image Segmentation",
+  "role": "archive candidate",
+  "sha256": "5b0847322d1d7c36c41bef60ee25bdce254b091d634a8eba66e1bf29a0c8b06a",
+  "bytes": 739308,
+  "pages": 5
+ },
+ "FTD-442": {
+  "title": "Efficient Medical Image Classification in Model-Heterogeneous Federated Learning",
+  "role": "archive candidate",
+  "sha256": "d52fd1086af28cce447b72e410e67124f3b534cf8dd1cd35a4e66f829b02753e",
+  "bytes": 2036695,
+  "pages": 6
+ },
+ "FTD-443": {
+  "title": "PRISM-FL–A Privacy-Aware Decision Support System for Enhanced Medical Diagnostics Based on Federated Learning",
+  "role": "archive candidate",
+  "sha256": "b643b24f8b8e044fd3957d178303ab8ccf49d602947d111bc80f4210faa76d07",
+  "bytes": 1069476,
+  "pages": 13
+ },
+ "FTD-444": {
+  "title": "DeFedHDP: Fully Decentralized Online Federated Learning for Heart Disease Prediction in Computational Health Systems",
+  "role": "archive candidate",
+  "sha256": "9bb6fc020904af9da99c8c6c06649db030819c6b04dde918b75bab9199e3e6b1",
+  "bytes": 1938240,
+  "pages": 14
+ },
+ "FTD-445": {
+  "title": "Safeguarding Patient Data-Sharing: Blockchain-Enabled Federated Learning in Medical Diagnostics",
+  "role": "archive candidate",
+  "sha256": "2bad83269a0fc1760f384c847e39d1025cda3504d6e6bd2c5f0b85f6b7a536c8",
+  "bytes": 6049882,
+  "pages": 14
+ },
+ "FTD-446": {
+  "title": "Collaborative Differentially Private Federated Learning Framework for the Prediction of Diabetic Retinopathy",
+  "role": "archive candidate",
+  "sha256": "1fed3290a27649ddadc65c9b38b9a511ffacf0ff4e35070f6cb7e0a6614f3237",
+  "bytes": 2190453,
+  "pages": 6
+ },
+ "FTD-447": {
+  "title": "A Federated Learning Based Automatic Brain Tumor Segmentation and Feature Extraction in MRI Images",
+  "role": "archive candidate",
+  "sha256": "0e4bb0992bd693a0092868dfb4aa89f7c8807e7b88bc7e89a932c7b567959e42",
+  "bytes": 2044120,
+  "pages": 6
+ },
+ "FTD-448": {
+  "title": "A Privacy-Preserving Federated Learning Framework for Chest Disease Diagnosis from Chest X-ray Images under Non-IID Data Distributions",
+  "role": "archive candidate",
+  "sha256": "fad21748c9ae9e775bb2c4dd721279d5441379b8ba241f27a4e3eb6cc5d2a518",
+  "bytes": 1701180,
+  "pages": 7
+ },
+ "FTD-449": {
+  "title": "Adaptive Federated Transfer Learning for Histopathology Using Cosine-Based Dynamic Freezing and Multi-Level Domain Alignment",
+  "role": "archive candidate",
+  "sha256": "f0c39c48beb801678278e7de7609373d478325f5f6b907e4eb5acd648e42500a",
+  "bytes": 1010182,
+  "pages": 6
+ },
+ "FTD-450": {
+  "title": "Dynamic Personalized Federated Learning with Adaptive Weighted Fusion",
+  "role": "archive candidate",
+  "sha256": "d457c546a15de78721a0600728bcb84bc01beac66e08f87cc9e9a48f26db8dd2",
+  "bytes": 5100305,
+  "pages": 13
+ },
+ "FTD-451": {
+  "title": "Federated Learning for Histopathological Image Segmentation: A Privacy-Preserving Study Using the EBHI-Seg Dataset",
+  "role": "archive candidate",
+  "sha256": "b12dfa8073dd346834a52d6842a99d9cf6d55e02523213e4c1117c4176119064",
+  "bytes": 1018315,
+  "pages": 5
+ },
+ "FTD-452": {
+  "title": "FedHarmony: A Unified Framework for Addressing Clinical Heterogeneity in Federated Medical Image Analysis",
+  "role": "archive candidate",
+  "sha256": "1bd14b31a90c6938befb64ee54055256343503daf61dfd03a9c55006fdf7fcc3",
+  "bytes": 5185475,
+  "pages": 15
+ },
+ "FTD-453": {
+  "title": "FedRS: Federated Learning Under Reliable Supervision for Multi-Organ Segmentation With Inconsistent Labels",
+  "role": "archive candidate",
+  "sha256": "e66d32528583c15a3830bb58d9a1af6c10e53b8bc661df641b9925c50c4792f6",
+  "bytes": 5018393,
+  "pages": 15
+ },
+ "FTD-454": {
+  "title": "FedVGM: Enhancing Federated Learning Performance on Multi-Dataset Medical Images With XAI",
+  "role": "archive candidate",
+  "sha256": "03ad24775a593042665b01d62abf72bfa2526e2293bd998ecc06ae496e59a5af",
+  "bytes": 6660003,
+  "pages": 14
+ },
+ "FTD-455": {
+  "title": "Hierarchical Swarm Federated Learning with Byzantine-Resilient Aggregation for Edge-Based Multi-Modal Image Classification in IoT Healthcare",
+  "role": "archive candidate",
+  "sha256": "cba1a7193cb29fb1d82f7c6c2e1ef0ec393e7f85ecd87e79dbee43e31d4f804c",
+  "bytes": 533442,
+  "pages": 6
+ },
+ "FTD-456": {
+  "title": "Hybrid Federated and Split Learning for Privacy Preserving Clinical Prediction and Treatment Optimization",
+  "role": "archive candidate",
+  "sha256": "80034931a8d4281d9b3101fc09dcf9e1708f00787366bb84831d24f6c901e8f8",
+  "bytes": 725230,
+  "pages": 8
+ },
+ "FTD-457": {
+  "title": "Personalizing Federated Learning Models: Methods, Applications, and Challenges in Healthcare 5.0",
+  "role": "archive candidate",
+  "sha256": "b0ef9ae9db12b33e09bdd3aa7a1abbf3cbf694b367b5939a134076c639bbef3c",
+  "bytes": 722870,
+  "pages": 7
+ },
+ "FTD-458": {
+  "title": "Secure Federated Learning Under Non-IID and Multimodal Breast Imaging",
+  "role": "archive candidate",
+  "sha256": "abcdb5f82902ec6595aeb9d74e31844466815728492ef3099561975b54a37043",
+  "bytes": 781977,
+  "pages": 6
+ },
+ "FTD-459": {
+  "title": "SLFedUNet: A Super-Lightweight Federated 3D U-Net for Volumetric Brain Tumor Segmentation",
+  "role": "archive candidate",
+  "sha256": "6996879ec187b13d2e1813e3cd34a1f06348a267d20cb7ef1444e7080a82a1da",
+  "bytes": 1978368,
+  "pages": 6
+ },
+ "FTD-460": {
+  "title": "A Comparative Analysis of Centralized and Federated Learning for Multimodal ECG and PCG Classification",
+  "role": "archive candidate",
+  "sha256": "d83fc830e5eb1ad3b76349ddc1126c7e86f2cfad93e97a02261843e3abba145a",
+  "bytes": 933313,
+  "pages": 4
+ },
+ "FTD-461": {
+  "title": "Automated Multi-Site Federated Learning Infrastructure with Terraform-Based IaC on AWS",
+  "role": "archive candidate",
+  "sha256": "70c44f752b2a794bb27317ae3366f27980cfe3074773b921b431408e11898515",
+  "bytes": 1154431,
+  "pages": 6
+ },
+ "FTD-462": {
+  "title": "Collaborative Privacy-Preserving Federated Learning for Medical Imaging Across Hospitals",
+  "role": "archive candidate",
+  "sha256": "80e9812eda00e401ee2ad6da74399e2f9a026acc8d0a1addb10bc51328b99c07",
+  "bytes": 800788,
+  "pages": 6
+ },
+ "FTD-463": {
+  "title": "Feasibility of Federated Learning from Client Databases with Different Brain Diseases and MRI Modalities",
+  "role": "archive candidate",
+  "sha256": "811ee6698d9143cb53bd81bd016b74ba6b0bbd1e21c6409f260695d208de1785",
+  "bytes": 3589429,
+  "pages": 11
+ },
+ "FTD-464": {
+  "title": "FedCGP: Cluster-Based Gradual Personalization for Federated Medical Image Segmentation",
+  "role": "archive candidate",
+  "sha256": "0f798a2b8079ba782448dd947300250a8bcdf7f7409151499df57b5528a63f02",
+  "bytes": 11831559,
+  "pages": 12
+ },
+ "FTD-465": {
+  "title": "Federated Contrastive Learning for Privacy-Preserving ECG Arrhythmia Classification",
+  "role": "archive candidate",
+  "sha256": "b9d4b558b37effdb7a9e421087413c545a2700a1cd9c522aae74a6ee1a895872",
+  "bytes": 757556,
+  "pages": 6
+ },
+ "FTD-466": {
+  "title": "Federated Governance Architecture for Collaborative Healthcare AI",
+  "role": "archive candidate",
+  "sha256": "8f6eef927917c279c5c7c7ae3598a51b1956c16dab53c2b3191be16d32adcd06",
+  "bytes": 2199172,
+  "pages": 6
+ },
+ "FTD-467": {
+  "title": "Federated Intelligence in Smart Healthcare: Trends, Privacy Mechanisms, and Future Directions",
+  "role": "archive candidate",
+  "sha256": "dfd4e254a154dcdfe61e2646a9dde423717599d18bce6a8e5876efe1bad21c1d",
+  "bytes": 372844,
+  "pages": 4
+ },
+ "FTD-468": {
+  "title": "Federated Learning for Privacy-Preserving COVID-19 Diagnosis from Chest X-rays: A Decentralized Deep Learning Approach",
+  "role": "archive candidate",
+  "sha256": "a96793ca6a7430272a434fdea85e6655eb6bceb57572c9938ab0bbb8886ad22b",
+  "bytes": 674281,
+  "pages": 6
+ },
+ "FTD-469": {
+  "title": "Federated Learning with Homomorphic Encryption for Secure Healthcare Applications",
+  "role": "archive candidate",
+  "sha256": "ed285f5cc31b98db67a33c50c20b28461dc1c40c867357e6e3c1bd17b5062c19",
+  "bytes": 1385993,
+  "pages": 10
+ },
+ "FTD-470": {
+  "title": "Federated Online Learning With Filters for Lung Nodule Segmentation in Low-Dose Computed Tomography Images",
+  "role": "archive candidate",
+  "sha256": "70dcd44f77d66bc7edc626ebc11c1eafcfce9476f51049eb23dd1878df06898f",
+  "bytes": 1267899,
+  "pages": 9
+ },
+ "FTD-471": {
+  "title": "FedShield: A Federated Learning Approach for Secure Heart Disease Monitoring",
+  "role": "archive candidate",
+  "sha256": "520bb801f991c950c9750adfb182c2de8e2f4e01b204c41c3156dfd012d24a69",
+  "bytes": 884564,
+  "pages": 8
+ },
+ "FTD-472": {
+  "title": "Fine-Tuning Foundation Models with Federated Learning for Privacy Preserving Medical Time Series Forecasting",
+  "role": "archive candidate",
+  "sha256": "998a127a099567eb4d24e96bf7d81af9736dbb76bfee631a0e3c92cae6662d42",
+  "bytes": 1136304,
+  "pages": 7
+ },
+ "FTD-473": {
+  "title": "Frequency-Based Federated Domain Generalization for Polyp Segmentation",
+  "role": "archive candidate",
+  "sha256": "be87ff4781c29d8124c47f429690b0c7e841e693f5ea353a0972e80d8686c163",
+  "bytes": 1563452,
+  "pages": 5
+ },
+ "FTD-474": {
+  "title": "Horizontal Federated Learning for Advancing Pneumonia Detection with Distributed Medical Imaging Data",
+  "role": "archive candidate",
+  "sha256": "3c37d8ccbb4a35202d04013fbe83a7ba571131bacdd9330aac65281cea6d801a",
+  "bytes": 2550505,
+  "pages": 8
+ },
+ "FTD-475": {
+  "title": "PFL-MD: A Privacy-Preserving Federated Learning Framework for Melanoma Diagnosis with Multiple Party Fully Homomorphic Encryption",
+  "role": "archive candidate",
+  "sha256": "64da42277e43b84b5bbc21ab49dff1da963c8a7ede649162a029e29084d35405",
+  "bytes": 553257,
+  "pages": 8
+ },
+ "FTD-476": {
+  "title": "Privacy-Preserving Federated Learning Framework for IoMT Smart Healthcare Applications",
+  "role": "archive candidate",
+  "sha256": "dd98f20f9ef2d68db47085e2ee3ecd7896cd9fd42437bbf2d02fdd246bbb2632",
+  "bytes": 935680,
+  "pages": 8
+ },
+ "FTD-477": {
+  "title": "TwinSegNet: A Digital Twin-Enabled Federated Learning Framework for Brain Tumor Analysis",
+  "role": "archive candidate",
+  "sha256": "666915bde737dcc3f95211462c8e560c3c911314b8898cdd5dbcfa187226ef24",
+  "bytes": 1371398,
+  "pages": 6
+ },
+ "FTD-478": {
+  "title": "Centralized and Federated Learning for COVID-19 Detection With Chest X-Ray Images: Implementations and Analysis",
+  "role": "archive candidate",
+  "sha256": "b8b66724f4f610b29dfa1a2303138ceab3cd187029a810f3f4f81283776d49c6",
+  "bytes": 5033920,
+  "pages": 14
+ },
+ "FTD-479": {
+  "title": "Cloud-based Federated Learning Framework for MRI Segmentation",
+  "role": "archive candidate",
+  "sha256": "85be83b2fa4c61f7a1ffd38d09414f67e0b1697cebe95942811522ae1698698a",
+  "bytes": 1931030,
+  "pages": 6
+ },
+ "FTD-480": {
+  "title": "Federated Learning for Multi-institutional on 3D Brain Tumor Segmentation",
+  "role": "archive candidate",
+  "sha256": "a671d69d80a33c812c8286030683aa28436ab9fe40089acda9d660ff1b7d4f7d",
+  "bytes": 1428916,
+  "pages": 8
+ },
+ "FTD-481": {
+  "title": "Federated Learning With Deep Neural Networks: A Privacy-Preserving Approach to Enhanced ECG Classification",
+  "role": "archive candidate",
+  "sha256": "fb4c2e73583419ba8d4abb41e17c2fc438688771f8e65a5c3554ba5b4ecb7fe2",
+  "bytes": 3337694,
+  "pages": 13
+ },
+ "FTD-482": {
+  "title": "Privacy-preserving federated learning in healthcare: Fundamentals, state of the art and prospective research directions",
+  "role": "archive candidate",
+  "sha256": "a4805490f6d3d1ce38fa1d6b45f0c35d7ac3b8cc9b5e385e8c51ac32a7d3e293",
+  "bytes": 260382,
+  "pages": 6
+ },
+ "FTD-483": {
+  "title": "Secure and Privacy-Preserving IoT-Based Arrhythmia Detection with Federated Learning",
+  "role": "archive candidate",
+  "sha256": "30ee8b96a8d856594d3d775f4a66ff7219b9e90591dbfd6c8b5056e78472cf5e",
+  "bytes": 623650,
+  "pages": 6
+ },
+ "FTD-484": {
+  "title": "Detecting Electrocardiogram Arrhythmia Empowered With Weighted Federated Learning",
+  "role": "archive candidate",
+  "sha256": "239b746d4e6abce6cb708515f76253dcff6137f9c1814f18580877d916770e05",
+  "bytes": 2399145,
+  "pages": 18
+ },
+ "FTD-485": {
+  "title": "DRFL: Federated Learning in Diabetic Retinopathy Grading Using Fundus Images",
+  "role": "archive candidate",
+  "sha256": "cad3387450429d3b51d74a212c0a39c31362122e5b143e4fde2dc698f1c3b6c5",
+  "bytes": 22474255,
+  "pages": 13
+ },
+ "FTD-486": {
+  "title": "Federated Multi-Organ Segmentation With Inconsistent Labels",
+  "role": "archive candidate",
+  "sha256": "6ce2d5a2852069e03964471e415335c17f43e474a37b46c2aaff11a7731f1b5f",
+  "bytes": 7714797,
+  "pages": 13
+ },
+ "FTD-487": {
+  "title": "Privacy-Preserving Federated Learning in Healthcare",
+  "role": "archive candidate",
+  "sha256": "4595d226fa20bf97d258f60462d140c0350ad53a976ca94df8f873d011746623",
+  "bytes": 1006809,
+  "pages": 4
+ },
+ "FTD-488": {
+  "title": "Adaptive Federated Multi Agent Deep Reinforcement Learning for Clinical Imaging Applications",
+  "role": "archive candidate",
+  "sha256": "c7f4ffde9e70ed8c84cf744fe82290feb30e47e655f231d460e215d0fd1390c7",
+  "bytes": 1239881,
+  "pages": 7
+ },
+ "FTD-489": {
+  "title": "FedDA-Prox: Personalized Federated Learning for Medical Image Analysis with Data Heterogeneity via Directed Proximal Regularization",
+  "role": "archive candidate",
+  "sha256": "e73ec12b6f2d3518460c1a246f4caca9203fa978950c637638d26628c0d34384",
+  "bytes": 2528903,
+  "pages": 6
+ },
+ "FTD-490": {
+  "title": "Federated Explainable AI Model for Thyroid Disease Classification using Ultrasound Images",
+  "role": "archive candidate",
+  "sha256": "485971373d5d707791c7853b2229777e8be476143c5c7f3bb4d920d3a63eaf39",
+  "bytes": 1776315,
+  "pages": 6
+ },
+ "FTD-492": {
+  "title": "FedSAM-3D: Adapter-Constrained Federated Adaptation for Transferable Medical Segmentation Foundation Models",
+  "role": "archive candidate",
+  "sha256": "94f50933618d0fb28f01aeb8c9c5e71bc76cb7945869d9ecc73be12ace9b5552",
+  "bytes": 6738314,
+  "pages": 15
+ },
+ "FTD-494": {
+  "title": "MPCPFL: Prototype-Based Multimodal Personalized Federated Learning With Missing Modalities in Medical Domain",
+  "role": "archive candidate",
+  "sha256": "0377ed10f8c90aabe6628ad6c80e721763fab852aa6f4fffc409838128166a1b",
+  "bytes": 1454899,
+  "pages": 15
+ },
+ "FTD-496": {
+  "title": "Robust Federated Learning for Non-IID Medical Images with Trust-Guided Aggregation",
+  "role": "archive candidate",
+  "sha256": "a9489a6a0d418f3ab717ed6407bef55a3f5d42d76f0e58424f6176fe48c793fe",
+  "bytes": 1212637,
+  "pages": 6
+ },
+ "FTD-498": {
+  "title": "Federated Pseudo Modality Generation for Incomplete Multi-Modal MRI Reconstruction",
+  "role": "archive candidate",
+  "sha256": "81ea36a34e983bcc7e8ff8ff6684a2dde4e925e27c6781e2b70eac7f9683e7e3",
+  "bytes": 8879053,
+  "pages": 13
+ },
+ "FTD-499": {
+  "title": "A Fedarated Pseudonymization Framework for Privacy-Preservating LLM's",
+  "role": "archive candidate",
+  "sha256": "4baa843eee53c32fc59329387ee0e4f832c157c56a0fdb5e579684aabdc40384",
+  "bytes": 592977,
+  "pages": 7
+ },
+ "FTD-500": {
+  "title": "Artificial intelligence for colposcopic and cytological image analysis in early cervical cancer detection",
+  "role": "archive candidate",
+  "sha256": "6859975381a9675be3cff8aea14dec6dc05f43ec19234bbb1f27af81def7ecf3",
+  "bytes": 3498825,
+  "pages": 22
+ },
+ "FTD-501": {
+  "title": "De-Identification of Electronic Medical Records Using Large Language Models: A Case Study",
+  "role": "archive candidate",
+  "sha256": "a2a0f3d2666952e28b82f08e9bc737522d9a2eb41fb57290b441290eefba721a",
+  "bytes": 321513,
+  "pages": 5
+ },
+ "FTD-502": {
+  "title": "Mamba-fusion for privacy-preserving disease prediction",
+  "role": "archive candidate",
+  "sha256": "3b5565a97e6315acab3301c969f1f13a87491ed8d53249daad655d2b1452dd79",
+  "bytes": 3418894,
+  "pages": 20
+ },
+ "FTD-504": {
+  "title": "A Privacy-Preserving Federated Learning Framework for Adaptable Cross-Organizational Collaboration",
+  "role": "archive candidate",
+  "sha256": "2d936d0e74e6f968ba923cd0034494a4ae864a4ebe0d85c0cbe60eae0167e7dd",
+  "bytes": 1174978,
+  "pages": 6
+ },
+ "FTD-505": {
+  "title": "A Privacy-Preserving Federated Learning Framework for Securing Consumer Health Wearables Against AI-Enabled Poisoning Attacks",
+  "role": "archive candidate",
+  "sha256": "da9139e8f8646638fd3bc34f46fd8d7af08fbc459423f3ae899b8f674449b25f",
+  "bytes": 1871600,
+  "pages": 8
+ },
+ "FTD-506": {
+  "title": "Advanced Federated Learning Architectures for Privacy-Preserving Medical Image Classification across Healthcare Networks",
+  "role": "archive candidate",
+  "sha256": "7c023aac914310538224565f3ec10bfce47c4ff7a45d28455931182932dedf72",
+  "bytes": 778474,
+  "pages": 6
+ },
+ "FTD-507": {
+  "title": "An Ensemble Deep Federated Learning Privacy-Preserving Enabled with Secure Aggregation and Differential Privacy in Smart Healthcare Systems",
+  "role": "archive candidate",
+  "sha256": "49f647cb53b3a74d9c3f43c49560f9ef6a0a149846ff1b6d361c440cbea2d9c3",
+  "bytes": 623878,
+  "pages": 10
+ },
+ "FTD-508": {
+  "title": "Federated Learning Framework for Privacy-Preserving Healthcare Diagnosis",
+  "role": "archive candidate",
+  "sha256": "3ad09b52a59a3cc5bacc728e902bd59d2589ccf29622c0c942a5ade78863d2a8",
+  "bytes": 270228,
+  "pages": 7
+ },
+ "FTD-509": {
+  "title": "Privacy Preserving ECG Anomaly Detection Using Differentially Private Generative Adversarial Network and Federated Learning",
+  "role": "archive candidate",
+  "sha256": "f59d9d98bfc8af96fefacdcbc4829c1122e39531cce668ab1e3a48e34bfdd525",
+  "bytes": 1483251,
+  "pages": 7
+ },
+ "FTD-510": {
+  "title": "Secure and Privacy-Preserving Federated Learning for Healthcare Time Series Data: A Comprehensive Review",
+  "role": "archive candidate",
+  "sha256": "b89a3298413ace7aa36426f2776cd5f13cbccd092b09ffbd73c1259f88cfffd3",
+  "bytes": 974920,
+  "pages": 5
+ },
+ "FTD-511": {
+  "title": "Enhancing Data Privacy in Multi-Institutional Medical AI: A Secure Vertical Federated Learning Framework",
+  "role": "archive candidate",
+  "sha256": "9456164c901aa5e543200bd3d7106474bcd9e1d9eb2d17774381882f1adb5851",
+  "bytes": 1568006,
+  "pages": 7
+ },
+ "FTD-512": {
+  "title": "FedDP: Privacy-preserving method based on federated learning for histopathology image segmentation",
+  "role": "archive candidate",
+  "sha256": "4fbcac6bb57b898fded866b235015c4e064df62f8b5c480e8ba6d9af70259452",
+  "bytes": 7493537,
+  "pages": 7
+ },
+ "FTD-513": {
+  "title": "Collaborative Standardization of Multi-Center Clinical Data Using Distribution-Aware LLM Fusion",
+  "role": "archive candidate",
+  "sha256": "1cca1d35a69335981bec7f06c3cb3430c448a888bf427564f20bef9dc4f4640a",
+  "bytes": 2104343,
+  "pages": 5
+ },
+ "FTD-514": {
+  "title": "Decentralized Federated Learning with Differential Privacy for ECG Classification",
+  "role": "archive candidate",
+  "sha256": "0b8ce7ef1154c145007f4d48ac29e3a57db5d187bb74d03a9b9712fd74f552f4",
+  "bytes": 1378802,
+  "pages": 8
+ },
+ "FTD-515": {
+  "title": "Privacy-Preserving Machine Learning Techniques for Electronic Health Records: A Comprehensive Review",
+  "role": "archive candidate",
+  "sha256": "2d402392a275f66eb37a474efb00daabc1eb06c8ae679ddaaa2441c765477f6c",
+  "bytes": 320183,
+  "pages": 5
+ },
+ "FTD-516": {
+  "title": "Privacy-Preserving Federated Learning Model for Healthcare Data",
+  "role": "archive candidate",
+  "sha256": "dbd9297407bc0c6559735acd5b4e0cd64c4bbc1f1b77d26bfce5f78108a8d47f",
+  "bytes": 272566,
+  "pages": 7
+ },
+ "FTD-517": {
+  "title": "Cloud-enabled NLP for Automated Medical Record Summarization and Decision Support",
+  "role": "archive candidate",
+  "sha256": "4d2d30dbe62d0bbf3e0700394c79fe240c4039eef4206c65feb4144fdb4e2b8e",
+  "bytes": 1226187,
+  "pages": 6
+ },
+ "FTD-518": {
+  "title": "A Comprehensive Privacy-Preserving Federated Learning Scheme With Secure Authentication and Aggregation for Internet of Medical Things",
+  "role": "archive candidate",
+  "sha256": "625fd2409981a43bae6e86a50cc23de3a36d2d77823974ee376c9c0547dbaa2e",
+  "bytes": 1947350,
+  "pages": 11
+ },
+ "FTD-519": {
+  "title": "NLP-Driven Privacy Solutions for Medical Records Using Transformer Architecture",
+  "role": "archive candidate",
+  "sha256": "239c1841194b3b6d79c35ab55e9414ab2aff3b75766e310c4371e89d3c95975d",
+  "bytes": 1528015,
+  "pages": 5
+ },
+ "FTD-520": {
+  "title": "Utilizing Large Language Models for Zero-Shot Medical Ontology Extension from Clinical Notes",
+  "role": "archive candidate",
+  "sha256": "dc1df529bd987ed8728a1252ea0139ca371a3783abc30946b60d9ae0bdc8a8ff",
+  "bytes": 813989,
+  "pages": 21
+ },
+ "FTD-524": {
+  "title": "Privacy-Preserving Medical Chatbot: A Local Deployment Framework using Parameter-Efficient Fine-Tuning and Quantized Inference",
+  "role": "archive candidate",
+  "sha256": "6bb96d143d7117ad58b3148135900ba2d9f8ab4e611f1488269edec2805b332c",
+  "bytes": 1130306,
+  "pages": 7
+ },
+ "FTD-525": {
+  "title": "Distilling GPT-4o to Enhance Medical Reasoning in Small Language Models",
+  "role": "archive candidate",
+  "sha256": "4038ea416e36431c1956d564ecf9e684e318a4215cf7105619435cdb5787acbf",
+  "bytes": 2013015,
+  "pages": 6
+ },
+ "FTD-526": {
+  "title": "Enhancing LLMs with LoRA Fine-Tuning Using Medical Data and Knowledge Graph Enrichment for Improved Healthcare Outcomes",
+  "role": "archive candidate",
+  "sha256": "f904253c047fb86cee4745f8293318fb631e0b1b04f430b062f2e3473ac5a91a",
+  "bytes": 366857,
+  "pages": 6
+ },
+ "FTD-527": {
+  "title": "Lora Based Fine-Tuned Large Language Models Technique in Chronic Kidney Disease in Chinese Medicine",
+  "role": "archive candidate",
+  "sha256": "d63662a5711fa212622a113e66d528175b2b8dab6aeaebc0a22202a3f2d8b140",
+  "bytes": 878340,
+  "pages": 5
+ },
+ "FTD-528": {
+  "title": "The Impact of LoRA Adapters on LLMs for Clinical Text Classification Under Computational and Data Constraints",
+  "role": "archive candidate",
+  "sha256": "8f61e821707052ec7118a3b6a2fd89b5dceca07d71ca553d4d5043962afa3849",
+  "bytes": 2271545,
+  "pages": 13
+ },
+ "FTD-529": {
+  "title": "A computationally efficient biomedical text processing framework for pharmacovigilance: integrating low-rank adaptation and interpretable AI for adverse drug reaction detection",
+  "role": "archive candidate",
+  "sha256": "27d7613c5f094aaaf6b816979c0902dd4fec0d186467ac6e2d5a24199e0879e2",
+  "bytes": 6268584,
+  "pages": 26
+ },
+ "FTD-530": {
+  "title": "High-fidelity parameter-efficient fine-tuning for joint recognition and linking of diagnoses to ICD-10 in non-standard primary care notes",
+  "role": "archive candidate",
+  "sha256": "2e878953f5c6d712b1fd3d955cb330278925e589c0a99ef8ee8fc1ded17e7866",
+  "bytes": 973086,
+  "pages": 9
+ },
+ "FTD-533": {
+  "title": "PeFoMed: Parameter efficient fine-tuning of multimodal large language models for medical CXR",
+  "role": "archive candidate",
+  "sha256": "b9ecef4aa93d6a6b8eb7bff5a9e957d64cb258596c878eed069c14fa9592b40f",
+  "bytes": 1632276,
+  "pages": 13
+ },
+ "FTD-534": {
+  "title": "FKD-Med: Privacy-Aware, Communication-Optimized Medical Image Segmentation via Federated Learning and Model Lightweighting Through Knowledge Distillation",
+  "role": "archive candidate",
+  "sha256": "2a6a07f5d43d5f95243ae3e3df02810a9207491735fe6a85d812e8e0244ac3ec",
+  "bytes": 2926046,
+  "pages": 18
+ },
+ "FTD-535": {
+  "title": "Patient-Centric Digital Twin Framework with Hybrid Knowledge Distillation for Federated Class-Incremental Learning in Precision Medicine",
+  "role": "archive candidate",
+  "sha256": "c7add933a3deead5664f61e4d9f7b69c4db2bf2da58ea11ff5b54c8190727ae8",
+  "bytes": 867426,
+  "pages": 14
+ },
+ "FTD-536": {
+  "title": "Federated Low-Rank Adaptation with Differential Privacy for Wireless Networks",
+  "role": "archive candidate",
+  "sha256": "0c374b431367ecd01484f9f1403e7271156f5af6bf157f488f850dde4d367f4e",
+  "bytes": 777146,
+  "pages": 6
+ },
+ "FTD-538": {
+  "title": "Dealing with Heterogeneous 3d Mr Knee Images: A Federated Few-Shot Learning Method with Dual Knowledge Distillation",
+  "role": "archive candidate",
+  "sha256": "3cb622ed8c11bcd2bd3cc3896a7df08adfc1807d5cdab11ed3139625b166a10b",
+  "bytes": 6600998,
+  "pages": 5
+ },
+ "FTD-541": {
+  "title": "Specialized Large Language Models for Hindi Medical Natural Language Processing: A Clinical Entity in a Multi-Modal Framework Recognition and Semantic Understanding",
+  "role": "archive candidate",
+  "sha256": "c443733f690cc3cb35078def0d9be820785ce6b3ff56108ae086890c2c070e61",
+  "bytes": 427260,
+  "pages": 8
+ },
+ "FTD-545": {
+  "title": "Fine-Tuned Language Models in Healthcare: Empowering Affordable Medical Consultations",
+  "role": "archive candidate",
+  "sha256": "c0875b268fe44c563a1603b403d9816a05dea8753cdd7e4d19561878598e4143",
+  "bytes": 466051,
+  "pages": 6
+ },
+ "FTD-547": {
+  "title": "Zero-Shot Diagnosis of Unseen Pulmonary Diseases via Spatial Domain Adaptive Correction and Guidance by ChatGPT-4o",
+  "role": "archive candidate",
+  "sha256": "44101ec7c891d0085572061437e004a5dd51d38313999223b2779a2032c65a1a",
+  "bytes": 9464222,
+  "pages": 8
+ },
+ "FTD-548": {
+  "title": "Enhancing Clinical Accuracy of Medical Chatbots With Large Language Models",
+  "role": "archive candidate",
+  "sha256": "c80df9dc1ac6c6c282c6e4c7f0fef4cd874f403364eb7cd7768e4b1f95f0082a",
+  "bytes": 2675827,
+  "pages": 11
+ },
+ "FTD-550": {
+  "title": "RaiLED-AD: Rationale-Guided Knowledge Transfer for Alzheimer's Disease Prediction from Electronic Health Records",
+  "role": "archive candidate",
+  "sha256": "66d3321c579180fd891a0e41bee9040a3c0adb593d8c019bfef28d3557e483c3",
+  "bytes": 1141687,
+  "pages": 21
+ },
+ "FTD-551": {
+  "title": "Assertion Detection in Clinical Natural Language Processing using Large Language Models",
+  "role": "archive candidate",
+  "sha256": "d9ec4d6cfa10b71284a619f1185c7ce6896d7775ae1219dd5899f787d462f31b",
+  "bytes": 673075,
+  "pages": 16
+ },
+ "FTD-553": {
+  "title": "Implementing generative artificial intelligence in precision oncology: safety, governance, and significance",
+  "role": "archive candidate",
+  "sha256": "65168134f5c85667d96182f6aa4816b24af82ecc3f648b43d040369e619f3a96",
+  "bytes": 4765578,
+  "pages": 27
+ },
+ "FTD-554": {
+  "title": "Reliability and readability of five large language models in answering patient-oriented questions about rectal prolapse: a comparative study",
+  "role": "archive candidate",
+  "sha256": "583ebf8e18396df2d01bf0eb0185ee7eacc2f4b4645264c1043bf1b9752d75c7",
+  "bytes": 1773986,
+  "pages": 15
+ },
+ "FTD-555": {
+  "title": "CoMT: Chain-of-Medical-Thought Reduces Hallucination in Medical Report Generation",
+  "role": "archive candidate",
+  "sha256": "52251df43cc711da7e5eb71733254da4a1fbbd3149583c1836b6cda05755eb40",
+  "bytes": 441456,
+  "pages": 5
+ },
+ "FTD-556": {
+  "title": "Clinical Reasoning-Augmented Prediction: Agentic Verification Improves Reliability of VTE Detection from Radiology Reports",
+  "role": "archive candidate",
+  "sha256": "3831aee0f3ecbd146c7ca24f574d3387b4d0ca474855101bc611e4fe959b4f97",
+  "bytes": 1112742,
+  "pages": 11
+ },
+ "FTD-557": {
+  "title": "Performance of ChatGPT in dental implant treatment planning: evaluation using the modified DISCERN, Global Quality Score, and accuracy-safety score",
+  "role": "archive candidate",
+  "sha256": "af17b45b03f61a95eca95be4e0d186d08a76aede9dc3ea18941e36cc57924203",
+  "bytes": 2219117,
+  "pages": 11
+ },
+ "FTD-558": {
+  "title": "Safety of a large language model-based clinical decision support system in African primary healthcare",
+  "role": "archive candidate",
+  "sha256": "07d871c40694d8c2db9400d7e2266830116f3ec08e682a21e5e213d41d714328",
+  "bytes": 2540627,
+  "pages": 15
+ },
+ "FTD-559": {
+  "title": "The VIBE-HI framework: a conceptual model for evaluating vibe coding appropriateness, quality, and safety in health informatics",
+  "role": "archive candidate",
+  "sha256": "2ff42eb1f246a845e3ef25cfb127fd8a5c5889ffb9cd90a62f45043b3d24c40a",
+  "bytes": 875478,
+  "pages": 11
+ },
+ "FTD-561": {
+  "title": "FactCheXcker: Mitigating Measurement Hallucinations in Chest X-ray Report Generation Models",
+  "role": "archive candidate",
+  "sha256": "1506e57ad9ed8615e17dab4e89e10c8f0b62bb1d6ba1afb69ffae0f280dc98cc",
+  "bytes": 3515824,
+  "pages": 10
+ },
+ "FTD-562": {
+  "title": "Improving Clinical Reliability of Diffusion-Based Dermatology Image Synthesis Through Synthetic Note Alignment and Post-Generation Filtering",
+  "role": "archive candidate",
+  "sha256": "7c146a5ed0adea5eba8c2f399467d76520e1ecc649aa14b896f7132d94316b76",
+  "bytes": 650687,
+  "pages": 15
+ },
+ "FTD-564": {
+  "title": "A Systems Engineering Driven Framework for Integrating Large Language Models into Clinical Documentation to Increase Efficiency",
+  "role": "archive candidate",
+  "sha256": "2600a854f458c6607fe9019a94eec78df65180c6e0723b6222f99005d6169903",
+  "bytes": 524566,
+  "pages": 8
+ },
+ "FTD-565": {
+  "title": "Mapping Extracted Free-Text Primary Diagnoses to ICD-10 and SNOMED-CT Using SciSpacy - A Performance Evaluation",
+  "role": "archive candidate",
+  "sha256": "4edd1e261b997885dcf650dde73d6c660c38081b04213c9268c493506cba65d7",
+  "bytes": 1103630,
+  "pages": 7
+ },
+ "FTD-566": {
+  "title": "Performance Evaluation of Multimodal Large Language Models (LLaVA and GPT-4-based ChatGPT) in Medical Image Classification Tasks",
+  "role": "archive candidate",
+  "sha256": "14b59d1f7a59fc64606c22adccdcb8d78c87eb1ee9852273f898c8f42f7185b7",
+  "bytes": 161494,
+  "pages": 3
+ },
+ "FTD-568": {
+  "title": "Tomographic Foundation Model-FORCE: Flow-Oriented Reconstruction Conditioning Engine",
+  "role": "archive candidate",
+  "sha256": "4837fbc41650e05b4c335284ba95d0e0959ff7b181a11fd2a4bc8f47b225bf43",
+  "bytes": 4101084,
+  "pages": 39
+ },
+ "FTD-569": {
+  "title": "Toward Complete Hospital Discharge Summarization with Abstract Meaning Representation",
+  "role": "archive candidate",
+  "sha256": "3a346509070876314596b6c814d7d3f6ae46bd1464dbde24c4908208870b51d0",
+  "bytes": 2373008,
+  "pages": 24
+ },
+ "FTD-576": {
+  "title": "Mitigating Bias and Hallucinations in LLMs through Prompt Engineering and Knowledge-Grounded Approaches in Healthcare Domain: A Systematic Literature Review",
+  "role": "archive candidate",
+  "sha256": "e530346c3a86d65ecd765052c6391986f61c8d412b549e895b9000b3daf2b0e7",
+  "bytes": 987917,
+  "pages": 6
+ },
+ "FTD-577": {
+  "title": "When Confidence Fails: Overconfidence in LLMs Under Uncertainty and Missing Clinical Information",
+  "role": "archive candidate",
+  "sha256": "8454688090666b64d37401fd5e7ce593c97930c44b05ccc4883e431e01a5a68e",
+  "bytes": 805245,
+  "pages": 9
+ },
+ "FTD-581": {
+  "title": "fair-LDP: Uncertainty-Guided Fairness and Privacy for Federated Healthcare Learning",
+  "role": "archive candidate",
+  "sha256": "f7bd8e9f2fa7e9ecfd2ccab5c8bf13c86874585d34bf735af490f1a75ca2f0c1",
+  "bytes": 312340,
+  "pages": 10
+ },
+ "FTD-582": {
+  "title": "Consistency-Guided Uncertainty Estimation for Source-Free Medical Image Segmentation",
+  "role": "archive candidate",
+  "sha256": "cbd6688eaed0313cb5af1697b94d2c6287f2e3d06773aa2eb8a9501e5c861cff",
+  "bytes": 6011399,
+  "pages": 15
+ },
+ "FTD-583": {
+  "title": "Uncertainty-Aware Deep Neural Networks for Reliable and Selective Decision-Making in Medical Image Classification",
+  "role": "archive candidate",
+  "sha256": "7c990f76af8e5bee663ff3ba4e1c6fbf580b964853a68b9bf7bd3a9f22138db8",
+  "bytes": 1690374,
+  "pages": 6
+ },
+ "FTD-584": {
+  "title": "Uncertainty Quantification for Multimodal Generation in Cancer Ai",
+  "role": "archive candidate",
+  "sha256": "501301eea5b28e7fdb70c912af0345d1978f86c351630309b528901beb6e7a12",
+  "bytes": 340300,
+  "pages": 5
+ },
+ "FTD-585": {
+  "title": "Position Paper: Integrating Explainability and Uncertainty Estimation in Medical AI",
+  "role": "archive candidate",
+  "sha256": "d8a58d79cd6141837f0d731941dd157bd8c34606e5c2635dcc4b524605247f05",
+  "bytes": 821311,
+  "pages": 8
+ },
+ "FTD-586": {
+  "title": "Uncertainty-Aware Fault Diagnosis Under Calibration",
+  "role": "archive candidate",
+  "sha256": "3ddd980d509425acf74754ec21320c45faabb163c4625ebecdf2b368484db308",
+  "bytes": 3973443,
+  "pages": 13
+ },
+ "FTD-593": {
+  "title": "Governance-Aware, Privacy-Preserving Retrieval-Augmented Large Language Models for Clinical Triage Decision Support",
+  "role": "archive candidate",
+  "sha256": "df9aa5e588e753fcb7dcc2e5e8b9e3a90a2283e579120f2731fda415ae958d58",
+  "bytes": 976380,
+  "pages": 10
+ },
+ "FTD-594": {
+  "title": "A temporally Anchored Retrieval-Augmented Generation Framework for Metabolic and Bariatric Surgery Patient Education: An IFSO Artificial Intelligence Task Force Multinational Validation Study",
+  "role": "archive candidate",
+  "sha256": "55ba343d307101f708aa40403245186ad9c09aa7cca3f0bf5ac156bf16bf4d97",
+  "bytes": 1199446,
+  "pages": 11
+ },
+ "FTD-595": {
+  "title": "Design and Implementation of an Authoritative Medical QA System Based on Retrieval-Augmented Generation (RAG)",
+  "role": "archive candidate",
+  "sha256": "bb074960974395a9067b86c128e6ac407b8ef248dea9f6e3ca2d4f690083c2a7",
+  "bytes": 1261086,
+  "pages": 5
+ },
+ "FTD-596": {
+  "title": "Generating guideline-concordant and safe recommendations for diabetic kidney disease management via a hierarchical retrieval-augmented large language model",
+  "role": "archive candidate",
+  "sha256": "467648938da803ec90e5e79299771ddf3b0a85aa301a633156805ea3be4afb13",
+  "bytes": 4459329,
+  "pages": 13
+ },
+ "FTD-597": {
+  "title": "Large Language Model Driven Clinical Knowledge Graph Enhancing Medical Decision Accuracy",
+  "role": "archive candidate",
+  "sha256": "09cf8bc1825bf83a8265a3caeb64ef18040eed67f73213509f0a1cbb0d9e909f",
+  "bytes": 681412,
+  "pages": 6
+ },
+ "FTD-598": {
+  "title": "Overview of RAG-based and LLM-based approaches to personalization in healthcare AI applications",
+  "role": "archive candidate",
+  "sha256": "6d7f17bb46194d672c2fb603427bfac7b1c4fd56a82ea57262acef9ca6468873",
+  "bytes": 3056478,
+  "pages": 27
+ },
+ "FTD-599": {
+  "title": "RAG in clinical practice: a cautionary tale of AI 'Truthfulness'",
+  "role": "archive candidate",
+  "sha256": "98c5d31a091acfb450b286ccb4b17be903736bcde32662b29229cf0fd465b175",
+  "bytes": 688400,
+  "pages": 5
+ },
+ "FTD-601": {
+  "title": "MedGuard-KG: Dual-Stream Knowledge Graph Verification for Safe Clinical Reasoning in Medical LLMs",
+  "role": "archive candidate",
+  "sha256": "5f6746f8e2a4d24607674014cbb096289f5d9ccdf101ba22c2999bfeaa8f602a",
+  "bytes": 878932,
+  "pages": 7
+ },
+ "FTD-602": {
+  "title": "StagRAG: Explaining Where RAG Systems Go Wrong in Medical Reasoning",
+  "role": "archive candidate",
+  "sha256": "b6720a9274cc430c3c133e06afd58d26931e449004e31b9ab03e81e1e5d47745",
+  "bytes": 3576029,
+  "pages": 10
+ },
+ "FTD-603": {
+  "title": "MedEvidence-RAG for Joint Evidence Retrieval and Generator Alignment in Medical Visual Question Answering and Report Generation",
+  "role": "archive candidate",
+  "sha256": "b5f251090e39c055b9421c034488633516ed066fcd1def441647387093eb06e3",
+  "bytes": 2115883,
+  "pages": 5
+ },
+ "FTD-604": {
+  "title": "Noise, Distraction, and Mitigation: An Analysis of RAG Failure Modes in Medical Question Answering",
+  "role": "archive candidate",
+  "sha256": "96042beb7bd0c9132e4fdcda191c2c7def21073ac58d7fd60c79dbfa43285d7e",
+  "bytes": 959184,
+  "pages": 7
+ },
+ "FTD-605": {
+  "title": "A Retrieval-Augmented Generation Model for Multimodal Medical Question-Answering System",
+  "role": "archive candidate",
+  "sha256": "c5be6bc79490754b9dd51c33db432eb4c0f968cd881d2226c6910a274b1f5cb9",
+  "bytes": 1512417,
+  "pages": 6
+ },
+ "FTD-606": {
+  "title": "Beyond Specialization: A Comprehensive Evaluation of General-Purpose Versus Medical Domain-Specific Large Language Models for Biomedical Question Answering",
+  "role": "archive candidate",
+  "sha256": "6165415467699da2971b174d5e31218345a854d09c91e8ecc2199d1ac49b638b",
+  "bytes": 365242,
+  "pages": 7
+ },
+ "FTD-611": {
+  "title": "DeepSeek-Med-8B: Medical LLM for Chinese Diagnosis and Referral",
+  "role": "archive candidate",
+  "sha256": "66c611b531a399aedcf5c65b07b3a3fa555181c727f7911eecd625e39afda95e",
+  "bytes": 2722238,
+  "pages": 5
+ },
+ "FTD-612": {
+  "title": "Intelligent Symptom Conversations: New Frontiers in AI-Powered Preliminary Healthcare Diagnosis",
+  "role": "archive candidate",
+  "sha256": "4b1a4ef28871849f6204367c3b35b252350511bcb50ea4884b50c869f7f91b0f",
+  "bytes": 453620,
+  "pages": 8
+ },
+ "FTD-613": {
+  "title": "Toward Inclusive Healthcare: An LLM-Based Multimodal Chatbot for Preliminary Diagnosis",
+  "role": "archive candidate",
+  "sha256": "5843e607a82f106a2ca33f72a4865df3f3ebf1eeb424f55e972137b21048f9c0",
+  "bytes": 3657602,
+  "pages": 13
+ },
+ "FTD-614": {
+  "title": "KGDAgents: A Knowledge Graph Enhanced Multi-agent Framework For Clinical Diagnosis",
+  "role": "archive candidate",
+  "sha256": "cfcf99c255e7bc479d2d63d91e6ff9a4cc07f31f796906d4508c7dd316e6061a",
+  "bytes": 2543815,
+  "pages": 6
+ },
+ "FTD-615": {
+  "title": "ECG-Expert-QA: A Benchmark for Evaluating Medical Large Language Models in ECG",
+  "role": "archive candidate",
+  "sha256": "7850f0615efe1e204bd10f8033276358ed6f4051e3be9109f75f909cac14515f",
+  "bytes": 1801568,
+  "pages": 6
+ },
+ "FTD-616": {
+  "title": "Medical Information Extraction With NLP-Powered QABots: A Real-World Scenario",
+  "role": "archive candidate",
+  "sha256": "e7e9ba901aa1059681f4807f0375cd4b8bc34826b5c939a6ce9bf788c164e666",
+  "bytes": 1628339,
+  "pages": 12
+ },
+ "FTD-617": {
+  "title": "Semantic grounding of LLMs using knowledge graphs for query reformulation in medical information retrieval",
+  "role": "archive candidate",
+  "sha256": "a04307f273ecb03753484ad9c98a6b56bf56da644e928757e5a38fedaef7c91f",
+  "bytes": 503420,
+  "pages": 10
+ },
+ "FTD-618": {
+  "title": "Cardiology-Chat: A Multi-LLMs Powered System for Cardiac Diagnostic Reasoning and Clinical Support",
+  "role": "archive candidate",
+  "sha256": "c638c4a8acc1f063d56ae772a9264f30d6f15296a6742d4d30d5a233848ed53b",
+  "bytes": 1909614,
+  "pages": 10
+ },
+ "FTD-619": {
+  "title": "DermEVAL: A Dermatologist-Reviewed Benchmark for Multimodal Large Language Models",
+  "role": "archive candidate",
+  "sha256": "d0013a2d474dcf76659954ca4737875998a11bf6252d3f0860feaf5832573831",
+  "bytes": 2999587,
+  "pages": 11
+ },
+ "FTD-620": {
+  "title": "MAIA: A Multidimensional Benchmark for Assessing Medical AI Agents",
+  "role": "archive candidate",
+  "sha256": "77c61799511845ef7edb6ce67e32225371a47693b9770511cb9ff97b398b6f0c",
+  "bytes": 1704867,
+  "pages": 5
+ },
+ "FTD-621": {
+  "title": "DeepSeek and Qwen in Healthcare: Pioneering Multimodal Large Language Models for Nextgeneration Disease Prediction",
+  "role": "archive candidate",
+  "sha256": "5243f661b12dd7fc291bf3cb41881a9cf1b56ac68013c131239c2aa897cc15a9",
+  "bytes": 1042969,
+  "pages": 6
+ },
+ "FTD-622": {
+  "title": "MedSyn: AI-driven Medical History Summarization Using EHR Data",
+  "role": "archive candidate",
+  "sha256": "8ae0ce2b345b873d8ca16b502b4f75c6b09ebad228798255530ae3dcdbce571e",
+  "bytes": 1101792,
+  "pages": 7
+ },
+ "FTD-623": {
+  "title": "Personalized Case- and Evidence-Based TBI Prognosis with Small Language Models",
+  "role": "archive candidate",
+  "sha256": "d23ee6efe1021f3902b5b6a714940311b745eca4b46cb3ff921adbc072d9647a",
+  "bytes": 1085321,
+  "pages": 21
+ },
+ "FTD-629": {
+  "title": "A mini-review of medical question answering for Bangla: the methodological landscape and cross-lingual perspectives",
+  "role": "archive candidate",
+  "sha256": "0fc4bdef989920e94c67948ad4b37fad7df1c92e4627a49468b1bf48da317c2d",
+  "bytes": 416554,
+  "pages": 8
+ },
+ "FTD-630": {
+  "title": "Application of knowledge graphs in rare disease research",
+  "role": "archive candidate",
+  "sha256": "a920c2945d5462628cbcddd84b4518ff1f9bba1ab4c58637e1cacc2f6ff8945e",
+  "bytes": 591828,
+  "pages": 9
+ },
+ "FTD-631": {
+  "title": "MTS-Dialog-Bangla: A Dataset and Benchmark for Bangla Clinical Dialogue-to-Note Summarization",
+  "role": "archive candidate",
+  "sha256": "bf6a686d0fe1a770fa65ac34bd39954e3aad67deeef09f59d37fc4666ef483c3",
+  "bytes": 1598981,
+  "pages": 6
+ },
+ "FTD-632": {
+  "title": "AI-Assisted Medical Documentation in a Multilingual Swiss Health Care System: Proof-of-Concept Study",
+  "role": "archive candidate",
+  "sha256": "416e67a9d4058cec2371264b81012945e6842d74d5a82c4e25e4b59875ec9177",
+  "bytes": 537197,
+  "pages": 15
+ },
+ "FTD-633": {
+  "title": "Generative AI Accelerates Genotype-Phenotype Characterization of a 1600-Case Leigh Syndrome Virtual Cohort from Published Literature",
+  "role": "archive candidate",
+  "sha256": "b6ea42052dd14796504975e95c21a1a73f211e05b6e32e4e50b0a8a689616429",
+  "bytes": 3427756,
+  "pages": 27
+ },
+ "FTD-634": {
+  "title": "MediLLaMA: AI-Driven Simplification and Multilingual Translation of Medical Reports Using LLaMA-3 and NLLB-200",
+  "role": "archive candidate",
+  "sha256": "fa1aef6a2aa5eaa2b20b5b506efe0e3593a12323050c182335fdd020c097d583",
+  "bytes": 1036712,
+  "pages": 7
+ },
+ "FTD-635": {
+  "title": "Note-Level Phenotyping of Multiple-Sclerosis Notes by a Large Language Model Achieves near Human-Level Agreement",
+  "role": "archive candidate",
+  "sha256": "623f55423b013f103c6d64868f82d9743b84c87136b94ab1aafbf22516f3c7ef",
+  "bytes": 787544,
+  "pages": 20
+ },
+ "FTD-636": {
+  "title": "A Multilingual Multimodal Medical Examination Dataset for Visual Question Answering in Healthcare",
+  "role": "archive candidate",
+  "sha256": "d73a34e25f2b20c8da8098f56dd4bf5f381e7f66fbc742e692edf47549d04e59",
+  "bytes": 1214227,
+  "pages": 6
+ },
+ "FTD-637": {
+  "title": "Enhancing the Accuracy of Human Phenotype Ontology Identification: Comparative Evaluation of Multimodal Large Language Models",
+  "role": "archive candidate",
+  "sha256": "1ae7ffb2fb86153b83a02ea15016339f3f427b612c028639df565232c85c90d7",
+  "bytes": 532808,
+  "pages": 13
+ },
+ "FTD-638": {
+  "title": "Interpreting psychiatric digital phenotyping data with large language models: a preliminary analysis",
+  "role": "archive candidate",
+  "sha256": "8ea3b60139ce9b3c093674698dea88977e9c75518daf5f7d360205ad0c215278",
+  "bytes": 896453,
+  "pages": 8
+ },
+ "FTD-639": {
+  "title": "Multimodal LLMs for Bengali Healthcare: A VQA-Based Framework",
+  "role": "archive candidate",
+  "sha256": "f12a792c9eb04f6558b169cf67facbd532db314a11b4389c419948ab01bb28a7",
+  "bytes": 1083262,
+  "pages": 6
+ },
+ "FTD-640": {
+  "title": "PhenoDP: leveraging deep learning for phenotype-based case reporting, disease ranking, and symptom recommendation",
+  "role": "archive candidate",
+  "sha256": "eba68551cbf7a5e60beccad1b8125d9256ddb9e5579d4c8e01e8889663a0d6c1",
+  "bytes": 9254758,
+  "pages": 20
+ },
+ "FTD-641": {
+  "title": "High-Throughput Phenotyping of Clinical Text Using Large Language Models",
+  "role": "archive candidate",
+  "sha256": "2e697cf43000251985839c54df4d3532b0ddcb59d83dfec990d24d4dde10faf3",
+  "bytes": 8332456,
+  "pages": 8
+ },
+ "FTD-643": {
+  "title": "Comprehensive Comparative Analysis of State-of-the-Art Medical Vision-Language Models: LLaVA-Med, VILA-M3, and BiomedCLIP Performance Evaluation on Chest Radiography Datasets",
+  "role": "archive candidate",
+  "sha256": "5e4b563fa73a637f06f9c24f192c9178012999ad9eb0a0fc92dd743598143db9",
+  "bytes": 222597,
+  "pages": 9
+ },
+ "FTD-644": {
+  "title": "MonBarta: Deep Dive into Psychological Diagnosis of Mental Health Conversations Using LLM",
+  "role": "archive candidate",
+  "sha256": "a30e97388ce78b3a6434390bf2f6c849029aa4e006858c6c2c58fa47f3606a78",
+  "bytes": 1456510,
+  "pages": 6
+ },
+ "FTD-646": {
+  "title": "CAMEL-Dx: A Causal Meta-Learning Framework for Rare Disease Diagnosis with Limited Samples",
+  "role": "archive candidate",
+  "sha256": "5621570f988a06b83c136813ea3d13ceab20953452e386f73e599209b3252861",
+  "bytes": 7977120,
+  "pages": 5
+ },
+ "PROJECT-01": {
+  "title": "FedTRACE-Dx expanded proposal v3",
+  "role": "project source",
+  "sha256": "908fb87b3abff03ba3211bca7d203a6ca5c7fdf4f28da52f0c7085a31aa4bf98",
+  "bytes": 337135,
+  "pages": 29
+ },
+ "REF-01": {
+  "title": "Federated Learning: A Survey on Enabling Technologies, Protocols, and Applications",
+  "role": "reference sample",
+  "sha256": "dd5d42897f16a980cdc7b33355c43f25126616341880c12559a41e7f11cb7a99",
+  "bytes": 1731016,
+  "pages": 27
+ },
+ "REF-02": {
+  "title": "Hierarchical Federated Learning: Approaches, Applications, and Open Challenges",
+  "role": "reference sample",
+  "sha256": "e283d514ee51109276cbba97f6d9f38de212dd9419eb0cd151f43e162c9a5ed6",
+  "bytes": 3496951,
+  "pages": 21
+ },
+ "REF-03": {
+  "title": "More Than a Mobile Client: A Systematic Literature Review of Architectures, Applications, and Challenges of UAV-Enabled Federated Learning",
+  "role": "reference sample",
+  "sha256": "706d81a4751b7043ea71851e1919651ac3cd82227e401717507a39bb674b8a30",
+  "bytes": 7757318,
+  "pages": 30
+ },
+ "REF-04": {
+  "title": "Agentic AI: Autonomous Intelligence for Complex Goals—A Comprehensive Survey",
+  "role": "reference sample",
+  "sha256": "3215f0fb8ba0780b8e8c670d30f3c777002cc2438ceec6cbeb4077a009ca1509",
+  "bytes": 2948908,
+  "pages": 25
+ },
+ "REF-05": {
+  "title": "A comprehensive survey of loss functions and metrics in deep learning",
+  "role": "reference sample",
+  "sha256": "f0596fc938bc91d828a06f23a1972320b370a75c0680bae59c44e93f285951b8",
+  "bytes": 13341393,
+  "pages": 172
+ },
+ "REF-06": {
+  "title": "A Literature Review on Applications of Explainable Artificial Intelligence (XAI)",
+  "role": "reference sample",
+  "sha256": "ac754d8813ae1f152c82e39e8f34c9dac5b5fc82e7a61fd5402bb4b68e59de2d",
+  "bytes": 12072840,
+  "pages": 30
+ },
+ "REF-07": {
+  "title": "A Survey on Mixture of Experts in Large Language Models",
+  "role": "reference sample",
+  "sha256": "e38a59989280e1e9295c00a7643bda0bf980afbed210c0593e0430636578ad81",
+  "bytes": 1501763,
+  "pages": 29
+ },
+ "REF-08": {
+  "title": "Adapting security and decentralized knowledge enhancement in federated learning using blockchain technology: literature review",
+  "role": "reference sample",
+  "sha256": "959571591c34bfbb36048ba01247dc1eed397f1c954932059f9976467d2b94fb",
+  "bytes": 4502308,
+  "pages": 24
+ }
+}

@@ -1,9 +1,16 @@
 import { renderResearch } from './research.js';
 import { renderWriting, flushWriting } from './writing.js';
 
+import { renderFigures, flushFigures } from './figures.js';
+import { openPdf, renderLibrary } from './library.js';
+import { renderSearchLog } from './search-log.js';
+
 const paths = {
   overview: ['Overview','<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'],
   papers: ['Papers','<rect x="3" y="5" width="4" height="14" rx="1"/><rect x="8" y="5" width="4" height="14" rx="1"/><path d="m14 6 4-1 3 13-4 1z"/>'],
+  library: ['PDF library','<path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h8"/>'],
+  searches: ['Search log','<circle cx="10" cy="10" r="5"/><path d="m14 14 6 6m-4-16h4m-4 4h4M4 20h8"/>'],
+  figures: ['Figure studio','<rect x="2" y="3" width="7" height="6" rx="1"/><rect x="15" y="14" width="7" height="6" rx="1"/><path d="M9 6h9v8M2 17h8"/>'],
   notes: ['Notes','<path d="M14 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7z"/><path d="M14 20v-7h7M7 8h10M7 12h5"/>'],
   manuscript: ['Manuscript','<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 13h8m-8 4h8"/>'],
   assistant: ['AI assistant','<path d="M12 2 14.4 9.6 22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4zM19 2v5m-2.5-2.5h5"/>'],
@@ -73,7 +80,13 @@ function setItem(records, result, append = false) {
 }
 let toastTimer;
 const app={
-  main:el('main'),ui:{},data:{papers:[]},state:null,escape:esc,formatDate:time,icon,safeHtml,
+  main:el('main'),ui:{},data:{papers:[]},state:null,escape:esc,formatDate:time,icon,safeHtml,request,
+  openPdf(id,title){openPdf(app,id,title);},
+  async uploadPdf(id,file){
+    const response=await fetch('/api/pdfs/'+encodeURIComponent(id),{method:'PUT',body:file,credentials:'same-origin',headers:{'Content-Type':'application/pdf'}});
+    if(!response.ok){const result=await response.json().catch(()=>({}));throw new Error(result.error||'The PDF could not be uploaded.');}
+    app.ui.pdfIds.add(id);
+  },
   toast(message){ el('notice').textContent=message;el('notice').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{el('notice').hidden=true;},4200);},
   go(view){ if(location.hash==='#'+view){ void navigate(view); } else { location.hash=view; } },
   openNote(paperId){ app.ui.notePaper=paperId;app.go('notes'); },
@@ -100,6 +113,9 @@ function renderCurrent() {
   if (app.state?.user?.role==='guest') { renderJoin();return; }
   if (['overview','papers','guide'].includes(view)) renderResearch(view,app);
   if (['notes','manuscript'].includes(view)) renderWriting(view,app);
+  if (view==='figures') renderFigures(app);
+  if (view==='library') renderLibrary(app);
+  if (view==='searches') renderSearchLog(app);
   if (view==='assistant') renderAssistant();
   if (view==='team') renderTeam();
 }
@@ -111,6 +127,11 @@ function navigate(candidate) {
         const saved=await flushWriting(app);
         if(saved===false) throw new Error('Finish saving the current edit before switching pages.');
       } catch(e) { app.toast(e.message);history.replaceState(null,'','#'+view);return; }
+    }
+    if (view==='figures') {
+      try {
+        if(await flushFigures(app)===false) throw new Error('Save the current figure before switching pages.');
+      } catch(error) { app.toast(error.message);history.replaceState(null,'','#'+view);return; }
     }
     const changed=next!==view;
     view=next;
@@ -224,6 +245,8 @@ async function loadData() {
   const response=await fetch('/api/catalog',{credentials:'same-origin'});
   if(!response.ok)throw new Error('The paper catalog could not load.');
   app.data=await response.json();
+  const inventory=await request('/api/pdfs',undefined,'GET').catch(()=>({ids:[]}));
+  app.ui.pdfIds=new Set(inventory.ids);
 }
 el('menu').innerHTML=icon('menu');
 el('menu').onclick=()=>setMenu(!el('sidebar').classList.contains('open'));
@@ -232,6 +255,8 @@ el('global-search').onclick=showLookup;
 el('top-assistant').onclick=()=>app.go('assistant');
 el('close-lookup').onclick=()=>el('lookup').close();
 el('lookup-query').oninput=searchLookup;
+el('close-pdf').onclick=()=>el('pdf-viewer').close();
+el('pdf-viewer').addEventListener('close',()=>el('pdf-viewer').querySelector('iframe').removeAttribute('src'));
 el('lookup').onclick=e=>{if(e.target===el('lookup'))el('lookup').close();};
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();showLookup();}});
 window.addEventListener('hashchange',()=>{if(app.state)void navigate(location.hash.slice(1));});

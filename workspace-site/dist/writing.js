@@ -1,3 +1,5 @@
+import { manuscriptDocx } from "./docx.js";
+
 const editors = new WeakMap();
 const maxImageSize = 4 * 1024 * 1024;
 const imageFormats = new Set(["image/png", "image/jpeg", "image/webp", "image/gif"]);
@@ -166,11 +168,70 @@ function header(kicker, title, subtitle, actions) {
   </header>`;
 }
 
-function docPicker(docs, id, app) {
+const outlineId = "ieee-manuscript-order";
+const ieeeAccess = "https://ieeeaccess.ieee.org/authors/submission-guidelines/";
+
+function orderedDocs(docs, outline) {
+  const remaining = new Map(docs.map(doc => [doc.id, doc]));
+  const result = [];
+  const ids = Array.isArray(outline?.body?.ids) ? outline.body.ids : [];
+  for (const id of ids) {
+    if (!remaining.has(id)) continue;
+    result.push(remaining.get(id));
+    remaining.delete(id);
+  }
+  return [...result, ...remaining.values()];
+}
+
+function docPicker(docs, id, app, canEdit) {
   if (!docs.length) return '<p class="muted writing-list-empty">Create a section to start your manuscript.</p>';
-  return docs.map((doc) => `<button type="button" class="writing-picker-item" data-doc-id="${app.escape(doc.id)}" ${doc.id === id ? 'aria-current="true"' : ""}>
-      <span class="writing-doc-mark" aria-hidden="true"></span><span>${app.escape(doc.title)}</span>
-    </button>`).join("");
+  return docs.map((doc, index) => `<div class="writing-picker-row">
+      <button type="button" class="writing-picker-item" data-doc-id="${app.escape(doc.id)}" ${doc.id === id ? 'aria-current="true"' : ""}>
+        <span class="writing-doc-mark" aria-hidden="true"></span><span>${app.escape(doc.title)}</span>
+      </button>
+      ${canEdit ? `<div class="writing-order-actions">
+        <button type="button" data-order-id="${app.escape(doc.id)}" data-order-step="-1" aria-label="Move ${app.escape(doc.title)} up" title="Move up" ${index === 0 ? "disabled" : ""}>↑</button>
+        <button type="button" data-order-id="${app.escape(doc.id)}" data-order-step="1" aria-label="Move ${app.escape(doc.title)} down" title="Move down" ${index === docs.length - 1 ? "disabled" : ""}>↓</button>
+      </div>` : ""}
+    </div>`).join("");
+}
+
+function paperReference(paper) {
+  const title = paper.title?.trim() || paper.id;
+  const authors = paper.authors?.trim();
+  const venue = paper.venue?.trim();
+  const year = String(paper.year ?? "").trim();
+  const doi = paper.doi?.trim();
+  return [authors, `“${title}”`, venue, year, doi ? "doi " + doi : ""].filter(Boolean).join(", ") + ".";
+}
+
+export function formatDraftCitations(html, papers) {
+  const template = document.createElement("template");
+  template.innerHTML = html;
+  const byId = new Map(papers.map(paper => [paper.id, paper]));
+  const cited = new Map();
+  const walker = document.createTreeWalker(template.content, NodeFilter.SHOW_TEXT);
+  const textNodes = [];
+  while (walker.nextNode()) textNodes.push(walker.currentNode);
+  for (const node of textNodes) {
+    node.data = node.data.replace(/\[(FTD-\d{3,5})\]/gi, (full, rawId) => {
+      const id = rawId.toUpperCase();
+      if (!byId.has(id)) return full;
+      if (!cited.has(id)) cited.set(id, cited.size + 1);
+      return `[${cited.get(id)}]`;
+    });
+  }
+  if (cited.size) {
+    const heading = document.createElement("h2");
+    heading.textContent = "References";
+    template.content.append(heading);
+    for (const [id, index] of cited) {
+      const entry = document.createElement("p");
+      entry.textContent = `[${index}] ` + paperReference(byId.get(id));
+      template.content.append(entry);
+    }
+  }
+  return template.innerHTML;
 }
 
 function renderManuscript(app) {
@@ -180,13 +241,17 @@ function renderManuscript(app) {
   if (selected) ui.activeDocId = selected.id;
 
   app.main.innerHTML = `<section class="research-writing" data-writing-view="manuscript">
-    ${header("WRITING DESK", "Manuscript", "Write the review in sections, add figures, and export a draft for your team.",
-      `${selected ? '<button type="button" class="btn" data-export>Download draft</button><button type="button" class="btn" data-print>Print / PDF</button>' : ""}${canEdit ? '<button type="button" class="btn btn-primary" data-new-doc>New section</button>' : ""}`)}
+    ${header("WRITING DESK", "Manuscript", "Organize the IEEE review, cite your evidence and export an editable draft.",
+      `${selected ? '<button type="button" class="btn btn-primary" data-word>Download Word</button><button type="button" class="btn" data-export>HTML</button><button type="button" class="btn" data-print>Print / PDF</button>' : ""}${canEdit ? '<button type="button" class="btn btn-primary" data-new-doc>New section</button>' : ""}`)}
     <div class="writing-layout">
       <aside class="card writing-rail" aria-label="Manuscript sections">
         <div class="writing-rail-header"><h2>Sections</h2><span class="badge">${state.docs.length}</span></div>
-        <nav class="writing-picker" data-doc-picker>${docPicker(state.docs, selected?.id, app)}</nav>
-        <div class="writing-rail-help"><a href="#guide">See the writing guide</a></div>
+        <nav class="writing-picker" data-doc-picker>${docPicker(orderedDocs(state.docs, ui.manuscriptOutline), selected?.id, app, false)}</nav>
+        <div class="writing-rail-help">
+          <a href="#guide">See the writing guide</a>
+          <a href="${ieeeAccess}" target="_blank" rel="noopener noreferrer">Official IEEE Access template</a>
+          <span>Apply the journal template before submission.</span>
+        </div>
       </aside>
       ${selected ? `<div class="card writing-office">
         <div class="writing-office-top"><div><span class="writing-document-label">Shared draft</span><p class="writing-save-state" role="status" data-writing-status>${selected.updatedAt ? "Last updated " + app.escape(dateLabel(app, selected.updatedAt)) : "Ready to write"}</p></div>
@@ -197,7 +262,7 @@ function renderManuscript(app) {
           <span class="writing-toolbar-rule" aria-hidden="true"></span>
           ${editorActions.map(([value, label, hint]) => `<button type="button" data-cmd="${value}" title="${hint}" aria-label="${hint}">${label}</button>`).join("")}
           <span class="writing-toolbar-rule" aria-hidden="true"></span>
-          <button type="button" data-cmd="link">Link</button><button type="button" data-add-image>Add image</button>
+          <button type="button" data-cmd="link">Link</button><button type="button" data-add-citation>Insert citation</button><button type="button" data-add-image>Add image</button>
           <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" data-image-picker hidden>
         </div>` : ""}
         <div class="writing-paper-wrap"><article class="writing-paper">
@@ -205,7 +270,16 @@ function renderManuscript(app) {
           <input id="draft-title" class="writing-title" value="${app.escape(selected.title)}" maxlength="120" ${canEdit ? "" : "readonly"}>
           <div class="writing-body" data-draft-text role="textbox" aria-label="Manuscript text" aria-multiline="true" aria-readonly="${!canEdit}" contenteditable="${canEdit}" spellcheck="true" data-placeholder="Start writing or paste a screenshot…">${app.safeHtml(selected.html)}</div>
         </article></div>
-        <footer class="writing-office-foot"><span data-word-count></span><span>${canEdit ? "Type to autosave. Paste or upload an image up to 4 MB." : "Read-only access"}</span></footer>
+        <footer class="writing-office-foot"><span data-word-count></span><span>${canEdit ? "Citations use paper IDs in the editor and reference numbers in exports." : "Read-only access"}</span></footer>
+        ${canEdit ? `<dialog class="writing-cite-dialog" aria-labelledby="writing-cite-heading">
+          <form method="dialog" data-citation-form>
+            <h2 id="writing-cite-heading">Insert a paper citation</h2>
+            <label>Paper ID or title<input type="search" required list="writing-paper-suggestions" data-citation-input autocomplete="off"></label>
+            <datalist id="writing-paper-suggestions"></datalist>
+            <p class="muted" data-citation-error aria-live="polite"></p>
+            <div class="writing-actions"><button type="button" class="btn" data-citation-cancel>Cancel</button><button type="submit" class="btn btn-primary">Insert citation</button></div>
+          </form>
+        </dialog>` : ""}
       </div>` : '<section class="card writing-empty"><h2>No manuscript sections yet</h2><p class="muted">The draft will appear here when a collaborator adds a section.</p></section>'}
     </div>
   </section>`;
@@ -231,7 +305,51 @@ function renderManuscript(app) {
     }
   });
 
-  root.querySelector("[data-doc-picker]").addEventListener("click", async (event) => {
+  const sectionPicker = root.querySelector("[data-doc-picker]");
+  let outlineReady = false;
+  let outlineSaving = false;
+  function showOutline() {
+    if (!root.isConnected) return;
+    sectionPicker.innerHTML = docPicker(orderedDocs(state.docs, ui.manuscriptOutline), selected?.id, app, outlineReady && canEdit);
+  }
+  async function loadOutline() {
+    const result = await app.request("/api/workshop", undefined, "GET");
+    if (!root.isConnected) return;
+    ui.manuscriptOutline = result.records.find(record => record.id === outlineId);
+    outlineReady = true;
+    showOutline();
+  }
+  if (app.request) void loadOutline().catch(() => {});
+  sectionPicker.addEventListener("click", async (event) => {
+    const reorder = event.target.closest("[data-order-id]");
+    if (reorder) {
+      if (outlineSaving || !outlineReady || !canEdit) return;
+      const ids = orderedDocs(state.docs, ui.manuscriptOutline).map(doc => doc.id);
+      const source = ids.indexOf(reorder.dataset.orderId);
+      const target = source + Number(reorder.dataset.orderStep);
+      if (source < 0 || target < 0 || target >= ids.length) return;
+      [ids[source], ids[target]] = [ids[target], ids[source]];
+      outlineSaving = true;
+      sectionPicker.setAttribute("aria-busy", "true");
+      try {
+        ui.manuscriptOutline = await app.request("/api/workshop", {
+          id: outlineId, kind: "outline", title: "Manuscript section order", body: { ids }, version: ui.manuscriptOutline?.version ?? 0
+        });
+        showOutline();
+        const focus = [...sectionPicker.querySelectorAll("[data-order-id]")].find(button => (
+          button.dataset.orderId === reorder.dataset.orderId && button.dataset.orderStep === reorder.dataset.orderStep && !button.disabled
+        ));
+        (focus || [...sectionPicker.querySelectorAll("[data-doc-id]")].find(button => button.dataset.docId === reorder.dataset.orderId))?.focus();
+        app.toast("Shared section order saved.");
+      } catch (error) {
+        if (error.status === 409) await loadOutline().catch(() => {});
+        app.toast(error.message || "Could not update the section order.");
+      } finally {
+        outlineSaving = false;
+        sectionPicker.removeAttribute("aria-busy");
+      }
+      return;
+    }
     const button = event.target.closest("[data-doc-id]");
     if (!button || button.dataset.docId === ui.activeDocId || !await flushWriting(app)) return;
     ui.activeDocId = button.dataset.docId;
@@ -280,19 +398,34 @@ function renderManuscript(app) {
     if (await flushWriting(app)) app.openAssistant({ docId: selected.id, selection: selectedText });
   });
 
-  const fullDraft = () => app.state.docs.map((doc) => {
+  const draftTitle = "FedTRACE-Dx Manuscript";
+  const fullDraft = () => formatDraftCitations(orderedDocs(app.state.docs, ui.manuscriptOutline).map((doc) => {
     const current = doc.id === selected.id;
     const heading = current ? titleText() : doc.title;
     const content = current ? page.innerHTML : doc.html;
     return `<h2>${app.escape(heading)}</h2>${app.safeHtml(content)}`;
-  }).join("");
+  }).join(""), app.data?.papers || []);
+
+  root.querySelector("[data-word]").addEventListener("click", async (event) => {
+    const button = event.currentTarget;
+    button.disabled = true;
+    try {
+      if (scene.uploadJob) await scene.uploadJob;
+      const file = await manuscriptDocx(draftTitle, fullDraft());
+      download(file, safeFileStem(draftTitle) + ".docx");
+    } catch (error) {
+      app.toast(error.message || "Could not export the Word manuscript.");
+    } finally {
+      button.disabled = false;
+    }
+  });
 
   root.querySelector("[data-export]").addEventListener("click", async (event) => {
     const button = event.currentTarget;
     button.disabled = true;
     try {
       if (scene.uploadJob) await scene.uploadJob;
-      await exportDocument(app, "FedTRACE-Dx Manuscript", fullDraft());
+      await exportDocument(app, draftTitle, fullDraft());
     } catch (error) {
       app.toast(error.message || "Could not export the manuscript.");
     } finally {
@@ -301,7 +434,7 @@ function renderManuscript(app) {
   });
   root.querySelector("[data-print]").addEventListener("click", async () => {
     if (scene.uploadJob) await scene.uploadJob;
-    printDocument(app, "FedTRACE-Dx Manuscript", fullDraft());
+    printDocument(app, draftTitle, fullDraft());
   });
 }
 
@@ -388,6 +521,33 @@ function bindFormatting(app, scene, page, queueChange) {
     if (cursor?.collapsed === false) apply("createLink", url.href);
     else apply("insertHTML", `<a href="${app.escape(url.href)}">${app.escape(url.href)}</a>`);
   }));
+
+  const cite = root.querySelector(".writing-cite-dialog");
+  const citeInput = cite.querySelector("[data-citation-input]");
+  const citeError = cite.querySelector("[data-citation-error]");
+  const papers = app.data?.papers || [];
+  cite.querySelector("datalist").innerHTML = papers.map(paper => `<option value="${app.escape(paper.id)}" label="${app.escape(paper.title)}"></option>`).join("");
+  root.querySelector("[data-add-citation]").addEventListener("click", () => {
+    citeInput.value = "";
+    citeError.textContent = "";
+    cite.showModal();
+    citeInput.focus();
+  });
+  cite.querySelector("[data-citation-cancel]").addEventListener("click", () => cite.close());
+  cite.querySelector("[data-citation-form]").addEventListener("submit", event => {
+    event.preventDefault();
+    const query = citeInput.value.trim().toLowerCase();
+    if (!query) return;
+    const exact = papers.find(paper => paper.id.toLowerCase() === query || paper.title.toLowerCase() === query);
+    const matches = exact ? [exact] : papers.filter(paper => paper.title.toLowerCase().includes(query));
+    if (matches.length !== 1) {
+      citeError.textContent = matches.length ? "More than one paper matches. Choose one using its FTD ID." : "No catalog paper matches that ID or title.";
+      return;
+    }
+    cite.close();
+    if (cursor && !cursor.collapsed) cursor.collapse(false);
+    apply("insertText", `[${matches[0].id}]`);
+  });
 
   const picker = root.querySelector("[data-image-picker]");
   root.querySelector("[data-add-image]").addEventListener("click", () => picker.click());

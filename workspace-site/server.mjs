@@ -299,7 +299,7 @@ async function getImage(env, id, method) {
   });
 }
 
-export function createHandler({assets = {}, catalog = [], seedDocs = [], outline = ""} = {}) {
+export function createHandler({assets = {}, catalog = [], seedDocs = [], outline = "", pdfManifest = {}} = {}) {
   const papers = new Set(catalog.map((row) => row.id));
   const seeds = new Map(seedDocs.map((doc) => [
     doc.id, {id: doc.id, title: doc.title, html: doc.html || "", updatedAt: "", version: 0},
@@ -333,9 +333,28 @@ export function createHandler({assets = {}, catalog = [], seedDocs = [], outline
         return json(await redeemInvite(env.DB, user, await readJson(request, 4096)));
       }
       authorize(member);
-      if (path === "/api/catalog" && method === "GET") return json({papers: catalog, outline});
+      if (path === "/api/catalog" && method === "GET") return json({papers: catalog, outline, referencePdfs:Object.entries(pdfManifest)
+        .filter(([,entry])=>entry.role!=="archive candidate").map(([id,entry])=>({id,title:entry.title,pages:entry.pages}))});
+      if (path === "/api/pdfs" && method === "GET") return json({ids:await paperIds(env.BUCKET)});
+      if (path.startsWith("/api/pdfs/")) {
+        const id=path.slice("/api/pdfs/".length);
+        if(!pdfId.test(id)||!papers.has(id)&&!Object.hasOwn(pdfManifest,id)) throw new HttpError(404,"Paper record not found.");
+        if(method==="GET"||method==="HEAD")return await readPaper(request,env.BUCKET,id);
+        if(method==="PUT") {
+          authorize(member,"owner");
+          return json(await savePaper(request,env.BUCKET,id,pdfManifest[id]),201);
+        }
+      }
       if (path.startsWith("/media/") && (method === "GET" || method === "HEAD")) {
         return await getImage(env, path.slice("/media/".length), method);
+      }
+      if (path === "/api/workshop" && method === "GET") {
+        const rows=await env.DB.prepare("SELECT * FROM workspace_workshop ORDER BY updated_at DESC").all();
+        return json({records: rows.results.map(workshopView)});
+      }
+      if (path === "/api/workshop" && method === "POST") {
+        authorize(member,"write");
+        return json(await saveWorkshop(env.DB,await readJson(request, 150 * 1024),member));
       }
       if (path === "/api/ai/config") {
         authorize(member, "owner");

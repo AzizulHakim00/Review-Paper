@@ -230,3 +230,18 @@
   .writing-body { min-height: 19rem; }
   .writing-paper { min-height: 25rem; }
 }
+
+.writing-picker-row { display:flex; gap:.2rem; align-items:center; }
+.writing-picker-row > .writing-picker-item { flex:1; min-width:0; }
+.writing-order-actions { display:flex; gap:1px; flex:none; }
+.writing-order-actions button { width:1.6rem; height:1.6rem; border:0; border-radius:.3rem; background:transparent; color:var(--write-ink); cursor:pointer; }
+.writing-order-actions button:not(:disabled):hover { background:var(--write-tint); color:var(--write-accent); }
+.writing-order-actions button:disabled { opacity:.25; cursor:default; }
+.writing-rail-help { display:grid; gap:.45rem; }
+.writing-rail-help span { font-size:.75rem; line-height:1.35; }
+.writing-cite-dialog { width:min(34rem, calc(100vw - 2rem)); border:1px solid #dfe5ef; padding:1.35rem; border-radius:.7rem; color:#263349; }
+.writing-cite-dialog::backdrop { background:#16233b66; }
+.writing-cite-dialog form, .writing-cite-dialog label { display:grid; gap:.65rem; }
+.writing-cite-dialog h2 { margin:0; }
+.writing-cite-dialog input { width:100%; border:1px solid #cbd5e2; border-radius:.38rem; padding:.68rem; color:inherit; background:white; }
+.writing-cite-dialog .writing-actions { justify-content:flex-end; }

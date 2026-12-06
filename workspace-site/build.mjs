@@ -14,12 +14,15 @@ for(const path of ['/index.html','/app.js','/research.js','/writing.js','/styles
 }
 const catalog=JSON.parse(await content('data/catalog.json'));
 const outline=await content('data/outline.md');
+const pdfManifest=JSON.parse(await content('data/pdf-manifest.json'));
 const seedDocs=JSON.parse(await content('data/sections.json'));
 if(catalog.length<1||new Set(catalog.map(p=>p.id)).size!==catalog.length||seedDocs.length<1) throw new Error('Missing or duplicate research records');
 let assistant=(await content('assistant.mjs')).replace(/^export /gm,'');
 const server=(await content('server.mjs')).replace(/^import .* from "\.\/assistant\.mjs";\n/m,'').replace(/^export /gm,'');
-const bundle='const {'+deps.join(',')+'}=(()=>{\n'+assistant+'\nreturn {'+deps.join(',')+'};\n})();\n'+server+'\n'+
-  'const handler=createHandler('+JSON.stringify({assets,catalog,seedDocs,outline})+');\nexport default {fetch:handler};\n';
+const pdfs=await content('pdfs.mjs');
+const workshop=await content('workshop.mjs');
+const bundle='const {'+deps.join(',')+'}=(()=>{\n'+assistant+'\nreturn {'+deps.join(',')+'};\n})();\n'+server+'\n'+pdfs+'\n'+workshop+'\n'+
+  'const handler=createHandler('+JSON.stringify({assets,catalog,seedDocs,outline,pdfManifest})+');\nexport default {fetch:handler};\n';
 const out=new URL('dist/server/',import.meta.url);
 await mkdir(out,{recursive:true});
 await writeFile(new URL('index.js',out),bundle);

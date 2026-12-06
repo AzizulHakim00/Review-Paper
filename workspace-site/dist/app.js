@@ -1,3 +1,4 @@
+import {closeLocalReader,renderDatasets} from './local-desk.js';
 import { renderResearch } from './research.js';
 import { renderWriting, flushWriting } from './writing.js';
 
@@ -8,6 +9,7 @@ import { renderSearchLog } from './search-log.js';
 const paths = {
   overview: ['Overview','<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'],
   papers: ['Papers','<rect x="3" y="5" width="4" height="14" rx="1"/><rect x="8" y="5" width="4" height="14" rx="1"/><path d="m14 6 4-1 3 13-4 1z"/>'],
+  datasets: ['Datasets','<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 4 16 4 16 0V5M4 12v7c0 4 16 4 16 0v-7"/>'],
   library: ['PDF library','<path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h8"/>'],
   searches: ['Search log','<circle cx="10" cy="10" r="5"/><path d="m14 14 6 6m-4-16h4m-4 4h4M4 20h8"/>'],
   figures: ['Figure studio','<rect x="2" y="3" width="7" height="6" rx="1"/><rect x="15" y="14" width="7" height="6" rx="1"/><path d="M9 6h9v8M2 17h8"/>'],
@@ -103,7 +105,7 @@ function renderShell() {
   const name=app.state?.user?.name ?? 'Research workspace';
   const role=app.state?.user?.role ?? 'guest';
   el('breadcrumb').textContent=paths[view]?.[0] ?? 'Research Desk';
-  el('navigation').innerHTML=Object.entries(paths).map(([key,[label]])=>'<a class="side-link" href="#'+key+'" '+(key===view?'aria-current="page"':'')+'>'+icon(key)+esc(label)+'</a>').join('');
+  el('navigation').innerHTML=Object.entries(paths).filter(([key])=>key!=='datasets'||app.ui.local).map(([key,[label]])=>'<a class="side-link" href="#'+key+'" '+(key===view?'aria-current="page"':'')+'>'+icon(key)+esc(label)+'</a>').join('');
   el('who').innerHTML='<span class="avatar">'+esc(name.split(/\s+/).slice(0,2).map(x=>x[0]??'').join('').toUpperCase())+'</span><span><strong>'+esc(name)+'</strong><small>'+roleLabel(role)+'</small></span>';
   for(const link of el('navigation').querySelectorAll('a')) link.addEventListener('click',()=>setMenu(false));
 }
@@ -115,13 +117,14 @@ function renderCurrent() {
   if (['notes','manuscript'].includes(view)) renderWriting(view,app);
   if (view==='figures') renderFigures(app);
   if (view==='library') renderLibrary(app);
+  if (view==='datasets'&&app.ui.local) renderDatasets(app);
   if (view==='searches') renderSearchLog(app);
   if (view==='assistant') renderAssistant();
   if (view==='team') renderTeam();
 }
 function navigate(candidate) {
   routeQueue=routeQueue.catch(()=>{}).then(async()=>{
-    const next=paths[candidate]?candidate:'overview';
+    const next=paths[candidate]&&(candidate!=='datasets'||app.ui.local)?candidate:(app.ui.local?'library':'overview');
     if (['notes','manuscript'].includes(view)) {
       try {
         const saved=await flushWriting(app);
@@ -167,7 +170,7 @@ function renderTeam() {
   app.main.innerHTML='<div class="view-header"><div><p class="eyebrow">Workspace access</p><h1>Team & settings</h1><p class="muted">Manage contributors and connect the research assistant.</p></div></div>'+
     '<div class="team-layout"><div class="stack"><section class="card stack"><h2>People</h2>'+
     (members.length?'<table class="member-table"><thead><tr><th>Name</th><th>Role</th></tr></thead><tbody>'+members.map(m=>'<tr><td>'+esc(m.name ?? m.email ?? 'Member')+'</td><td>'+roleLabel(m.role)+'</td></tr>').join('')+'</tbody></table>':'<p class="muted">Your role is '+roleLabel(app.state.user.role)+'.</p>')+
-    (owner?'<h3>Invite someone</h3><p class="muted">Share this Site with the teammate using its Share controls, then give them a one-time workspace code. The code sets what they can do inside the desk.</p><form class="row" id="invite-form"><label class="field">Workspace role<select name="role"><option value="editor">Editor · write and screen</option><option value="reader">Reader · browse and read</option></select></label><button type="submit" class="btn btn-primary">Create invite code</button></form><div id="invite-result" aria-live="polite"></div>':'')+
+    (app.ui.local?'<h3>Local team access</h3><p class="muted">The Docker host assigns owner, editor and reader credentials. Share the reader login for paper and dataset access.</p>':owner?'<h3>Invite someone</h3><p class="muted">Share this Site with the teammate using its Share controls, then give them a one-time workspace code. The code sets what they can do inside the desk.</p><form class="row" id="invite-form"><label class="field">Workspace role<select name="role"><option value="editor">Editor · write and screen</option><option value="reader">Reader · browse and read</option></select></label><button type="submit" class="btn btn-primary">Create invite code</button></form><div id="invite-result" aria-live="polite"></div>':'')+
     '</section><section class="card stack"><h2>Project sources</h2><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://github.com/AzizulHakim00/Review-Paper">GitHub repository</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/AzizulHakim00/Review-Paper/blob/main/protocol/review-protocol.md">Review protocol</a></div></section></div>'+
     '<section class="card stack"><div class="row"><h2>Groq assistant</h2><span class="badge">'+(app.state.aiConfigured?'Connected':'Setup required')+'</span></div>'+
     '<p class="muted">Assistant requests send the prompt, matching catalog metadata, and the draft text you choose to share to Groq.</p>'+
@@ -256,11 +259,14 @@ el('top-assistant').onclick=()=>app.go('assistant');
 el('close-lookup').onclick=()=>el('lookup').close();
 el('lookup-query').oninput=searchLookup;
 el('close-pdf').onclick=()=>el('pdf-viewer').close();
-el('pdf-viewer').addEventListener('close',()=>el('pdf-viewer').querySelector('iframe').removeAttribute('src'));
+el('pdf-viewer').addEventListener('close',()=>{const dialog=el('pdf-viewer');dialog.querySelector('iframe').removeAttribute('src');closeLocalReader(dialog);});
 el('lookup').onclick=e=>{if(e.target===el('lookup'))el('lookup').close();};
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();showLookup();}});
 window.addEventListener('hashchange',()=>{if(app.state)void navigate(location.hash.slice(1));});
 try {
+  const availability=await request('/health',undefined,'GET');
+  app.ui.local=Boolean(availability.local);
+  document.body.classList.toggle('local-desk',app.ui.local);
   app.state=await request('/api/state',undefined,'GET');
   if(app.state.user.role!=='guest')await loadData();
   await navigate(location.hash.slice(1));

@@ -1,0 +1,24 @@
+services:
+  desk:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${DESK_PORT:-4173}:4173"
+    environment:
+      WORKSPACE_OWNER_PASSWORD: "${WORKSPACE_OWNER_PASSWORD:?Run Start-ResearchDesk.ps1 first}"
+      WORKSPACE_EDITOR_PASSWORD: "${WORKSPACE_EDITOR_PASSWORD:-}"
+      WORKSPACE_READER_PASSWORD: "${WORKSPACE_READER_PASSWORD:-}"
+      GROQ_API_KEY: "${GROQ_API_KEY:-}"
+      GROQ_MODEL: "${GROQ_MODEL:-}"
+    volumes:
+      - desk-data:/data
+      - ./imports:/imports:ro
+      - ./datasets:/datasets:ro
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4173/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+volumes:
+  desk-data:

@@ -10,7 +10,11 @@ A shared workspace for the FedTRACE-Dx literature review. The catalog opens 647 
 
 Hosted access first requires the project owner to grant entry through the Site's Share controls. The team invite code then grants the in-app role. Each saved note and manuscript revision has a version. If a teammate saved changes after you opened a document, preserve your local text and reload before retrying. Sections support rich formatting, pasted or uploaded screenshots, complete draft export as HTML, and print-to-PDF.
 
-## Run a local copy
+## Run on Windows with Docker
+
+Start with the [local hosting guide](Local-Hosting.md) for setup, paper ZIP import, persistent workspace storage, team links, and shared datasets. The Docker reader renders PDF pages with Poppler and offers a separate selectable text view.
+
+## Run a local copy without Docker
 
 From this directory with Node.js 22.13 or newer:
 
@@ -18,7 +22,7 @@ From this directory with Node.js 22.13 or newer:
 npm run dev
 ~~~
 
-Open the URL printed in the terminal. The local app is single-user and stores its own notes, draft and images under .workspace-local/. It defaults to localhost. Hosted collaborators share data in the published workspace.
+Open the URL printed in the terminal. The local app binds to localhost and stores its own notes, draft, and files under .workspace-local/. Install Poppler for page rendering and Tesseract for English OCR, or start the Docker image with these installed. The hosted workspace has separate data.
 
 ## Connect Groq
 

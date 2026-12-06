@@ -1,0 +1,14 @@
+.git
+.openai
+.env
+.env.*
+!.env.example
+.workspace-local
+local-data
+imports
+datasets
+backups
+dist/server
+__pycache__
+*.zip
+*.pdf

@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="/writing.css">
 <link rel="stylesheet" href="/figures.css">
 <link rel="stylesheet" href="/workshop.css">
+<link rel="stylesheet" href="/local-desk.css">
 </head>
 <body>
   <div class="shell">
@@ -38,6 +39,7 @@
   <dialog id="pdf-viewer" class="pdf-viewer" aria-labelledby="pdf-title">
     <div class="pdf-header"><h2 id="pdf-title">Paper PDF</h2><button class="btn" type="button" id="pdf-note" hidden>Add note</button><a class="btn" target="_blank" rel="noopener noreferrer" href="/">Open PDF in tab</a><button class="icon-button" type="button" id="close-pdf" aria-label="Close PDF reader">×</button></div>
     <iframe title="Paper PDF"></iframe>
+    <div class="page-reader" hidden></div>
   </dialog>
   <div id="notice" class="toast" role="status" aria-live="polite" hidden></div>
   <script src="/app.js" type="module"></script>

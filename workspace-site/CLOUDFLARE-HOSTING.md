@@ -45,3 +45,21 @@ The script checks every source against both current repository metadata and the 
 ## Testing
 
 `npm test` exercises import matching, the independent Access gate and figure history. `npm run build` compiles the original site and bundles PDF.js. `npm run test:browser` checks browser workflows against local storage. `npm run test:cloudflare` performs a Worker-size check and uses local Access, D1 and Durable Objects with synthetic data. Live account and HTTPS checks remain separate.
+
+## GitHub sign-in without Zero Trust checkout
+
+For Workers Free accounts whose Zero Trust enrollment requires a payment card or an overage agreement, deploy with `WORKSPACE_AUTH_MODE=github`. Register a dedicated GitHub OAuth app with the production Worker URL as its homepage and `/auth/github/callback` on that exact HTTPS origin as its callback. The app uses only the public GitHub identity and does not request repository permissions. Use a separate OAuth app for any other environment.
+
+Set the following Worker variables or secrets. Mark the client secret, session key, and encryption key as secrets and exclude them from the repository.
+
+| Name | Value |
+|---|---|
+| `WORKSPACE_AUTH_MODE` | `github` |
+| `WORKSPACE_ORIGIN` | Exact Worker HTTPS origin, without a trailing slash |
+| `WORKSPACE_OWNER_GITHUB_ID` | Verified numeric GitHub user ID of the workspace owner |
+| `GITHUB_CLIENT_ID` | Client ID of the dedicated OAuth app |
+| `GITHUB_CLIENT_SECRET` | Client secret of the dedicated OAuth app |
+| `WORKSPACE_SESSION_KEY` | 32 random bytes encoded as unpadded Base64URL, such as `node -e "console.log(require('node:crypto').randomBytes(32).toString('base64url'))"` |
+| `APP_ENCRYPTION_KEY` | The application encryption key described above |
+
+GitHub authenticates the user and the Worker issues an eight-hour session. Application invitations still govern reader and editor access. The configured GitHub owner signs in first. If restoring an existing database, explicitly map the old member IDs to verified numeric GitHub IDs before enabling sign-in. Test the provider callback, owner role, guest denial and private media access before importing papers.

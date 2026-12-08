@@ -17,12 +17,16 @@ export function createAccessHandler(handler) {
       const exists=await env.DB.prepare("SELECT id FROM workspace_members WHERE role = 'owner' LIMIT 1").first();
       if(!exists)return reply('The workspace owner must initialize this workspace first.',503);
     }
-    const headers=new Headers(request.headers);
-    for(const key of [...headers.keys()])if(key.startsWith('oai-authenticated-user-'))headers.delete(key);
-    headers.set('oai-authenticated-user-id','access:'+email);
-    headers.set('oai-authenticated-user-email',email);
-    headers.set('oai-authenticated-user-full-name-encoding','percent-encoded-utf-8');
-    headers.set('oai-authenticated-user-full-name',encodeURIComponent(String(identity.name||email.split('@')[0]).slice(0,120)));
-    return handler(new Request(request,{headers}),{...env,LOCAL_USER_EMAIL:undefined,LOCAL_DEPLOYMENT:undefined,INDEPENDENT_ACCESS:true});
+    return forwardVerifiedIdentity(handler, request, env, {id:'access:'+email,email,name:identity.name||email.split('@')[0]});
   };
+}
+
+export function forwardVerifiedIdentity(handler, request, env, {id, email = '', name}) {
+  const headers = new Headers(request.headers);
+  for (const key of [...headers.keys()]) if (key.startsWith('oai-authenticated-user-')) headers.delete(key);
+  headers.set('oai-authenticated-user-id', id);
+  if (email) headers.set('oai-authenticated-user-email', email);
+  headers.set('oai-authenticated-user-full-name-encoding','percent-encoded-utf-8');
+  headers.set('oai-authenticated-user-full-name', encodeURIComponent(String(name).slice(0,120)));
+  return handler(new Request(request,{headers}),{...env,LOCAL_USER_EMAIL:undefined,LOCAL_DEPLOYMENT:undefined,INDEPENDENT_ACCESS:true});
 }

@@ -1,0 +1,68 @@
+name: Deploy FedTRACE-Dx Worker
+on:
+  workflow_dispatch:
+    inputs:
+      account_id:
+        description: Cloudflare account ID
+        required: true
+        type: string
+      d1_database_id:
+        description: Existing fedtrace-dx D1 database UUID
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: fedtrace-dx-production
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: workspace-site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --include=optional --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - name: Configure production Worker
+        env:
+          FEDTRACE_D1_DATABASE_ID: ${{ inputs.d1_database_id }}
+          FEDTRACE_ACCOUNT_ID: ${{ inputs.account_id }}
+        run: |
+          [[ "$FEDTRACE_ACCOUNT_ID" =~ ^[a-f0-9]{32}$ ]]
+          [[ "$FEDTRACE_D1_DATABASE_ID" =~ ^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$ ]]
+          sed -e '1i keep_vars = true' -e "s/REPLACE_WITH_YOUR_D1_DATABASE_ID/$FEDTRACE_D1_DATABASE_ID/" wrangler.toml.example > wrangler.toml
+          cat >> wrangler.toml <<'TOML'
+
+          [vars]
+          WORKSPACE_AUTH_MODE = "github"
+          WORKSPACE_OWNER_GITHUB_ID = "157488702"
+          WORKSPACE_ORIGIN = "https://fedtrace-dx-research-desk.mdomor01815.workers.dev"
+          TOML
+      - name: Deploy the existing Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ inputs.account_id }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.FEDTRACE_WORKER_DEPLOY_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: npx --no-install wrangler deploy --keep-vars
+      - name: Initialize missing workspace keys
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ inputs.account_id }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.FEDTRACE_WORKER_DEPLOY_TOKEN }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          current=$(npx --no-install wrangler secret list --format json)
+          jq -e 'type == "array"' <<< "$current" >/dev/null
+          if ! jq -e 'any(.[]; .name == "WORKSPACE_SESSION_KEY")' <<< "$current" >/dev/null; then
+            node -e "console.log(require('node:crypto').randomBytes(32).toString('base64url'))" |
+              npx --no-install wrangler secret put WORKSPACE_SESSION_KEY
+          fi
+          if ! jq -e 'any(.[]; .name == "APP_ENCRYPTION_KEY")' <<< "$current" >/dev/null; then
+            openssl rand -base64 32 | npx --no-install wrangler secret put APP_ENCRYPTION_KEY
+          fi

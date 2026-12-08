@@ -1,3 +1,4 @@
+import {FigureHistory} from './figure-history.js';
 const scenes = new WeakMap();
 const board = { width: 1040, height: 680 };
 const box = { width: 244, height: 76 };
@@ -235,7 +236,7 @@ function markup(scene, app) {
     <div class="figure-titlebar">
       <label>Figure title<input data-figure-title maxlength="120" value="${escape(figure.title)}" ${canWrite ? '' : 'readonly'}></label>
       <div class="figure-buttons">
-        ${canWrite ? '<button type="button" class="btn btn-primary" data-figure-save>Save figure</button>' : ''}
+        ${canWrite ? '<button type="button" class="btn btn-primary" data-figure-save>Save figure</button><button type="button" class="btn" data-figure-undo>Undo</button><button type="button" class="btn" data-figure-redo>Redo</button>' : ''}
         <button type="button" class="btn" data-figure-svg>SVG</button>
         <button type="button" class="btn" data-figure-png>PNG</button>
       </div>
@@ -252,7 +253,7 @@ function markup(scene, app) {
           <h2>Box</h2>
           ${selected ? `<label>Label<textarea data-figure-label maxlength="160" rows="3">${escape(selected.label)}</textarea></label>
             <label>Color<select data-figure-tone>${Object.entries(styles).map(([key, value]) => `<option value="${key}" ${key === selected.tone ? 'selected' : ''}>${value.name}</option>`).join('')}</select></label>
-            <div class="figure-buttons"><button type="button" class="btn" data-figure-remove>Remove box</button></div>` : '<p class="muted">Select a box on the canvas to edit it.</p>'}
+            <div class="figure-buttons"><button type="button" class="btn" data-figure-duplicate>Duplicate box</button><button type="button" class="btn" data-figure-remove>Remove box</button></div>` : '<p class="muted">Select a box on the canvas to edit it.</p>'}
         </section>
         <section class="card figure-controls">
           <h2>Connectors</h2>
@@ -273,7 +274,14 @@ function markup(scene, app) {
   </div>`;
 }
 
+function historyControls(scene,root){
+  const undo=root.querySelector('[data-figure-undo]'),redo=root.querySelector('[data-figure-redo]');
+  if(undo)undo.disabled=!scene.history?.past.length;
+  if(redo)redo.disabled=!scene.history?.future.length;
+}
 function noteChange(scene, root) {
+  scene.history?.record(scene.current);
+  historyControls(scene,root);
   scene.dirty = true;
   scene.edits = (scene.edits || 0) + 1;
   root.querySelector('[data-figure-status]').textContent = 'Unsaved changes';
@@ -334,7 +342,9 @@ export async function flushFigures(app) {
 function render(app) {
   const scene = getScene(app);
   const root = app.main;
+  if(scene.current && scene.history?.id!==scene.current.id)scene.history=new FigureHistory(scene.current);
   root.innerHTML = markup(scene, app);
+  historyControls(scene,root);
   const boardNode = root.querySelector('[data-figure-board]');
   const redraw = (focus = '') => {
     if (!boardNode) return;
@@ -349,6 +359,7 @@ function render(app) {
     try {
       await flushFigures(app);
       scene.current = figure;
+      scene.history=new FigureHistory(figure);
       scene.selected = figure.body.nodes[0]?.id || '';
       render(app);
     } catch (error) {
@@ -382,6 +393,22 @@ function render(app) {
   if (!writable(app) || !scene.current) return;
   const figure = scene.current;
   const liveNode = () => figure.body.nodes.find(value => value.id === scene.selected);
+  const moveHistory=direction=>{
+    const next=scene.history[direction]();
+    if(!next)return;
+    figure.title=next.title;figure.body=next.body;
+    if(!liveNode())scene.selected=figure.body.nodes[0]?.id||'';
+    scene.dirty=true;scene.edits=(scene.edits||0)+1;
+    render(app);
+  };
+  root.querySelector('[data-figure-undo]').onclick=()=>moveHistory('undo');
+  root.querySelector('[data-figure-redo]').onclick=()=>moveHistory('redo');
+  root.querySelector('[data-figure-duplicate]')?.addEventListener('click',()=>{
+    const current=liveNode();
+    if(!current||figure.body.nodes.length>=maxNodes){app.toast('No more boxes can be added.');return;}
+    const added=node(current.label,coord(current.x+28,board.width-box.width),coord(current.y+28,board.height-box.height),current.tone);
+    figure.body.nodes.push(added);scene.selected=added.id;noteChange(scene,root);render(app);
+  });
   const add = () => {
     if (figure.body.nodes.length >= maxNodes) { app.toast('This figure can hold up to 24 boxes.'); return; }
     const x = 50 + (figure.body.nodes.length % 3) * 320;

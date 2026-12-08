@@ -3,7 +3,7 @@ const reply=(error,status)=>new Response(JSON.stringify({error}),{status,headers
 export function createAccessHandler(handler) {
   return async (request,env,ctx)=>{
     const url=new URL(request.url);
-    if(url.pathname==='/health'&&['GET','HEAD'].includes(request.method))return handler(request,env);
+    if(url.pathname==='/health'&&['GET','HEAD'].includes(request.method))return handler(request,{...env,LOCAL_DEPLOYMENT:undefined,INDEPENDENT_ACCESS:true});
     // ctx.access is provided only by Cloudflare after Access authenticated this Worker invocation.
     // Never accept identity headers supplied by an external client.
     if(!env.ACCESS_AUD||!env.WORKSPACE_OWNER_EMAIL||!env.DB||!env.BUCKET)return reply('Workspace deployment is not configured.',503);

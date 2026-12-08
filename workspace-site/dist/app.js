@@ -1,4 +1,5 @@
 import {closeLocalReader,renderDatasets} from './local-desk.js';
+import {closeBrowserReader} from './browser-reader.js';
 import { renderResearch } from './research.js';
 import { renderWriting, flushWriting } from './writing.js';
 
@@ -84,6 +85,21 @@ let toastTimer;
 const app={
   main:el('main'),ui:{},data:{papers:[]},state:null,escape:esc,formatDate:time,icon,safeHtml,request,
   openPdf(id,title){openPdf(app,id,title);},
+  openPaperSource(id){
+    const paper=app.data.papers.find(p=>p.id===id);
+    if(!paper){app.toast('Paper is not in this workspace catalog.');return;}
+    if(app.ui.pdfIds?.has(id)){app.openPdf(id,paper.title);return;}
+    app.ui.paperId=id;app.go('papers');
+  },
+  async refreshPdfInventory(){
+    try {
+      const result=await request('/api/pdfs',undefined,'GET');
+      if(!Array.isArray(result.ids))throw new Error('Invalid PDF inventory.');
+      app.ui.pdfIds=new Set(result.ids);app.ui.pdfInventoryError='';
+    } catch(error) {
+      app.ui.pdfIds=new Set();app.ui.pdfInventoryError=error.message||'Paper storage is unavailable.';
+    }
+  },
   async uploadPdf(id,file){
     const response=await fetch('/api/pdfs/'+encodeURIComponent(id),{method:'PUT',body:file,credentials:'same-origin',headers:{'Content-Type':'application/pdf'}});
     if(!response.ok){const result=await response.json().catch(()=>({}));throw new Error(result.error||'The PDF could not be uploaded.');}
@@ -170,7 +186,7 @@ function renderTeam() {
   app.main.innerHTML='<div class="view-header"><div><p class="eyebrow">Workspace access</p><h1>Team & settings</h1><p class="muted">Manage contributors and connect the research assistant.</p></div></div>'+
     '<div class="team-layout"><div class="stack"><section class="card stack"><h2>People</h2>'+
     (members.length?'<table class="member-table"><thead><tr><th>Name</th><th>Role</th></tr></thead><tbody>'+members.map(m=>'<tr><td>'+esc(m.name ?? m.email ?? 'Member')+'</td><td>'+roleLabel(m.role)+'</td></tr>').join('')+'</tbody></table>':'<p class="muted">Your role is '+roleLabel(app.state.user.role)+'.</p>')+
-    (app.ui.local?'<h3>Local team access</h3><p class="muted">The Docker host assigns owner, editor and reader credentials. Share the reader login for paper and dataset access.</p>':owner?'<h3>Invite someone</h3><p class="muted">Share this Site with the teammate using its Share controls, then give them a one-time workspace code. The code sets what they can do inside the desk.</p><form class="row" id="invite-form"><label class="field">Workspace role<select name="role"><option value="editor">Editor · write and screen</option><option value="reader">Reader · browse and read</option></select></label><button type="submit" class="btn btn-primary">Create invite code</button></form><div id="invite-result" aria-live="polite"></div>':'')+
+    (app.ui.local?'<h3>Local team access</h3><p class="muted">The Docker host assigns owner, editor and reader credentials. Share the reader login for paper and dataset access.</p>':owner?'<h3>Invite someone</h3><p class="muted">'+(app.ui.independent?'Authorize the teammate in your Cloudflare Access policy, then give them a one-time workspace code.':'Share this Site with the teammate using its Share controls, then give them a one-time workspace code.')+' The code sets what they can do inside the desk.</p><form class="row" id="invite-form"><label class="field">Workspace role<select name="role"><option value="editor">Editor · write and screen</option><option value="reader">Reader · browse and read</option></select></label><button type="submit" class="btn btn-primary">Create invite code</button></form><div id="invite-result" aria-live="polite"></div>':'')+
     '</section><section class="card stack"><h2>Project sources</h2><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://github.com/AzizulHakim00/Review-Paper">GitHub repository</a><a class="btn" target="_blank" rel="noopener" href="https://github.com/AzizulHakim00/Review-Paper/blob/main/protocol/review-protocol.md">Review protocol</a></div></section></div>'+
     '<section class="card stack"><div class="row"><h2>Groq assistant</h2><span class="badge">'+(app.state.aiConfigured?'Connected':'Setup required')+'</span></div>'+
     '<p class="muted">Assistant requests send the prompt, matching catalog metadata, and the draft text you choose to share to Groq.</p>'+
@@ -204,12 +220,13 @@ function renderAssistant() {
   app.main.innerHTML='<div class="view-header"><div><p class="eyebrow">Research support</p><h1>AI assistant</h1><p class="muted">Find relevant papers, clarify the review method, or draft text to add to your manuscript.</p></div></div><div class="assistant-layout"><section class="card stack">'+
     (!canUse?'<div class="callout">'+(app.state.user.role==='reader'?'The assistant is available to workspace editors.':'The workspace owner can connect Groq in <a href="#team">Team & settings</a>.')+'</div>':'')+
     '<div class="messages" id="ai-messages" aria-live="polite">'+(threads.length?threads.map((item,i)=>'<div class="stack"><div class="message" data-role="'+item.role+'"><strong>'+(item.role==='user'?'You':'Research assistant')+'</strong><br>'+esc(item.text)+'</div>'+
-    (item.sources?.length?'<div class="citation-list">'+item.sources.map(s=>{const href=url(s.url);return href?'<a class="badge" target="_blank" rel="noopener" href="'+esc(href)+'" title="'+esc(s.title)+'">'+esc(s.id)+'</a>':'';}).join('')+'</div>':'')+proposalMarkup(item,i)+'</div>').join(''):'<p class="muted">Ask about an FTD paper ID, a topic, or how to develop an evidence-backed paragraph.</p>')+
+    (item.sources?.length?'<div class="citation-list">'+item.sources.map(s=>'<button type="button" class="btn" data-ai-paper="'+esc(s.id)+'" title="'+esc(s.title)+'">'+esc(s.id)+(app.ui.pdfIds?.has(s.id)?' · Read PDF':' · Catalog')+'</button>').join('')+'</div>':'')+proposalMarkup(item,i)+'</div>').join(''):'<p class="muted">Ask about an FTD paper ID, a topic, or how to develop an evidence-backed paragraph.</p>')+
     (waiting?'<p class="row muted"><span class="spinner"></span>Searching the catalog and preparing a response…</p>':'')+'</div>'+
     '<form id="ask-form" class="stack"><label class="field">Manuscript context<select name="docId"><option value="">Catalog and review guide</option>'+app.state.docs.map(d=>'<option value="'+esc(d.id)+'" '+(ctx.docId===d.id?'selected':'')+'>'+esc(d.title)+'</option>').join('')+'</select></label>'+
     (ctx.selection?'<p class="callout">'+esc(ctx.selection.slice(0,190))+(ctx.selection.length>190?'…':'')+'</p>':'')+
     '<label class="field">Your question<textarea id="ai-input" name="message" rows="3" maxlength="3500" required placeholder="Ask a question about your review…">'+esc(app.ui.prompt ?? '')+'</textarea></label><div class="row"><button type="submit" class="btn btn-primary" '+(!canUse||waiting?'disabled':'')+'>Ask Groq</button><span class="muted">Verify source passages before citing.</span></div></form></section>'+
     '<aside class="card stack"><h2>Try a question</h2><div class="prompt-list">'+promptExamples.map((p,i)=>'<button class="btn" type="button" data-example="'+i+'">'+esc(p)+'</button>').join('')+'</div><p class="muted">Paper references come from the catalog. Your team decides what to add to the draft.</p></aside></div>';
+  app.main.querySelectorAll('[data-ai-paper]').forEach(b=>b.onclick=()=>app.openPaperSource(b.dataset.aiPaper));
   el('ai-messages').scrollTop=el('ai-messages').scrollHeight;
   app.main.querySelectorAll('[data-example]').forEach(b=>b.onclick=()=>{el('ai-input').value=promptExamples[Number(b.dataset.example)];app.ui.prompt=el('ai-input').value;el('ai-input').focus();});
   el('ai-input').oninput=e=>{app.ui.prompt=e.target.value;};
@@ -244,12 +261,11 @@ function renderAssistant() {
   });
 }
 async function loadData() {
-  if(app.data.papers.length)return;
+  if(app.data.papers.length){await app.refreshPdfInventory();return;}
   const response=await fetch('/api/catalog',{credentials:'same-origin'});
   if(!response.ok)throw new Error('The paper catalog could not load.');
   app.data=await response.json();
-  const inventory=await request('/api/pdfs',undefined,'GET').catch(()=>({ids:[]}));
-  app.ui.pdfIds=new Set(inventory.ids);
+  await app.refreshPdfInventory();
 }
 el('menu').innerHTML=icon('menu');
 el('menu').onclick=()=>setMenu(!el('sidebar').classList.contains('open'));
@@ -259,13 +275,14 @@ el('top-assistant').onclick=()=>app.go('assistant');
 el('close-lookup').onclick=()=>el('lookup').close();
 el('lookup-query').oninput=searchLookup;
 el('close-pdf').onclick=()=>el('pdf-viewer').close();
-el('pdf-viewer').addEventListener('close',()=>{const dialog=el('pdf-viewer');dialog.querySelector('iframe').removeAttribute('src');closeLocalReader(dialog);});
+el('pdf-viewer').addEventListener('close',()=>{const dialog=el('pdf-viewer');dialog.querySelector('iframe').removeAttribute('src');closeBrowserReader(dialog);closeLocalReader(dialog);});
 el('lookup').onclick=e=>{if(e.target===el('lookup'))el('lookup').close();};
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();showLookup();}});
 window.addEventListener('hashchange',()=>{if(app.state)void navigate(location.hash.slice(1));});
 try {
   const availability=await request('/health',undefined,'GET');
   app.ui.local=Boolean(availability.local);
+  app.ui.independent=Boolean(availability.independent);
   document.body.classList.toggle('local-desk',app.ui.local);
   app.state=await request('/api/state',undefined,'GET');
   if(app.state.user.role!=='guest')await loadData();

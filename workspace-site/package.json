@@ -3,10 +3,22 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "build": "node build.mjs",
     "dev": "node build.mjs && node --disable-warning=ExperimentalWarning local.mjs",
-    "start": "node --disable-warning=ExperimentalWarning local.mjs"
+    "start": "node --disable-warning=ExperimentalWarning local.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "test:cloudflare": "node tests/cloudflare-smoke.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2",
+    "wrangler": "4.171.1"
   }
 }

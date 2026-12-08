@@ -12,6 +12,17 @@ for (const name of filenames) {
 for(const path of ['/index.html','/app.js','/research.js','/writing.js','/styles.css','/research.css','/writing.css']){
   if(!assets[path]) throw new Error('Missing asset '+path);
 }
+// Bundle the pinned viewer as same-origin text assets, not an external CDN.
+try {
+  const root='node_modules/pdfjs-dist/legacy/build/';
+  const [viewer,pdfWorker]=await Promise.all([content(root+'pdf.mjs'),content(root+'pdf.worker.mjs')]);
+  assets['/pdfjs.mjs']={body:viewer,contentType:'text/javascript; charset=utf-8'};
+  assets['/pdfjs-worker.mjs']={body:pdfWorker,contentType:'text/javascript; charset=utf-8'};
+  console.log('Bundled the same-origin PDF.js reader.');
+}catch(error){
+  if(error.code!=='ENOENT')throw error;
+  console.warn('PDF.js package missing; the native in-workspace viewer will be used. Run npm install to enable PDF.js.');
+}
 const catalog=JSON.parse(await content('data/catalog.json'));
 const outline=await content('data/outline.md');
 const pdfManifest=JSON.parse(await content('data/pdf-manifest.json'));

@@ -309,7 +309,7 @@ export function createHandler({assets = {}, catalog = [], seedDocs = [], outline
     const path = url.pathname;
     const method = request.method;
     try {
-      if (path === "/health") return json(env.LOCAL_DEPLOYMENT?{ok:true,local:true}:{ok:true});
+      if (path === "/health") return json(env.LOCAL_DEPLOYMENT?{ok:true,local:true}:env.INDEPENDENT_ACCESS?{ok:true,independent:true}:{ok:true});
       if (!path.startsWith("/api/") && !path.startsWith("/media/")) {
         if (method !== "GET" && method !== "HEAD") throw new HttpError(405, "Method not allowed.");
         const key = path === "/" ? "/index.html" : path;
@@ -336,6 +336,10 @@ export function createHandler({assets = {}, catalog = [], seedDocs = [], outline
       if (path === "/api/catalog" && method === "GET") return json({papers: catalog, outline, referencePdfs:Object.entries(pdfManifest)
         .filter(([,entry])=>entry.role!=="archive candidate").map(([id,entry])=>({id,title:entry.title,pages:entry.pages}))});
       if (path === "/api/pdfs" && method === "GET") return json({ids:await paperIds(env.BUCKET)});
+      if (path === "/api/pdf-import-manifest" && method === "GET") {
+        authorize(member,"owner");
+        return json({entries:Object.entries(pdfManifest).map(([id,entry])=>({id,sha256:entry.sha256,bytes:entry.bytes}))});
+      }
       if (path.startsWith("/api/pdfs/")) {
         const id=path.slice("/api/pdfs/".length);
         if(!pdfId.test(id)||!papers.has(id)&&!Object.hasOwn(pdfManifest,id)) throw new HttpError(404,"Paper record not found.");

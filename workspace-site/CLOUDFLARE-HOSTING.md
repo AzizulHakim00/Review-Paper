@@ -11,7 +11,7 @@ This path preserves the original application and catalog. It uses a separate Wor
 
 ## Deploy from this directory with Node 22.13+ and Wrangler
 
-1. Authenticate Wrangler using your own Cloudflare account (`npx wrangler login`). Create free-tier resources only after checking billing.
+1. Install the pinned browser PDF renderer with `npm install --omit=optional --ignore-scripts`. Authenticate Wrangler using your own Cloudflare account (`npx wrangler login`). Create free-tier resources only after checking billing.
 2. Copy `wrangler.toml.example` to `wrangler.toml`, fill in the D1 database ID and private bucket name, and keep the file local. Apply migrations to the **new** database: `npx wrangler d1 migrations apply fedtrace-dx --remote`.
 3. Generate a random 32-byte base64 encryption secret locally. Set it with `npx wrangler secret put APP_ENCRYPTION_KEY`; set `ACCESS_AUD` to the exact audience and `WORKSPACE_OWNER_EMAIL` to the intended owner's verified email using the same secret command. If migrating encrypted settings, use the existing encryption key via a secure channel or reconfigure Groq.
 4. Deploy using `npx wrangler deploy`. Enable the Worker-wide Access policy before sharing its URL. Without a matching verified Access context the adapter fails closed. The configured owner must be first to initialize the new database; teammates then redeem in-app invite codes.
@@ -24,3 +24,5 @@ This path preserves the original application and catalog. It uses a separate Wor
 `node --test tests/*.test.mjs` exercises PDF checksum matching and the independent Access gate. `npm run build` compiles the existing site. Live access, real PDF rendering, storage limits and full data migration still require testing in the actual account. The Access wrapper deliberately keeps the research workspace authenticated rather than publishing restricted papers to anonymous visitors.
 
 No paid resources are required by this repository configuration itself; the user must independently verify the R2 subscription, quotas, and spend settings before provisioning.
+
+The optional PDF.js reader runs in the browser with same-origin assets. It provides page navigation, selectable page text, zoom and per-device page resume. Some PDFs may need the native reader (for example unusual font or image encodings); use the native reader button inside the workspace. No OCR or full-document search is added by this change.

@@ -1,0 +1,80 @@
+// Optional same-origin PDF.js renderer. The native embedded viewer remains a fallback.
+const active=new WeakMap();
+const message=(root,text)=>{const p=document.createElement('p');p.className='reader-message';p.textContent=text;root.replaceChildren(p);};
+export function closeBrowserReader(dialog){
+  const s=active.get(dialog);if(!s)return;
+  active.delete(dialog);s.render?.cancel();void s.task?.destroy().catch(()=>{});
+}
+export async function openBrowserReader(dialog,id,path){
+  closeBrowserReader(dialog);
+  const root=dialog.querySelector('.page-reader'),frame=dialog.querySelector('iframe');
+  const s={page:1,zoom:1,mode:'page',revision:0};active.set(dialog,s);
+  const current=()=>active.get(dialog)===s&&dialog.open;
+  root.hidden=false;frame.hidden=true;frame.removeAttribute('src');
+  root.innerHTML='<div class="reader-controls browser-reader-controls"><div class="reader-tabs"><button class="btn" type="button" data-mode="page" aria-pressed="true">Page</button><button class="btn" type="button" data-mode="text" aria-pressed="false">Text</button></div><div class="reader-pages"><button class="btn" data-prev type="button" aria-label="Previous page">‹</button><label class="sr-only" for="browser-page">Page</label><input id="browser-page" type="number" min="1" value="1"><span data-total>of …</span><button class="btn" type="button" data-next aria-label="Next page">›</button></div><div class="reader-tabs"><button class="btn" type="button" data-smaller aria-label="Zoom out">−</button><span data-zoom>100%</span><button class="btn" type="button" data-larger aria-label="Zoom in">+</button></div><button class="btn" type="button" data-native>Native reader</button></div><section class="reader-body" aria-label="Paper content"></section>';
+  const body=root.querySelector('.reader-body'),pageInput=root.querySelector('#browser-page');
+  const controls=[...root.querySelectorAll('button,input')].filter(x=>!x.hasAttribute('data-native'));
+  controls.forEach(x=>x.disabled=true);
+  function fallback(){
+    if(!current())return;closeBrowserReader(dialog);root.hidden=true;root.replaceChildren();frame.hidden=false;frame.src=path;
+  }
+  root.querySelector('[data-native]').onclick=fallback;
+  message(body,'Opening the stored paper…');
+  try{
+    const pdfjs=await import('/pdfjs.mjs');
+    if(!current())return;
+    pdfjs.GlobalWorkerOptions.workerSrc='/pdfjs-worker.mjs';
+    s.task=pdfjs.getDocument({url:path,withCredentials:true,isEvalSupported:false,useWasm:false});
+    s.doc=await s.task.promise;
+    if(!current())return;
+    const total=s.doc.numPages;
+    try{s.page=Math.max(1,Math.min(total,Number(localStorage.getItem('fedtrace-reader-page:'+id))||1));}catch{}
+    pageInput.max=total;root.querySelector('[data-total]').textContent='of '+total;
+    async function render(){
+      const revision=++s.revision;
+      s.render?.cancel();s.render=null;
+      pageInput.value=s.page;
+      root.querySelector('[data-prev]').disabled=s.page<=1;
+      root.querySelector('[data-next]').disabled=s.page>=total;
+      root.querySelector('[data-zoom]').textContent=Math.round(s.zoom*100)+'%';
+      root.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===s.mode)));
+      message(body,'Opening page '+s.page+'…');
+      try{
+        const page=await s.doc.getPage(s.page);
+        if(!current()||revision!==s.revision)return;
+        if(s.mode==='text'){
+          const content=await page.getTextContent();
+          if(!current()||revision!==s.revision)return;
+          const pre=document.createElement('pre');pre.className='reader-page-text';
+          pre.textContent=content.items.map(item=>('str' in item?item.str+(item.hasEOL?'\n':' '):'')).join('').trim()||'No selectable text on this page. Switch to Page to read it.';
+          body.replaceChildren(pre);
+        }else{
+          const base=page.getViewport({scale:1});
+          const width=Math.max(250,Math.min(900,body.clientWidth-24))*s.zoom;
+          const scale=Math.min(3,width/base.width);
+          const viewport=page.getViewport({scale});
+          const canvas=document.createElement('canvas');canvas.className='browser-reader-canvas';
+          const ratio=Math.min(window.devicePixelRatio||1,2,Math.sqrt(16000000/(viewport.width*viewport.height)));
+          canvas.width=Math.max(1,Math.floor(viewport.width*ratio));canvas.height=Math.max(1,Math.floor(viewport.height*ratio));
+          canvas.style.width=Math.floor(viewport.width)+'px';canvas.style.height=Math.floor(viewport.height)+'px';
+          const task=s.render=page.render({canvas,canvasContext:canvas.getContext('2d'),viewport,transform:ratio===1?null:[ratio,0,0,ratio,0,0]});
+          await task.promise;
+          if(!current()||revision!==s.revision)return;
+          s.render=null;body.replaceChildren(canvas);
+        }
+        body.scrollTop=0;
+        try{localStorage.setItem('fedtrace-reader-page:'+id,String(s.page));}catch{}
+      }catch(error){if(current()&&revision===s.revision)message(body,'Could not render this page. Try Native reader. '+error.message);}
+    }
+    function go(page){if(Number.isSafeInteger(page)&&page>=1&&page<=total){s.page=page;void render();}}
+    controls.forEach(x=>x.disabled=false);
+    root.querySelector('[data-prev]').onclick=()=>go(s.page-1);
+    root.querySelector('[data-next]').onclick=()=>go(s.page+1);
+    pageInput.onchange=()=>go(Number(pageInput.value));
+    pageInput.onkeydown=e=>{if(e.key==='Enter')go(Number(pageInput.value));};
+    root.querySelector('[data-smaller]').onclick=()=>{s.zoom=Math.max(.5,s.zoom-.25);void render();};
+    root.querySelector('[data-larger]').onclick=()=>{s.zoom=Math.min(3,s.zoom+.25);void render();};
+    root.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{s.mode=b.dataset.mode;void render();});
+    await render();
+  }catch(error){if(current())fallback();}
+}

@@ -1,4 +1,5 @@
 import {closeLocalReader,renderDatasets} from './local-desk.js';
+import {closeBrowserReader} from './browser-reader.js';
 import { renderResearch } from './research.js';
 import { renderWriting, flushWriting } from './writing.js';
 
@@ -274,7 +275,7 @@ el('top-assistant').onclick=()=>app.go('assistant');
 el('close-lookup').onclick=()=>el('lookup').close();
 el('lookup-query').oninput=searchLookup;
 el('close-pdf').onclick=()=>el('pdf-viewer').close();
-el('pdf-viewer').addEventListener('close',()=>{const dialog=el('pdf-viewer');dialog.querySelector('iframe').removeAttribute('src');closeLocalReader(dialog);});
+el('pdf-viewer').addEventListener('close',()=>{const dialog=el('pdf-viewer');dialog.querySelector('iframe').removeAttribute('src');closeBrowserReader(dialog);closeLocalReader(dialog);});
 el('lookup').onclick=e=>{if(e.target===el('lookup'))el('lookup').close();};
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();showLookup();}});
 window.addEventListener('hashchange',()=>{if(app.state)void navigate(location.hash.slice(1));});

@@ -1,5 +1,6 @@
 import {openLocalReader} from './local-desk.js';
 import {matchPdf} from './pdf-import.js';
+import {openBrowserReader} from './browser-reader.js';
 const sizes = {
   references: 'Review examples & proposal',
   archives: 'Imported paper archive',
@@ -23,7 +24,7 @@ export function openPdf(app, id, title) {
   dialog.querySelector('.page-reader').hidden=!app.ui.local;
   if(!dialog.open)dialog.showModal();
   if(app.ui.local)openLocalReader(dialog,id,app);
-  else frame.src=path;
+  else void openBrowserReader(dialog,id,path);
 }
 
 export function renderLibrary(app) {

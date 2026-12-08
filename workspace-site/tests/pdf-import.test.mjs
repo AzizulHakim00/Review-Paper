@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {matchPdf} from '../dist/pdf-import.js';
+const entries=[{id:'FTD-001',sha256:'a',bytes:12}];
+const ids=new Set(['FTD-001','FTD-002']);
+test('match known file independently of filename',()=>assert.equal(matchPdf({name:'renamed.pdf',sha:'a',size:12},entries,ids),'FTD-001'));
+test('reject mismatch for audited record',()=>assert.throws(()=>matchPdf({name:'FTD-001_fake.pdf',sha:'b',size:12},entries,ids)));
+test('accept explicitly identified unmatched catalog record',()=>assert.equal(matchPdf({name:'FTD-002_paper.pdf',sha:'b',size:12},entries,ids),'FTD-002'));
+test('reject unknown filename or invalid ID',()=>{assert.throws(()=>matchPdf({name:'paper.pdf',sha:'b',size:12},entries,ids));assert.throws(()=>matchPdf({name:'FTD-003_paper.pdf',sha:'b',size:12},entries,ids));});
+test('reject incorrect audited size and ambiguous hashes',()=>{assert.throws(()=>matchPdf({name:'paper.pdf',sha:'a',size:13},entries,ids));assert.throws(()=>matchPdf({name:'paper.pdf',sha:'a',size:12},[...entries,{id:'FTD-002',sha256:'a',bytes:12}],ids));});

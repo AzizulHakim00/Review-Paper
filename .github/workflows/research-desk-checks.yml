@@ -1,0 +1,30 @@
+name: Research Desk checks
+on:
+  push:
+    branches: [research-desk-workspace-upgrade]
+    paths: ['workspace-site/**', '.github/workflows/research-desk-checks.yml']
+  pull_request:
+    paths: ['workspace-site/**', '.github/workflows/research-desk-checks.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: workspace-site
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --omit=optional --ignore-scripts
+      - run: npm test
+      - run: npm run build
+      - run: |
+          find dist -maxdepth 1 -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check dist/server/index.js
+          node --check cloudflare.mjs
+          node --check cloudflare-access.mjs
+          node -e "import('./dist/server/index.js').then(async ({default:w})=>{const r=await w.fetch(new Request('https://example.test/pdfjs.mjs'),{});if(!r.ok)throw Error('PDF.js asset missing');})"

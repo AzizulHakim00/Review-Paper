@@ -45,3 +45,9 @@ For local AI, set GROQ_API_KEY via .env, run npm run build, then run node --env-
 - **Manuscript** saves section order, formatted text and uploaded figures. Insert paper citations by ID and export an editable Word draft with numbered references. Check the final draft against the official IEEE Access template linked in the editor.
 
 D1 stores shared workspace records. Private object storage holds uploaded PDFs and images. The local development viewer starts with its own empty PDF collection and accepts owner uploads. The catalog and the uploaded corpus are tracked separately.
+
+## Workspace upgrade
+
+The Paper Library distinguishes storage failures from missing PDFs. Owners can bulk-import authorized extracted PDFs; audited files are matched by SHA-256. Assistant source buttons stay in the workspace. Figure Studio supports session-local undo/redo and box duplication. Install the pinned PDF.js package with `npm install --omit=optional --ignore-scripts` before building to enable the browser renderer; without it the same-origin native reader is used. Run `npm test` for the helper tests.
+
+For an independent Cloudflare deployment, see [CLOUDFLARE-HOSTING.md](CLOUDFLARE-HOSTING.md). This requires a new verified Access policy, D1 database and private R2 bucket; the existing hosted workspace is not automatically migrated. Check R2 billing and quotas before enabling it.

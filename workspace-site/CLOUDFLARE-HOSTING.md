@@ -1,28 +1,47 @@
-# Independent Research Desk deployment (free-tier target)
+# Independent FedTRACE-Dx deployment
 
-This path preserves the original application and catalog. It uses a separate Worker adapter and requires Cloudflare account authorization. It is not a migration of the already-hosted ChatGPT Site database or private object store.
+The Research Desk uses Cloudflare Workers Free for HTTPS and the application, D1 for workspace records, and private SQLite-backed Durable Objects for PDFs and images. Cloudflare Access verifies identity before the Worker returns research material. The Node and ChatGPT Sites adapters keep their existing storage configuration.
 
-## Before deploying
+## Account and cost
 
-- Make a read-only backup of the existing workspace database, uploaded papers, figures, and encryption key, if available through the original host. Do not expose private records or upload credentials to GitHub.
-- Use Workers Free and D1 Free. R2 Standard includes free monthly usage but requires a subscription/checkout and may incur charges above limits. **If zero spend cannot be enforced or accepted, do not activate R2 or deploy this configuration.** Review current pricing and account controls: https://developers.cloudflare.com/r2/pricing/ and https://developers.cloudflare.com/workers/platform/pricing/.
-- Enable Cloudflare Zero Trust/Access on the free tier. Set a Worker-wide Access policy for production and previews, allowing only intended team members. Do not allow anonymous access to the research corpus. Set an explicit application audience. See https://developers.cloudflare.com/workers/configuration/cloudflare-access/.
-- Create a separate D1 database and private R2 bucket with names in the example. Never attach the existing live data until backups and identity migration are reviewed.
+Verify that the intended Cloudflare account is on **Workers Free** and use the **Zero Trust Free** plan for the approved team. The example deploys no R2 bucket. Cloudflare's free Durable Object and D1 quotas reject excess usage. Before provisioning, review existing account-wide usage and seat availability.
 
-## Deploy from this directory with Node 22.13+ and Wrangler
+- [Workers pricing](https://developers.cloudflare.com/workers/platform/pricing/)
+- [D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/)
+- [Durable Objects pricing](https://developers.cloudflare.com/durable-objects/platform/pricing/)
+- [Cloudflare Access for Workers](https://developers.cloudflare.com/workers/configuration/cloudflare-access/)
 
-1. Install the pinned browser PDF renderer with `npm install --omit=optional --ignore-scripts`. Authenticate Wrangler using your own Cloudflare account (`npx wrangler login`). Create free-tier resources only after checking billing.
-2. Copy `wrangler.toml.example` to `wrangler.toml`, fill in the D1 database ID and private bucket name, and keep the file local. Apply migrations to the **new** database: `npx wrangler d1 migrations apply fedtrace-dx --remote`.
-3. Generate a random 32-byte base64 encryption secret locally. Set it with `npx wrangler secret put APP_ENCRYPTION_KEY`; set `ACCESS_AUD` to the exact audience and `WORKSPACE_OWNER_EMAIL` to the intended owner's verified email using the same secret command. If migrating encrypted settings, use the existing encryption key via a secure channel or reconfigure Groq.
-4. Deploy using `npx wrangler deploy`. Enable the Worker-wide Access policy before sharing its URL. Without a matching verified Access context the adapter fails closed. The configured owner must be first to initialize the new database; teammates then redeem in-app invite codes.
-5. Check the actual HTTPS URL and login, then test reader/editor roles, rejection of forged identity headers, PDF upload and read, manuscript save/reload, figure insertion and export. Verify data persists after a redeploy. The legacy host and the local Docker deployment are unchanged.
-6. Use **PDF library → Import paper files** to select authorized extracted PDFs, including the available repository reference copies. The uploader checks the manifest's exact size and SHA-256 and never overwrites an existing object. The remaining original archive copies are not present in GitHub; import them from the owner's archives. Metadata alone is not a full text.
-7. Migrating the original live database requires mapping original member IDs to verified Access identities and preserving relationships/version history. Do not simply attach the old database: a new Access identity cannot automatically acquire an existing owner role. Test in a separate copy before switching URLs.
+The media adapter caps each paper shard's raw file total at 448 MiB, with eight paper shards including reference material. Figure uploads have a separate 128 MiB budget. SQLite metadata and page overhead count toward provider limits. Objects are created transactionally and existing paper keys are immutable. A new upload is refused if the shard lacks capacity. Raising app limits requires reviewing the free-plan limits, physical storage consumption and expected SQLite overhead.
 
-## Tests
+## First deployment
 
-`node --test tests/*.test.mjs` exercises PDF checksum matching and the independent Access gate. `npm run build` compiles the existing site. Live access, real PDF rendering, storage limits and full data migration still require testing in the actual account. The Access wrapper deliberately keeps the research workspace authenticated rather than publishing restricted papers to anonymous visitors.
+1. Export and verify the existing production database, figures and papers if the original host allows it. Store the export and encryption key separately with owner-only access. Preserve original object names, manuscript versions and the mapping from current member IDs to verified email identities. Keep the original host in service while migration is tested.
+2. In the approved account, enable Access for the specific Worker using a production policy scoped to the intended team. Use a separate test deployment and D1 database for synthetic data. Keep preview endpoints disabled.
+3. Install project dependencies with `npm install --include=optional --ignore-scripts`. Copy `wrangler.toml.example` to `wrangler.toml`, set the intended Worker name and D1 ID, and apply migrations with `npx wrangler d1 migrations apply fedtrace-dx --remote`. Review the target account and bindings before running deployment.
+4. Set the Worker secrets `ACCESS_AUD`, `WORKSPACE_OWNER_EMAIL` and `APP_ENCRYPTION_KEY` through the account's secure interface. Use the exact Access application audience and the owner's verified email. The encryption key is 32 random bytes encoded as Base64. Keep the original key with any backup that includes encrypted Groq settings, or configure Groq separately on the new deployment. Never commit secrets.
+5. Deploy with `npx wrangler deploy`. Enable the approved production Access policy before distributing the URL. The adapter requires a matching, platform-verified Access identity. The configured owner opens the site first. Editors and readers must pass Access and redeem the appropriate owner-issued invitation. Test a fresh anonymous session and an authorized reader before importing private papers.
+6. Run the checksum preflight below and upload approved copies through **PDF library → Import paper files** as the owner. Repeatable imports leave stored PDFs intact. Compare the resulting storage inventory to the verified list and confirm checksums by downloading the stored files privately. Test large records, nonzero byte ranges, manuscript persistence, and figures on actual HTTPS before switching the team link.
 
-No paid resources are required by this repository configuration itself; the user must independently verify the R2 subscription, quotas, and spend settings before provisioning.
+## Corpus preflight
 
-The optional PDF.js reader runs in the browser with same-origin assets. It provides page navigation, selectable page text, zoom and per-device page resume. Some PDFs may need the native reader (for example unusual font or image encodings); use the native reader button inside the workspace. No OCR or full-document search is added by this change.
+```sh
+python3 verify-corpus.py \
+  --plan /private/fedtrace/FedTRACE-private-import-plan.jsonl \
+  --previous-hashes /private/fedtrace/FedTRACE-recovered-PDF-hashes.jsonl \
+  --inputs /private/fedtrace/archives /private/fedtrace/samples \
+  --verified /private/fedtrace/verified-papers \
+  --report /private/fedtrace/import-report.json
+```
+
+The script checks every source against both current repository metadata and the private plan. Its output files carry the original IDs. Give the importer these files, and keep the report and extracted corpus outside the source checkout. Zero production uploads in the preflight report means the upload phase has yet to run.
+
+## Backup and restore
+
+- Export D1 to a private directory with `npx wrangler d1 export fedtrace-dx --remote --output /private/fedtrace/fedtrace.sql`. Record the database ID, app version, date and SHA-256. Store secrets separately.
+- Keep the original verified PDFs as an independent backup with their JSONL manifest. Preserve images under their original `figures/<uuid>` keys to keep manuscript links valid. A D1 export does not include Durable Object media. Preserve media data separately and use provider recovery for exceptional incidents. Live media export and cross-deployment media restoration require additional tooling.
+- Restore a D1 SQL export to a new empty database with `npx wrangler d1 execute <restore-db> --remote --file /private/fedtrace/fedtrace.sql`. Check table counts, versions and the original role assignments before connecting it to a Worker. Keep the free test environment separate. If restoring from another host, map existing IDs to verified Access identities before sign-in. Reimport the verified paper collection and check private reads.
+- For local Wrangler simulation, stop the Worker before copying the entire persistence directory. Point a new run at the copy and confirm data and permissions. The smoke test does this with synthetic data.
+
+## Testing
+
+`npm test` exercises import matching, the independent Access gate and figure history. `npm run build` compiles the original site and bundles PDF.js. `npm run test:browser` checks browser workflows against local storage. `npm run test:cloudflare` performs a Worker-size check and uses local Access, D1 and Durable Objects with synthetic data. Live account and HTTPS checks remain separate.

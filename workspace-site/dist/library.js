@@ -24,7 +24,16 @@ export function openPdf(app, id, title) {
   dialog.querySelector('.page-reader').hidden=!app.ui.local;
   if(!dialog.open)dialog.showModal();
   if(app.ui.local)openLocalReader(dialog,id,app);
-  else void openBrowserReader(dialog,id,path);
+  else {
+    const saveQuote=note.hidden?undefined:({page,text})=>app.saveNote({
+      id:crypto.randomUUID(),
+      title:id+' · PDF page '+page,
+      body:'PDF page '+page+'\n\n'+text,
+      paperId:id,
+      version:0,
+    });
+    void openBrowserReader(dialog,id,path,{saveQuote});
+  }
 }
 
 export function renderLibrary(app) {

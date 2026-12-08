@@ -20,6 +20,9 @@ if (!database.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='
 if (!database.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='workspace_workshop'").get()){
   database.exec(readFileSync(new URL('drizzle/0001_workshop.sql',import.meta.url),'utf8'));
 }
+if (!database.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='workspace_evidence'").get()){
+  database.exec(readFileSync(new URL('drizzle/0002_evidence.sql',import.meta.url),'utf8'));
+}
 function prepare(sql, params=[]) {
   return {
     bind:(...next)=>prepare(sql,next),

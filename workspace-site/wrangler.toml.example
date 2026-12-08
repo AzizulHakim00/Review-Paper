@@ -1,4 +1,4 @@
-# Copy to wrangler.toml only after creating your own FREE Worker/D1 and approved R2 storage.
+# Copy to wrangler.toml only after creating your own Workers Free account and D1 database.
 name = "fedtrace-dx-research-desk"
 main = "cloudflare.mjs"
 compatibility_date = "2026-11-20"
@@ -14,9 +14,13 @@ database_name = "fedtrace-dx"
 database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
 migrations_dir = "drizzle"
 
-[[r2_buckets]]
-binding = "BUCKET"
-bucket_name = "fedtrace-dx-private"
+[[durable_objects.bindings]]
+name = "MEDIA_STORE"
+class_name = "ResearchMedia"
+
+[[migrations]]
+tag = "media-v1"
+new_sqlite_classes = ["ResearchMedia"]
 
 # Set ACCESS_AUD, WORKSPACE_OWNER_EMAIL, APP_ENCRYPTION_KEY as Worker secrets.
 # Do not add real credentials to this file.

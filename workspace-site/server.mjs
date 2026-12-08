@@ -352,6 +352,11 @@ export function createHandler({assets = {}, catalog = [], seedDocs = [], outline
       if (path.startsWith("/media/") && (method === "GET" || method === "HEAD")) {
         return await getImage(env, path.slice("/media/".length), method);
       }
+      if (path === "/api/evidence" && method === "GET") return json(await listEvidence(env.DB));
+      if (path === "/api/evidence" && method === "POST") {
+        authorize(member, "write");
+        return json(await saveEvidence(env.DB, await readJson(request, 128 * 1024), member, papers));
+      }
       if (path === "/api/workshop" && method === "GET") {
         const rows=await env.DB.prepare("SELECT * FROM workspace_workshop ORDER BY updated_at DESC").all();
         return json({records: rows.results.map(workshopView)});

@@ -7,3 +7,8 @@ imports/
 datasets/
 backups/
 __pycache__/
+
+wrangler.toml
+.wrangler/
+.dev.vars
+.dev.vars.*

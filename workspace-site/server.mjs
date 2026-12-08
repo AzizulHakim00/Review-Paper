@@ -309,7 +309,7 @@ export function createHandler({assets = {}, catalog = [], seedDocs = [], outline
     const path = url.pathname;
     const method = request.method;
     try {
-      if (path === "/health") return json(env.LOCAL_DEPLOYMENT?{ok:true,local:true}:{ok:true});
+      if (path === "/health") return json(env.LOCAL_DEPLOYMENT?{ok:true,local:true}:env.INDEPENDENT_ACCESS?{ok:true,independent:true}:{ok:true});
       if (!path.startsWith("/api/") && !path.startsWith("/media/")) {
         if (method !== "GET" && method !== "HEAD") throw new HttpError(405, "Method not allowed.");
         const key = path === "/" ? "/index.html" : path;

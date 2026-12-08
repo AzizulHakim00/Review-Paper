@@ -24,7 +24,7 @@ try{
   const catalog=JSON.parse(await readFile('data/catalog.json','utf8'));
   const record=catalog.find(p=>!Object.hasOwn(manifest,p.id));
   assert.ok(record,'need an unaudited synthetic-test record');
-  browser=await chromium.launch({headless:true});
+  browser=await chromium.launch({headless:true, executablePath:process.env.FEDTRACE_CHROMIUM_PATH});
   const page=await browser.newPage({viewport:{width:1440,height:1000}});
   page.on('pageerror',error=>console.error('Browser page error:',error.message));
   // Exercise the hosted browser renderer against the real local API and same-origin bundled assets.
@@ -38,10 +38,26 @@ try{
   await page.getByRole('button',{name:'Refresh storage'}).click();
   await page.getByRole('button',{name:'Read PDF',exact:true}).click();
   await page.locator('.browser-reader-canvas').waitFor({timeout:30000});
-  await page.locator('.page-reader [data-mode=text]').click();
-  await until(async()=>((await page.locator('.reader-body').textContent())||'').includes('FedTRACE synthetic browser check'),'selectable PDF text');
+  await page.getByRole('searchbox',{name:'Find in this PDF'}).fill('Synthetic browser');
+  await page.getByRole('button',{name:'Find',exact:true}).click();
+  await page.getByRole('button',{name:'Page 1',exact:true}).click();
+  const match=page.locator('.reader-body mark');
+  assert.equal(await match.textContent(),'synthetic browser');
+  await match.evaluate(mark=>{
+    const range=document.createRange();
+    range.selectNodeContents(mark);
+    const selection=window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+  });
+  await page.getByRole('button',{name:'Save selected quote'}).click();
+  await page.getByText('Saved to research notes for page 1.',{exact:true}).waitFor({timeout:6000});
+  await until(async()=>{
+    const response=await fetch(base+'/api/state');
+    return (await response.json()).notes?.some(note=>note.paperId===record.id&&note.body==='PDF page 1\n\nsynthetic browser');
+  },'page-linked quotation save');
   await page.locator('#close-pdf').click();
-  console.log('PASS bulk upload, internal PDF canvas and selectable text');
+  console.log('PASS bulk upload, internal PDF canvas, PDF text search and page-linked quotation');
 
   await page.locator('a[href="#figures"]').click();
   await page.locator('[data-figure-add]').waitFor();
@@ -68,6 +84,24 @@ try{
   await page.locator('[data-draft-text]').waitFor();
   assert.ok((await page.locator('[data-draft-text]').textContent()).includes(text));
   console.log('PASS manuscript edit, save and reload');
+
+  await page.locator('a[href="#evidence"]').click();
+  await page.getByRole('button',{name:'New entry'}).click();
+  await page.getByLabel('Paper',{exact:true}).selectOption(record.id);
+  await page.getByLabel('Main findings').fill('Synthetic evidence record');
+  await page.getByLabel('Source page',{exact:true}).fill('1');
+  await page.getByLabel('Verification status').selectOption('verified');
+  await page.getByRole('button',{name:'Save evidence'}).click();
+  await page.getByText('Evidence saved.',{exact:true}).waitFor();
+  await page.reload();
+  await page.getByLabel('Verification',{exact:true}).selectOption('verified');
+  await page.getByRole('button',{name:'Edit entry'}).click();
+  assert.equal(await page.getByLabel('Main findings').inputValue(),'Synthetic evidence record');
+  const downloaded=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Export CSV'}).click();
+  const csv=await readFile(await (await downloaded).path(),'utf8');
+  assert.ok(csv.includes('Synthetic evidence record')&&csv.includes('"Verified"'));
+  console.log('PASS evidence entry, explicit verification, reload, filter and CSV export');
 }finally{
   await browser?.close();server.kill();await new Promise(resolve=>server.once('exit',resolve));await rm(dir,{recursive:true,force:true});
 }

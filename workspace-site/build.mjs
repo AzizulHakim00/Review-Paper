@@ -32,8 +32,9 @@ let assistant=(await content('assistant.mjs')).replace(/^export /gm,'');
 const server=(await content('server.mjs')).replace(/^import .* from "\.\/assistant\.mjs";\n/m,'').replace(/^export /gm,'');
 const pdfs=await content('pdfs.mjs');
 const workshop=await content('workshop.mjs');
-const bundle='const {'+deps.join(',')+'}=(()=>{\n'+assistant+'\nreturn {'+deps.join(',')+'};\n})();\n'+server+'\n'+pdfs+'\n'+workshop+'\n'+
-  'const handler=createHandler('+JSON.stringify({assets,catalog,seedDocs,outline,pdfManifest})+');\nexport default {fetch:handler};\n';
+const evidence=await content('evidence.mjs');
+const bundle='const {'+deps.join(',')+'}=(()=>{\n'+assistant+'\nreturn {'+deps.join(',')+'};\n})();\n'+server+'\n'+pdfs+'\n'+workshop+'\n'+evidence+'\n'+
+  'const handler=createHandler('+JSON.stringify({assets,catalog,seedDocs,outline,pdfManifest})+');\nexport default {fetch:handler,HttpError};\n';
 const out=new URL('dist/server/',import.meta.url);
 await mkdir(out,{recursive:true});
 await writeFile(new URL('index.js',out),bundle);

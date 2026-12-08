@@ -6,12 +6,14 @@ import { renderWriting, flushWriting } from './writing.js';
 import { renderFigures, flushFigures } from './figures.js';
 import { openPdf, renderLibrary } from './library.js';
 import { renderSearchLog } from './search-log.js';
+import { renderEvidence } from './evidence.js';
 
 const paths = {
   overview: ['Overview','<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'],
   papers: ['Papers','<rect x="3" y="5" width="4" height="14" rx="1"/><rect x="8" y="5" width="4" height="14" rx="1"/><path d="m14 6 4-1 3 13-4 1z"/>'],
   datasets: ['Datasets','<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 4 16 4 16 0V5M4 12v7c0 4 16 4 16 0v-7"/>'],
   library: ['PDF library','<path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h8"/>'],
+  evidence: ['Evidence matrix','<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M10 9v11"/>'],
   searches: ['Search log','<circle cx="10" cy="10" r="5"/><path d="m14 14 6 6m-4-16h4m-4 4h4M4 20h8"/>'],
   figures: ['Figure studio','<rect x="2" y="3" width="7" height="6" rx="1"/><rect x="15" y="14" width="7" height="6" rx="1"/><path d="M9 6h9v8M2 17h8"/>'],
   notes: ['Notes','<path d="M14 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7z"/><path d="M14 20v-7h7M7 8h10M7 12h5"/>'],
@@ -133,6 +135,7 @@ function renderCurrent() {
   if (['notes','manuscript'].includes(view)) renderWriting(view,app);
   if (view==='figures') renderFigures(app);
   if (view==='library') renderLibrary(app);
+  if (view==='evidence') void renderEvidence(app);
   if (view==='datasets'&&app.ui.local) renderDatasets(app);
   if (view==='searches') renderSearchLog(app);
   if (view==='assistant') renderAssistant();

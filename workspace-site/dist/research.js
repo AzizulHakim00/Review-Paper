@@ -154,10 +154,15 @@ function detail(app, paper) {
       ${paper.venue ? `<p class="muted">${escape(paper.venue)}</p>` : ''}
       <div class="research-source-actions">
         ${hasPdf ? '<button class="btn btn-primary" type="button" data-read-pdf>Read in workspace</button>' :
-          app.state.user.role==='owner' ? '<button class="btn" type="button" data-pick-pdf>Upload PDF</button><input type="file" data-pdf-file accept="application/pdf,.pdf" hidden>' : ''}
-        ${source ? `<a class="btn" href="${escape(source)}" target="_blank" rel="noopener noreferrer">Publication</a>` : ''}
-        ${fullText && fullText !== source ? `<a class="btn" href="${escape(fullText)}" target="_blank" rel="noopener noreferrer">Full text</a>` : ''}
+          app.ui.pdfInventoryError ? '<p class="muted">PDF storage unavailable. Refresh the PDF library to check again.</p>' :
+          app.state.user.role==='owner' ? '<button class="btn btn-primary" type="button" data-pick-pdf>Upload PDF</button><input type="file" data-pdf-file accept="application/pdf,.pdf" hidden>' : '<p class="muted">PDF not stored yet. Ask the owner to import an authorized copy.</p>'}
       </div>
+      ${!hasPdf&&!app.ui.pdfInventoryError&&app.state.user.role==='owner'?'<p class="muted">Add an authorized PDF to enable reading without leaving the desk.</p>':''}
+      ${paper.doi? `<p class="muted">DOI: ${escape(paper.doi)}</p>`:''}
+      ${source||fullText?`<details class="research-detail-rule"><summary>External publication links (optional)</summary><div class="research-source-actions">
+        ${source ? `<a class="btn" href="${escape(source)}" target="_blank" rel="noopener noreferrer">Publisher / index</a>` : ''}
+        ${fullText && fullText !== source ? `<a class="btn" href="${escape(fullText)}" target="_blank" rel="noopener noreferrer">External full text</a>` : ''}
+      </div></details>`:''}
       <div class="research-detail-rule">
         <h3>Screening decision</h3>
         <p class="muted">${escape(paper.tracker_scope || 'Use the protocol to assess eligibility.')}</p>
@@ -200,7 +205,7 @@ function papersView(app) {
         <div>
           <p class="eyebrow">Evidence library</p>
           <h1>Papers</h1>
-          <p class="muted">Browse ${number(papers.length)} candidates, open sources and track eligibility.</p>
+          <p class="muted">Browse ${number(papers.length)} candidates, read stored PDFs and track eligibility. ${app.ui.pdfInventoryError?'PDF availability could not be checked.':number(papers.filter(p=>app.ui.pdfIds?.has(p.id)).length)+' stored PDFs.'}</p>
         </div>
         <button class="btn" data-research-view="guide">Screening guide</button>
       </header>
@@ -250,7 +255,7 @@ function papersView(app) {
           const status = statusFor(app.state.screens, paper.id);
           return `<li><button type="button" class="research-paper-row" data-paper-id="${escape(paper.id)}" aria-pressed="${filter.selected === paper.id}">
             <span><span class="research-paper-id">${escape(paper.id)}</span><strong>${escape(paper.title)}</strong>
-              <small>${escape(topicLabel(paper.topic))}${paper.year ? ` · ${escape(paper.year)}` : ''}</small></span>
+              <small>${escape(topicLabel(paper.topic))}${paper.year ? ` · ${escape(paper.year)}` : ''} · ${app.ui.pdfInventoryError?'PDF status unknown':app.ui.pdfIds?.has(paper.id)?'PDF ready':'PDF not stored'}</small></span>
             <span class="research-status" data-screen-status="${escape(status)}">${escape(statuses[status] || status)}</span>
           </button></li>`;
         }).join('')}
@@ -284,7 +289,7 @@ function papersView(app) {
         if(!file)return;
         if(file.size>25*1024*1024){app.toast('Upload a PDF of 25 MB or less.');return;}
         pickerButton.disabled=true;
-        try { await app.uploadPdf(paper.id,file); renderDetail();app.toast('PDF saved in the private workspace.'); }
+        try { await app.uploadPdf(paper.id,file); renderDetail();renderResults();app.toast('PDF saved in the private workspace.'); }
         catch(error){app.toast(error.message);pickerButton.disabled=false;picker.value='';}
       };
     }

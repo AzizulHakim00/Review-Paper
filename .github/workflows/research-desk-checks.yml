@@ -28,3 +28,6 @@ jobs:
           node --check cloudflare.mjs
           node --check cloudflare-access.mjs
           node -e "import('./dist/server/index.js').then(async ({default:w})=>{const r=await w.fetch(new Request('https://example.test/pdfjs.mjs'),{});if(!r.ok)throw Error('PDF.js asset missing');})"
+
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
